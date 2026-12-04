@@ -1,42 +1,67 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-03T15:41:51Z",
+ "generated_at": "2026-12-04T09:07:14Z",
  "sections": [
   {
    "league": "NFL",
-   "activity": 108,
+   "activity": 709,
    "trends": [
     {
-     "key": "kayvon",
-     "name": "kayvon thibodeaux",
-     "entity": "Kayvon Thibodeaux",
+     "key": "keyshawn",
+     "name": "Keyshawn",
+     "entity": "Keyshawn Johnson",
      "league": "NFL",
-     "score": 65,
+     "score": 63,
      "score_breakdown": {
-      "velocity": 19.6,
-      "cross_platform": 25,
+      "velocity": 27.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 8.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Former NFL WR/current analyst; co-trending with game terms; likely commentary on KC vs LAR.",
+     "angle": "Capture analyst hot take or controversial opinion on game; tie to media narrative.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "snead",
+     "name": "Snead",
+     "entity": "Les Snead",
+     "league": "NFL",
+     "score": 45,
+     "score_breakdown": {
+      "velocity": 17.0,
+      "cross_platform": 8,
       "freshness": 20,
       "engagement": 0.0,
       "early_bonus": 0
      },
      "early": false,
      "new_on_x": true,
-     "why_now": "Giants DE Thibodeaux accused 49ers' Kyle Juszczyk of trash talk and 'putting a target on his back' after recent game.",
-     "angle": "Beef narrative: defensive player calling out opponent for inflammatory sideline conduct; ride the trash-talk angle for sports media commentary.",
+     "why_now": "Rams GM co-trending with Stafford, McVay, #KCvsLAR; likely trade deadline or roster move.",
+     "angle": "Highlight Rams' roster construction; tie to playoff window narrative.",
      "sources": [
       "x",
-      "trends24",
-      "google"
+      "trends24"
      ],
-     "first_seen": "2026-12-03T15:41:51Z",
+     "first_seen": "2026-12-04T09:07:14Z",
      "example_tweets": [],
      "market": null,
      "market_gap": true
     },
     {
-     "key": "desean jackson",
-     "name": "DeSean Jackson",
-     "entity": "DeSean Jackson",
+     "key": "rams",
+     "name": "Rams",
+     "entity": "Los Angeles Rams",
      "league": "NFL",
      "score": 43,
      "score_breakdown": {
@@ -48,13 +73,391 @@
      },
      "early": false,
      "new_on_x": true,
-     "why_now": "Trending alongside Thursday Night Football and NFL context; specific driver unclear from available data.",
-     "angle": "Monitor for breaking news on player transaction, injury, or on-field moment tied to current week's games.",
+     "why_now": "KC vs LAR game (#KCvsLAR trending); Stafford, McVay, Corum, Puka all co-trending suggests specific game moment or performance.",
+     "angle": "Capture real-time game reactions and player highlights; tie to Stafford/McVay narrative if Rams upset or underperform.",
      "sources": [
       "x",
       "trends24"
      ],
-     "first_seen": "2026-12-03T15:41:51Z",
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": {
+      "question": "Will Kansas City Chiefs win the 2027 NFL AFC Championship?",
+      "url": "https://polymarket.com/event/pro-football-2027-afc-champion",
+      "outcomes": [
+       [
+        "Yes",
+        0.175
+       ],
+       [
+        "No",
+        0.825
+       ]
+      ],
+      "volume24hr": 176829.25772499997
+     },
+     "market_gap": false
+    },
+    {
+     "key": "antup",
+     "name": "#ANTup",
+     "entity": "Kansas City Chiefs",
+     "league": "NFL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "#ANTup is Chiefs fan rallying cry; co-trending with Mahomes, Chiefs, Andy Reid, Chris Jones around KC vs LAR game.",
+     "angle": "Leverage fan energy and team hashtag momentum during live game; connect to Chiefs playoff/championship narrative.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": {
+      "question": "Will Kansas City Chiefs win the 2027 NFL AFC Championship?",
+      "url": "https://polymarket.com/event/pro-football-2027-afc-champion",
+      "outcomes": [
+       [
+        "Yes",
+        0.175
+       ],
+       [
+        "No",
+        0.825
+       ]
+      ],
+      "volume24hr": 176829.25772499997
+     },
+     "market_gap": false
+    },
+    {
+     "key": "mcvay",
+     "name": "McVay",
+     "entity": "Sean McVay",
+     "league": "NFL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Rams HC co-trending with Stafford, Corum, Puka, #KCvsLAR; likely coaching decision or game strategy moment.",
+     "angle": "Highlight McVay's tactical adjustments or post-game commentary; tie to Rams' offensive scheme.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "chris jones",
+     "name": "Chris Jones",
+     "entity": "Chris Jones",
+     "league": "NFL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Chiefs DT co-trending with Mahomes, Chiefs, #KCvsLAR; likely defensive play or sack in game.",
+     "angle": "Capture defensive dominance moment; tie to Chiefs' pass rush narrative.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "stafford",
+     "name": "Stafford",
+     "entity": "Matthew Stafford",
+     "league": "NFL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Rams QB co-trending with McVay, Corum, Puka, #KCvsLAR; likely performance or interception in game.",
+     "angle": "Highlight Stafford's arm talent or clutch throws; tie to Rams' playoff hopes.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "josh downs",
+     "name": "Josh Downs",
+     "entity": "Josh Downs",
+     "league": "NFL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Colts WR; co-trending with Rams/Chiefs game terms; unclear if direct game participant or related story.",
+     "angle": "Verify if Downs involved in KC-LAR game or separate Colts storyline; adapt messaging accordingly.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "activity": 184,
+   "trends": [
+    {
+     "key": "jesper wallstedt",
+     "name": "Jesper Wallstedt",
+     "entity": "Jesper Wallstedt",
+     "league": "NHL",
+     "score": 53,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 10
+     },
+     "early": true,
+     "new_on_x": true,
+     "why_now": "Minnesota Wild goalie; co-trending with Sharks; likely strong performance or shutout.",
+     "angle": "Early signal on rising goalie prospect; tie to Wild's playoff push or Sharks rivalry.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "desmith",
+     "name": "DeSmith",
+     "entity": "Casey DeSmith",
+     "league": "NHL",
+     "score": 45,
+     "score_breakdown": {
+      "velocity": 17.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Goalie co-trending with Wallstedt, Sharks, GOALIE GOAL; likely strong performance or shutout.",
+     "angle": "Highlight goalie duel or shutout; tie to playoff implications.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "goalie goal",
+     "name": "GOALIE GOAL",
+     "entity": "GOALIE GOAL",
+     "league": "NHL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Rare hockey moment; co-trending with Wallstedt, Sharks; likely goalie scored or attempted.",
+     "angle": "Viral hockey rarity; emphasize novelty and highlight-reel potential.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "sharks",
+     "name": "Sharks",
+     "entity": "San Jose Sharks",
+     "league": "NHL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Co-trending with Wallstedt, DeSmith, GOALIE GOAL; likely game result or goalie performance.",
+     "angle": "Highlight Sharks' game or goalie battle; tie to playoff race.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "activity": 152,
+   "trends": [
+    {
+     "key": "max strus",
+     "name": "Max Strus",
+     "entity": "Max Strus",
+     "league": "NBA",
+     "score": 61,
+     "score_breakdown": {
+      "velocity": 25.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 8.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Heat SG co-trending with NBA players; likely game performance or trade rumor.",
+     "angle": "Highlight Strus' three-point shooting; tie to Heat's playoff positioning.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "davion mitchell",
+     "name": "Davion Mitchell",
+     "entity": "Davion Mitchell",
+     "league": "NBA",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Kings PG co-trending with NBA players; likely game performance or defensive highlight.",
+     "angle": "Highlight Mitchell's playmaking or defense; tie to Kings' playoff push.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "klay",
+     "name": "Klay",
+     "entity": "Klay Thompson",
+     "league": "NBA",
+     "score": 25,
+     "score_breakdown": {
+      "velocity": 17.0,
+      "cross_platform": 8,
+      "freshness": 0,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Warriors SG co-trending with NBA players; likely game performance or return storyline.",
+     "angle": "Highlight Klay's shooting or comeback narrative; tie to Warriors' championship hopes.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-02T11:38:15Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "cam thomas",
+     "name": "Cam Thomas",
+     "entity": "Cam Thomas",
+     "league": "NBA",
+     "score": 23,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 0,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Nets SG; co-trending with NBA players; likely scoring performance or game highlight.",
+     "angle": "Highlight Thomas' scoring burst; tie to Nets' playoff push.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-11-30T03:12:05Z",
      "example_tweets": [],
      "market": null,
      "market_gap": true
@@ -63,29 +466,56 @@
   },
   {
    "league": "College Football",
-   "activity": 33,
+   "activity": 106,
    "trends": [
     {
-     "key": "todd graham",
-     "name": "todd graham",
-     "entity": "Todd Graham",
+     "key": "darryn peterson",
+     "name": "Darryn Peterson",
+     "entity": "Darryn Peterson",
      "league": "College Football",
-     "score": 33,
+     "score": 53,
      "score_breakdown": {
-      "velocity": 5.4,
+      "velocity": 15.0,
       "cross_platform": 8,
       "freshness": 20,
       "engagement": 0.0,
-      "early_bonus": 0
+      "early_bonus": 10
      },
-     "early": false,
-     "new_on_x": false,
-     "why_now": "Veteran head coach hired as Purdue defensive coordinator; coaching staff move.",
-     "angle": "Coaching hire narrative: veteran defensive mind joining Big Ten program; frame as defensive rebuild story.",
+     "early": true,
+     "new_on_x": true,
+     "why_now": "College RB; co-trending but unclear context; possibly recruiting news or game performance.",
+     "angle": "Early signal on prospect; verify if draft-related or game highlight.",
      "sources": [
-      "google"
+      "x",
+      "trends24"
      ],
-     "first_seen": "2026-12-03T15:41:51Z",
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "xavier smith",
+     "name": "Xavier Smith",
+     "entity": "Xavier Smith",
+     "league": "College Football",
+     "score": 53,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 10
+     },
+     "early": true,
+     "new_on_x": true,
+     "why_now": "College athlete; co-trending but unclear context; possibly recruiting or game performance.",
+     "angle": "Early signal; verify sport and context; tie to college football narrative if relevant.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
      "example_tweets": [],
      "market": null,
      "market_gap": true
@@ -94,16 +524,106 @@
   },
   {
    "league": "Other Sports",
-   "activity": 33,
+   "activity": 106,
    "trends": [
     {
-     "key": "brazil u 17 vs morocco u 17",
-     "name": "brazil u-17 vs morocco u-17",
-     "entity": "Brazil U-17 vs Morocco U-17",
+     "key": "wally",
+     "name": "Wally",
+     "entity": "Wally",
      "league": "Other Sports",
-     "score": 33,
+     "score": 53,
      "score_breakdown": {
-      "velocity": 5.4,
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 10
+     },
+     "early": true,
+     "new_on_x": true,
+     "why_now": "Unclear driver; possibly mascot, player nickname, or sports personality; low mainstream coverage.",
+     "angle": "Monitor for emerging meme or niche sports figure; early signal suggests grassroots momentum.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "max klare",
+     "name": "Max Klare",
+     "entity": "Max Klare",
+     "league": "Other Sports",
+     "score": 53,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 10
+     },
+     "early": true,
+     "new_on_x": true,
+     "why_now": "Unclear athlete; co-trending but no clear context; possibly niche sport or emerging talent.",
+     "angle": "Early signal; verify sport and context; monitor for viral moment.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    }
+   ]
+  },
+  {
+   "league": "College Basketball",
+   "activity": 43,
+   "trends": [
+    {
+     "key": "hannah hidalgo",
+     "name": "Hannah Hidalgo",
+     "entity": "Hannah Hidalgo",
+     "league": "College Basketball",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "UNC women's basketball star; co-trending; likely game performance or highlight.",
+     "angle": "Highlight women's college basketball talent; tie to March Madness narrative.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    }
+   ]
+  },
+  {
+   "league": "Soccer",
+   "activity": 35,
+   "trends": [
+    {
+     "key": "saudi pro league",
+     "name": "saudi pro league",
+     "entity": "Saudi Pro League",
+     "league": "Soccer",
+     "score": 35,
+     "score_breakdown": {
+      "velocity": 6.6,
       "cross_platform": 8,
       "freshness": 20,
       "engagement": 0.0,
@@ -111,15 +631,60 @@
      },
      "early": false,
      "new_on_x": false,
-     "why_now": "FIFA U-17 World Cup match; Morocco defending Arab pride after Egypt and Algeria eliminated.",
-     "angle": "Youth tournament storyline: underdog Arab nation narrative; position as emerging talent showcase.",
+     "why_now": "Al Hilal vs Al Diriyah match; likely goal controversy or Martinelli performance.",
+     "angle": "Highlight controversial goal or standout player; tie to Saudi league's global profile.",
      "sources": [
       "google"
      ],
-     "first_seen": "2026-12-03T15:41:51Z",
+     "first_seen": "2026-12-04T09:07:14Z",
      "example_tweets": [],
      "market": null,
      "market_gap": true
+    }
+   ]
+  },
+  {
+   "league": "MMA/Boxing",
+   "activity": 33,
+   "trends": [
+    {
+     "key": "yaroslav amosov",
+     "name": "yaroslav amosov",
+     "entity": "Yaroslav Amosov",
+     "league": "MMA/Boxing",
+     "score": 33,
+     "score_breakdown": {
+      "velocity": 4.6,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": false,
+     "why_now": "UFC welterweight; co-trending with UFC Saudi Arabia event; likely fight announcement or weigh-in.",
+     "angle": "Highlight Amosov's UFC Saudi Arabia bout; tie to welterweight title implications.",
+     "sources": [
+      "google"
+     ],
+     "first_seen": "2026-12-04T09:07:14Z",
+     "example_tweets": [],
+     "market": {
+      "question": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+      "url": "https://polymarket.com/event/ufc-yar-ian1-2026-12-05",
+      "outcomes": [
+       [
+        "Yaroslav Amosov",
+        0.415
+       ],
+       [
+        "Ian Machado Garry",
+        0.585
+       ]
+      ],
+      "volume24hr": 217857.43503799997
+     },
+     "market_gap": false
     }
    ]
   }
@@ -129,7 +694,7 @@
   "trends24": "ok (2 snapshots)",
   "google_trends": "ok (10 items)",
   "gamma_api": "ok (500 markets)",
-  "llm": "ok (59 enriched)",
+  "llm": "ok (60 enriched)",
   "slack": "error: HTTP Error 404: Not Found"
  },
  "x_budget": {
@@ -156,9 +721,9 @@
   "section_order_mode": "activity"
  },
  "stats": {
-  "newly_enriched": 59,
+  "newly_enriched": 60,
   "cache_hits": 0,
   "suppressed": 1,
-  "discarded_non_sports": 54
+  "discarded_non_sports": 24
  }
 }
