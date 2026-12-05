@@ -2,7 +2,7 @@
  "trends": {
   "smackdown": {
    "first_seen": "2026-11-07T09:44:02Z",
-   "last_seen": "2026-11-28T03:45:31Z",
+   "last_seen": "2026-12-05T03:25:57Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -11,15 +11,15 @@
     "key": "smackdown",
     "sports": true,
     "league": "Other Sports",
-    "obvious": true,
+    "obvious": false,
     "early": false,
-    "entity": "#SmackDown",
-    "why_now": "Scheduled WWE broadcast event; trending as expected on broadcast day.",
-    "angle": "Suppress unless a specific viral moment emerges from the show.",
+    "entity": "WWE SmackDown",
+    "why_now": "Ranked #3, up from #1 previous; wrestling event with specific storyline or match result driving engagement.",
+    "angle": "Capture wrestling fan momentum with clip, promo, or surprise finish; tie to broader WWE narrative arc.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-11-28T03:45:31Z"
+   "enriched_at": "2026-12-05T03:25:57Z"
   },
   "49ers": {
    "first_seen": "2026-11-09T01:29:55Z",
@@ -253,27 +253,6 @@
    },
    "enriched_at": "2026-11-30T03:12:05Z"
   },
-  "steelers": {
-   "first_seen": "2026-11-16T10:46:23Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "steelers",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Pittsburgh Steelers",
-    "why_now": "Team name trending on game day; no specific storyline beyond scheduled event.",
-    "angle": "Suppress: generic team-on-game-day trend. Only elevate if specific controversy, injury, or viral moment emerges.",
-    "duplicate_of": null,
-    "market_id": "6783355"
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
   "thegildedage": {
    "first_seen": "2026-11-16T10:46:23Z",
    "last_seen": "2026-11-30T03:12:05Z",
@@ -464,27 +443,6 @@
    },
    "enriched_at": "2026-11-29T02:52:50Z"
   },
-  "nebraska": {
-   "first_seen": "2026-11-21T19:58:39Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "nebraska",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Nebraska Cornhuskers",
-    "why_now": "Co-trending with Huskers, Rhule; likely bowl-game or coaching storyline.",
-    "angle": "Capture Nebraska bowl-game narrative or Rhule coaching performance angle.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
   "fahey": {
    "first_seen": "2026-11-21T19:58:39Z",
    "last_seen": "2026-11-28T20:47:12Z",
@@ -547,48 +505,6 @@
     "market_id": "7050303"
    },
    "enriched_at": "2026-11-28T20:47:12Z"
-  },
-  "huskers": {
-   "first_seen": "2026-11-21T19:58:39Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "huskers",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Nebraska Cornhuskers",
-    "why_now": "Co-trending with Nebraska, Rhule; likely bowl-game or coaching storyline.",
-    "angle": "Capture Nebraska bowl-game or Rhule coaching narrative.",
-    "duplicate_of": "nebraska",
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "alonso": {
-   "first_seen": "2026-11-21T19:58:39Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "alonso",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": false,
-    "entity": "Alonso",
-    "why_now": "Soccer player or coach; likely recent match or transfer news.",
-    "angle": "Identify specific European league match moment or transfer rumor.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
   },
   "gobucks": {
    "first_seen": "2026-11-21T19:58:39Z",
@@ -884,48 +800,6 @@
    },
    "enriched_at": "2026-11-29T11:39:03Z"
   },
-  "utsa": {
-   "first_seen": "2026-11-22T10:52:07Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "utsa",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "UTSA Roadrunners",
-    "why_now": "College football team; likely bowl-game or season-end news.",
-    "angle": "Identify specific college football bowl-game or season-end storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "herewego": {
-   "first_seen": "2026-11-22T20:11:27Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "herewego",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Broncos-Steelers Game",
-    "why_now": "#HereWeGo is Broncos fan rallying cry; co-trending with DENvsPIT, Broncos, Steelers.",
-    "angle": "Fan engagement moment; use for real-time social listening during game broadcast.",
-    "duplicate_of": null,
-    "market_id": "6783355"
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
   "poch": {
    "first_seen": "2026-11-22T20:11:27Z",
    "last_seen": "2026-11-28T20:47:12Z",
@@ -1051,27 +925,6 @@
     "market_id": "6902904"
    },
    "enriched_at": "2026-11-30T03:12:05Z"
-  },
-  "broncos": {
-   "first_seen": "2026-11-23T02:22:09Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "broncos",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Denver Broncos",
-    "why_now": "Team name trending on game day; no specific storyline beyond scheduled event.",
-    "angle": "Suppress: generic team-on-game-day trend. Only elevate if specific controversy, injury, or viral moment emerges.",
-    "duplicate_of": null,
-    "market_id": "6783355"
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
   },
   "bigblue": {
    "first_seen": "2026-11-23T02:22:09Z",
@@ -1349,27 +1202,6 @@
    },
    "enriched_at": "2026-12-02T11:38:15Z"
   },
-  "mason rudolph": {
-   "first_seen": "2026-11-25T12:16:51Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "mason rudolph",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Mason Rudolph",
-    "why_now": "Steelers backup QB co-trending with Steelers, Broncos game; likely injury update or starting role speculation.",
-    "angle": "Monitor for injury news on starter or backup QB role change ahead of Broncos matchup.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
   "hump day": {
    "first_seen": "2026-11-25T12:16:51Z",
    "last_seen": "2026-12-02T11:38:15Z",
@@ -1559,27 +1391,6 @@
    },
    "enriched_at": "2026-12-04T09:07:14Z"
   },
-  "black friday": {
-   "first_seen": "2026-11-27T11:52:18Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "black friday",
-    "sports": false,
-    "league": null,
-    "obvious": true,
-    "early": false,
-    "entity": "Black Friday",
-    "why_now": "Calendar event; no sports connection.",
-    "angle": "Non-sports retail trend; out of scope.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
   "mahomes": {
    "first_seen": "2026-11-27T11:52:18Z",
    "last_seen": "2026-12-04T09:07:14Z",
@@ -1706,90 +1517,6 @@
    },
    "enriched_at": "2026-12-04T09:07:14Z"
   },
-  "fofana": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "fofana",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": false,
-    "entity": "Fofana",
-    "why_now": "Soccer player spiking from rank 30 to 7; likely transfer news, injury, or match performance.",
-    "angle": "Identify specific match moment or transfer rumor; likely European league player.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "denvspit": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "denvspit",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Broncos vs. Steelers",
-    "why_now": "Game hashtag; no specific storyline beyond scheduled matchup.",
-    "angle": "Suppress: generic game-day hashtag. Only elevate if specific viral moment or controversy emerges.",
-    "duplicate_of": null,
-    "market_id": "6783355"
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "rhule": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "rhule",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Matt Rhule",
-    "why_now": "Nebraska coach co-trending with Nebraska, Huskers; likely bowl-game or season-end narrative.",
-    "angle": "Capture Rhule coaching performance or Nebraska bowl-game storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "jalen ramsey": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "jalen ramsey",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Jalen Ramsey",
-    "why_now": "Broncos CB co-trending with Broncos, Steelers game; likely injury, performance, or matchup storyline.",
-    "angle": "Monitor for injury status or defensive matchup narrative ahead of Broncos-Steelers game.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
   "michkov": {
    "first_seen": "2026-11-27T21:50:42Z",
    "last_seen": "2026-11-28T03:45:31Z",
@@ -1806,195 +1533,6 @@
     "entity": "Matvei Michkov",
     "why_now": "NHL player spiking from rank 6 to 13; likely trade rumor, injury, or recent performance.",
     "angle": "Identify specific NHL trade news or player performance moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "andrea stewart": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "andrea stewart",
-    "sports": true,
-    "league": "Other Sports",
-    "obvious": false,
-    "early": false,
-    "entity": "Andrea Stewart",
-    "why_now": "Spiking from rank 8 to 14; likely athlete or sports personality; driver unclear without sample tweets.",
-    "angle": "Verify sports connection and identify specific moment; may be athlete, coach, or media personality.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "tupac": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "tupac",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "Tupac",
-    "why_now": "Spiking alongside 2pac, Biggie, Angie Martinez; music/hip-hop nostalgia or documentary release.",
-    "angle": "Non-sports cultural trend; out of scope unless tied to athlete or sports personality.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "hank brown": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "hank brown",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Hank Brown",
-    "why_now": "Spiking from rank 5 to 16; likely college football coach or administrator; context unclear.",
-    "angle": "Verify identity and identify specific college football moment or coaching news.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "singleton": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "singleton",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Singleton",
-    "why_now": "NFL player co-trending with Broncos, Steelers; likely injury, trade, or performance storyline.",
-    "angle": "Identify specific Broncos or Steelers roster move or injury update.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "surtain": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "surtain",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Pat Surtain II",
-    "why_now": "Broncos CB co-trending with Broncos, Steelers game; likely injury or matchup storyline.",
-    "angle": "Monitor for injury status or defensive performance narrative ahead of Broncos-Steelers game.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "welbeck": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "welbeck",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": false,
-    "entity": "Danny Welbeck",
-    "why_now": "Soccer player; likely recent match performance or transfer news.",
-    "angle": "Identify specific Premier League or European league match moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "tj watt": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "tj watt",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "T.J. Watt",
-    "why_now": "Steelers EDGE co-trending with Steelers, Broncos game; likely injury, sack, or matchup storyline.",
-    "angle": "Monitor for injury status or defensive performance narrative ahead of Broncos-Steelers game.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "daniel hughes": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "daniel hughes",
-    "sports": true,
-    "league": "NHL",
-    "obvious": false,
-    "early": false,
-    "entity": "Daniel Hughes",
-    "why_now": "NHL player; likely recent trade, injury, or performance moment.",
-    "angle": "Identify specific NHL trade or player performance storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "nick herbig": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "nick herbig",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Nick Herbig",
-    "why_now": "Steelers EDGE co-trending with Steelers, Broncos game; likely injury or matchup storyline.",
-    "angle": "Monitor for injury status or defensive performance narrative ahead of Broncos-Steelers game.",
     "duplicate_of": null,
     "market_id": null
    },
@@ -2020,689 +1558,6 @@
     "market_id": null
    },
    "enriched_at": "2026-12-04T09:07:14Z"
-  },
-  "tocchet": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "tocchet",
-    "sports": true,
-    "league": "NHL",
-    "obvious": false,
-    "early": false,
-    "entity": "John Tocchet",
-    "why_now": "NHL coach spiking from rank 14 to 25; likely coaching news or team performance.",
-    "angle": "Identify specific NHL coaching moment or team storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "sean payton": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "sean payton",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Sean Payton",
-    "why_now": "Broncos head coach co-trending with Broncos, Steelers game; likely pre-game commentary or coaching storyline.",
-    "angle": "Capture Payton coaching narrative or pre-game strategy discussion.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "2pac": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "2pac",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "2Pac",
-    "why_now": "Music/hip-hop nostalgia co-trending with Tupac, Biggie, Angie Martinez.",
-    "angle": "Non-sports cultural trend; out of scope.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "angie martinez": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "angie martinez",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "Angie Martinez",
-    "why_now": "Radio personality co-trending with Tupac, 2pac, Biggie; likely hip-hop nostalgia or podcast episode.",
-    "angle": "Non-sports cultural trend; out of scope unless tied to athlete interview.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "hawkeyes": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "hawkeyes",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Iowa Hawkeyes",
-    "why_now": "Co-trending with Iowa, Go Hawks, Toledo; likely bowl-game or rivalry matchup.",
-    "angle": "Capture Iowa bowl-game announcement or rivalry-week narrative.",
-    "duplicate_of": "iowa",
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "toledo": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "toledo",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Toledo Rockets",
-    "why_now": "Co-trending with Iowa, Hawkeyes, Go Hawks; likely bowl-game matchup between Iowa and Toledo.",
-    "angle": "Capture bowl-game announcement or matchup narrative.",
-    "duplicate_of": "iowa",
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "colandrea": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "colandrea",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Brennan Colandrea",
-    "why_now": "College QB spiking from rank 13 to 31; likely bowl-game or season-end performance.",
-    "angle": "Identify specific college football QB performance or bowl-game storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "lebby": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "lebby",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Lebby",
-    "why_now": "College football coach; likely coaching news or bowl-game preparation.",
-    "angle": "Identify specific college football coaching moment or bowl-game storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "egg bowl": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "egg bowl",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Egg Bowl",
-    "why_now": "Mississippi-Mississippi State rivalry spiking from rank 23 to 34; likely game result or rivalry moment.",
-    "angle": "Capture Egg Bowl rivalry moment or game result narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "baugh": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "baugh",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Jadan Baugh",
-    "why_now": "Florida RB; Google trend shows Baugh TD in Florida-FSU game; likely bowl-game or rivalry performance.",
-    "angle": "Capture Florida bowl-game or rivalry-week performance narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "henry davis": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "henry davis",
-    "sports": true,
-    "league": "MLB",
-    "obvious": false,
-    "early": false,
-    "entity": "Henry Davis",
-    "why_now": "MLB player spiking from rank 15 to 36; likely trade, free-agency, or off-season news.",
-    "angle": "Identify specific MLB off-season or trade storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "emegha": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "emegha",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": false,
-    "entity": "Emmanuel Emegha",
-    "why_now": "Chelsea player; Google trend shows theft incident after Premier League debut; likely crime/personal drama.",
-    "angle": "Capture athlete personal-drama or crime storyline; sports-adjacent culture moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "caicedo": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "caicedo",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": false,
-    "entity": "Caicedo",
-    "why_now": "Soccer player spiking from rank 21 to 38; likely transfer, injury, or match performance.",
-    "angle": "Identify specific European league match moment or transfer rumor.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "tawa": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "tawa",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Tawa",
-    "why_now": "College football player; likely bowl-game or season-end performance.",
-    "angle": "Identify specific college football player performance or bowl-game storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "henderson": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "henderson",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Henderson",
-    "why_now": "NFL player; likely injury, trade, or performance storyline.",
-    "angle": "Identify specific NFL roster move or injury update.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "jack hughes": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "jack hughes",
-    "sports": true,
-    "league": "NHL",
-    "obvious": false,
-    "early": false,
-    "entity": "Jack Hughes",
-    "why_now": "NJ Devils captain spiking from rank 24 to 42; likely recent performance or team news.",
-    "angle": "Identify specific NHL team or player performance moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "nfoche": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "nfoche",
-    "sports": true,
-    "league": "NHL",
-    "obvious": false,
-    "early": false,
-    "entity": "NJ Devils",
-    "why_now": "#NFOCHE is Devils fan hashtag; likely team performance or game result.",
-    "angle": "Capture Devils fan engagement or team performance moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "jazz chisholm": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "jazz chisholm",
-    "sports": true,
-    "league": "MLB",
-    "obvious": false,
-    "early": false,
-    "entity": "Jazz Chisholm Jr.",
-    "why_now": "MLB player; likely off-season trade, free-agency, or recent news.",
-    "angle": "Identify specific MLB off-season or trade storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "go hawks": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "go hawks",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Iowa Hawkeyes",
-    "why_now": "Co-trending with Iowa, Hawkeyes, Toledo; likely bowl-game or rivalry matchup.",
-    "angle": "Capture Iowa bowl-game or rivalry-week narrative.",
-    "duplicate_of": "iowa",
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "joe moorhead": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "joe moorhead",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Joe Moorhead",
-    "why_now": "College football coach; likely coaching news or bowl-game preparation.",
-    "angle": "Identify specific college football coaching moment or bowl-game storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "biggie": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "biggie",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "Biggie",
-    "why_now": "Music/hip-hop nostalgia co-trending with Tupac, 2pac, Angie Martinez.",
-    "angle": "Non-sports cultural trend; out of scope.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "mcglinchey": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "mcglinchey",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "McGlinchey",
-    "why_now": "NFL player; likely injury, trade, or performance storyline.",
-    "angle": "Identify specific NFL roster move or injury update.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "njdevils": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "njdevils",
-    "sports": true,
-    "league": "NHL",
-    "obvious": false,
-    "early": false,
-    "entity": "NJ Devils",
-    "why_now": "#NJDevils is team hashtag; likely team performance or game result.",
-    "angle": "Capture Devils fan engagement or team performance moment.",
-    "duplicate_of": "nfoche",
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "thanksgiving food poisoning florida": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "thanksgiving food poisoning florida",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "Thanksgiving Food Poisoning Incident",
-    "why_now": "Public health incident in Florida; no sports connection.",
-    "angle": "Non-sports news; out of scope.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "michael pittman": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "michael pittman",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Michael Pittman Jr.",
-    "why_now": "Steelers WR activated off IR ahead of Broncos game; roster move and injury update.",
-    "angle": "Capture Steelers roster move and injury-return narrative ahead of Broncos matchup.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "jumanji open world": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "jumanji open world",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "Jumanji: Open World",
-    "why_now": "Movie release; no sports connection.",
-    "angle": "Non-sports entertainment; out of scope.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "emmanuel emegha": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "emmanuel emegha",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Emmanuel Emegha",
-    "why_now": "Chelsea player theft incident after Premier League debut; emerging personal-drama storyline.",
-    "angle": "Early-stage athlete personal-drama story; monitor for follow-up coverage and social sentiment.",
-    "duplicate_of": "emegha",
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "kona takahashi": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "kona takahashi",
-    "sports": true,
-    "league": "MLB",
-    "obvious": false,
-    "early": true,
-    "entity": "Kona Takahashi",
-    "why_now": "Japanese pitcher signed by Diamondbacks; early off-season transfer news.",
-    "angle": "Early-stage international player signing; capture before mainstream saturation.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "kristen bell": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "kristen bell",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "Kristen Bell",
-    "why_now": "Celebrity marriage controversy; no sports connection.",
-    "angle": "Non-sports celebrity news; out of scope.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "ar pine bluff vs missouri": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "ar pine bluff vs missouri",
-    "sports": true,
-    "league": "College Basketball",
-    "obvious": true,
-    "early": false,
-    "entity": "Arkansas-Pine Bluff vs. Missouri",
-    "why_now": "Pre-game matchup; no specific storyline beyond scheduled event.",
-    "angle": "Suppress: generic pre-game trend. Only elevate if specific viral moment or controversy emerges.",
-    "duplicate_of": null,
-    "market_id": "7006465"
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "jadan baugh": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "jadan baugh",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Jadan Baugh",
-    "why_now": "Florida RB scoring TD in Florida-FSU game; likely bowl-game or rivalry performance.",
-    "angle": "Capture Florida bowl-game or rivalry-week performance narrative.",
-    "duplicate_of": "baugh",
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "ohio college football standings": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "ohio college football standings",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Ohio State Football",
-    "why_now": "Ohio State ranked No. 1 in controversial poll; playoff seeding and ranking controversy.",
-    "angle": "Capture playoff seeding controversy and ranking debate narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
-  },
-  "tim tebow": {
-   "first_seen": "2026-11-27T21:50:42Z",
-   "last_seen": "2026-11-27T21:50:42Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "tim tebow",
-    "sports": true,
-    "league": "Other Sports",
-    "obvious": false,
-    "early": false,
-    "entity": "Tim Tebow",
-    "why_now": "Former NFL QB involved in Christian wealth seminar controversy; athlete personal drama.",
-    "angle": "Capture athlete personal-drama and business-controversy storyline.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-11-27T21:50:42Z"
   },
   "bronson reed": {
    "first_seen": "2026-11-28T03:45:31Z",
@@ -3210,7 +2065,7 @@
   },
   "simons": {
    "first_seen": "2026-11-28T03:45:31Z",
-   "last_seen": "2026-11-28T03:45:31Z",
+   "last_seen": "2026-12-05T03:25:57Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -3222,12 +2077,12 @@
     "obvious": false,
     "early": true,
     "entity": "Anfernee Simons",
-    "why_now": "New entry at rank 34; likely an NBA player with a recent game performance or trade moment.",
-    "angle": "Early NBA signal; identify the specific moment (performance, trade, injury).",
+    "why_now": "NBA player; niche early signal; likely recent game or trade/roster news.",
+    "angle": "Early signal on emerging NBA player; tie to team narrative or performance.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-11-28T03:45:31Z"
+   "enriched_at": "2026-12-05T03:25:57Z"
   },
   "pj fleck": {
    "first_seen": "2026-11-28T03:45:31Z",
@@ -10619,7 +9474,7 @@
   },
   "bitcoin": {
    "first_seen": "2026-12-03T15:41:51Z",
-   "last_seen": "2026-12-03T15:41:51Z",
+   "last_seen": "2026-12-05T03:25:57Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -10630,17 +9485,17 @@
     "league": null,
     "obvious": false,
     "early": false,
-    "entity": null,
-    "why_now": null,
-    "angle": null,
+    "entity": "Bitcoin",
+    "why_now": "Cryptocurrency; no sports connection.",
+    "angle": "Not sports-related; exclude.",
     "duplicate_of": null,
-    "market_id": "1339767"
+    "market_id": null
    },
-   "enriched_at": "2026-12-03T15:41:51Z"
+   "enriched_at": "2026-12-05T03:25:57Z"
   },
   "btc": {
    "first_seen": "2026-12-03T15:41:51Z",
-   "last_seen": "2026-12-03T15:41:51Z",
+   "last_seen": "2026-12-05T03:25:57Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -10651,13 +9506,13 @@
     "league": null,
     "obvious": false,
     "early": false,
-    "entity": null,
-    "why_now": null,
-    "angle": null,
+    "entity": "$BTC",
+    "why_now": "Cryptocurrency ticker; no sports connection.",
+    "angle": "Not sports-related; exclude.",
     "duplicate_of": null,
-    "market_id": "1339767"
+    "market_id": null
    },
-   "enriched_at": "2026-12-03T15:41:51Z"
+   "enriched_at": "2026-12-05T03:25:57Z"
   },
   "love is not over": {
    "first_seen": "2026-12-03T15:41:51Z",
@@ -12648,7 +11503,7 @@
   },
   "happy hanukkah": {
    "first_seen": "2026-12-04T09:07:14Z",
-   "last_seen": "2026-12-04T21:24:05Z",
+   "last_seen": "2026-12-05T03:25:57Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -12660,12 +11515,12 @@
     "obvious": false,
     "early": false,
     "entity": "Happy Hanukkah",
-    "why_now": "Holiday greeting; no sports connection.",
-    "angle": "Out of scope for sports trend radar.",
+    "why_now": "Holiday greeting; no sports angle.",
+    "angle": "Not sports-related; exclude.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-04T21:24:05Z"
+   "enriched_at": "2026-12-05T03:25:57Z"
   },
   "no kings": {
    "first_seen": "2026-12-04T09:07:14Z",
@@ -14053,69 +12908,1214 @@
     "market_id": null
    },
    "enriched_at": "2026-12-04T21:24:05Z"
+  },
+  "maxey": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "maxey",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": false,
+    "entity": "Tyrese Maxey",
+    "why_now": "76ers guard spiking in co-trends alongside LeBron, Embiid, Nick Nurse; likely a recent game performance or trade/roster moment.",
+    "angle": "Ride the 76ers narrative momentum with Maxey's breakout or clutch play; tie to team chemistry shifts under new coach.",
+    "duplicate_of": null,
+    "market_id": "2243308"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "lebron": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "lebron",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": false,
+    "entity": "LeBron James",
+    "why_now": "Co-trending with 76ers, Maxey, Embiid, Nick Nurse; likely a recent game, milestone, or cross-team storyline.",
+    "angle": "Leverage LeBron's cultural dominance; connect to broader NBA narrative (Finals contention, legacy moments, or rivalry).",
+    "duplicate_of": null,
+    "market_id": "2243316"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "aaron wiggins": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "aaron wiggins",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": true,
+    "entity": "Aaron Wiggins",
+    "why_now": "Niche NBA player spiking; likely a breakout game, trade, or injury update with limited mainstream coverage yet.",
+    "angle": "Early signal on emerging bench player or role player moment; position as underdog story before saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "thelastdrivein": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "thelastdrivein",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "#TheLastDriveIn",
+    "why_now": "Horror/entertainment streaming content; no sports connection despite X ranking.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "texas tech": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "texas tech",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Texas Tech Red Raiders",
+    "why_now": "Co-trending with #Big12Championship, Red Raiders; likely Big 12 Championship game or playoff positioning.",
+    "angle": "Tie to conference championship narrative; highlight Red Raiders' tournament run or key player performance.",
+    "duplicate_of": null,
+    "market_id": "7435045"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "rohfinalbattle": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "rohfinalbattle",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": false,
+    "entity": "ROH Final Battle",
+    "why_now": "Wrestling event ranked #8, up from #4; specific match result or storyline conclusion driving engagement.",
+    "angle": "Capture wrestling fan moment with match highlight or surprise winner; tie to ROH narrative closure.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "f 16": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "f 16",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "F-16",
+    "why_now": "Military aircraft; no sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "uconn": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "uconn",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "UConn Huskies",
+    "why_now": "Co-trending with #Illini, Dan Hurley, college basketball context; likely recent game or tournament positioning.",
+    "angle": "Ride UConn's tournament momentum or Dan Hurley's coaching narrative; highlight player breakout or rivalry game.",
+    "duplicate_of": null,
+    "market_id": "7190187"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "big12championship": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "big12championship",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Big 12 Championship",
+    "why_now": "Ranked #11, up from #12; conference championship game with specific matchup or playoff implications.",
+    "angle": "Highlight championship stakes, key player performances, or upset potential; tie to College Football Playoff narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "embiid": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "embiid",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": false,
+    "entity": "Joel Embiid",
+    "why_now": "76ers center co-trending with Maxey, LeBron, Nick Nurse; likely recent game, injury update, or MVP narrative.",
+    "angle": "Leverage Embiid's star power; connect to 76ers contention story or individual performance milestone.",
+    "duplicate_of": null,
+    "market_id": "2243308"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "illini": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "illini",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "Illinois Fighting Illini",
+    "why_now": "Ranked #13, up from #10; co-trending with UConn, Dan Hurley; likely recent game or tournament seeding.",
+    "angle": "Capture college basketball momentum; highlight Illini's tournament positioning or key player performance.",
+    "duplicate_of": null,
+    "market_id": "7190187"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "castellanos": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "castellanos",
+    "sports": true,
+    "league": "MLB",
+    "obvious": false,
+    "early": false,
+    "entity": "Nick Castellanos",
+    "why_now": "MLB player ranked #14, down from #13; likely offseason trade, free agency, or contract news.",
+    "angle": "Tie to MLB offseason narrative; highlight player movement or team roster changes.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "76ers": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "76ers",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": false,
+    "entity": "Philadelphia 76ers",
+    "why_now": "Co-trending with Maxey, LeBron, Embiid, Nick Nurse; likely recent game or roster/coaching storyline.",
+    "angle": "Leverage 76ers contention narrative; connect to team chemistry, coaching change, or playoff positioning.",
+    "duplicate_of": null,
+    "market_id": "2243308"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "nick nurse": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "nick nurse",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": false,
+    "entity": "Nick Nurse",
+    "why_now": "76ers coach co-trending with team and players; likely recent game, coaching decision, or team performance.",
+    "angle": "Highlight coaching narrative; tie to 76ers' tactical shifts or player development under new leadership.",
+    "duplicate_of": null,
+    "market_id": "2243308"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "jax state": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "jax state",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Jacksonville State Gamecocks",
+    "why_now": "Co-trending with Micah Hudson, Creed Whittemore, college football context; likely recent game or playoff push.",
+    "angle": "Highlight FCS/Group of Five momentum; tie to underdog tournament narrative or key player performance.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "lee moriarty": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "lee moriarty",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Lee Moriarty",
+    "why_now": "Wrestling personality; niche early signal with limited mainstream coverage; likely ROH or AEW match result.",
+    "angle": "Capture wrestling fan moment early; position as insider content before broader saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "strait of hormuz": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "strait of hormuz",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Strait of Hormuz",
+    "why_now": "Geopolitical; no sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "micah hudson": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "micah hudson",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Micah Hudson",
+    "why_now": "College football player co-trending with Jax State; niche early signal with limited mainstream coverage.",
+    "angle": "Early signal on emerging college player; position as underdog/breakout story before saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "chip kelly": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "chip kelly",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Chip Kelly",
+    "why_now": "Ranked #21, up from #7; college football coach; likely recent game result, coaching decision, or job security news.",
+    "angle": "Tie to college football coaching narrative; highlight team performance or controversial decision.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "bolton": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "bolton",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": false,
+    "entity": "Bolton Wanderers",
+    "why_now": "Ranked #22, down from #5; soccer club; likely recent match result or league positioning.",
+    "angle": "Capture soccer fan moment; tie to league standings or player transfer narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "john wayne national forest": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "john wayne national forest",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "John Wayne National Forest",
+    "why_now": "Geographic location; no sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "john curry": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "john curry",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "John Curry",
+    "why_now": "Niche sports figure; early signal with limited mainstream coverage; likely recent competition or achievement.",
+    "angle": "Early signal on emerging athlete; position as underdog story before broader attention.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "jalen johnson": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "jalen johnson",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": true,
+    "entity": "Jalen Johnson",
+    "why_now": "NBA player; niche early signal; likely recent game performance or trade/roster news.",
+    "angle": "Early signal on emerging NBA player; tie to team narrative or breakout performance.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "jacksonville state": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "jacksonville state",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Jacksonville State Gamecocks",
+    "why_now": "Co-trending with Jax State, Micah Hudson; college football; likely recent game or playoff positioning.",
+    "angle": "Highlight FCS/Group of Five momentum; tie to underdog tournament narrative.",
+    "duplicate_of": "jax state",
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "steve maclin": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "steve maclin",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Steve Maclin",
+    "why_now": "Wrestling personality; niche early signal; likely recent match or storyline development.",
+    "angle": "Capture wrestling fan moment early; position as insider content.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "wheeler yuta": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "wheeler yuta",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Wheeler Yuta",
+    "why_now": "Wrestling personality; niche early signal; likely recent match or storyline.",
+    "angle": "Capture wrestling fan moment early; position as insider content.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "utes": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "utes",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Utah Utes",
+    "why_now": "Ranked #30, up from #33; co-trending with Texas Tech, #Big12Championship; likely recent game or playoff positioning.",
+    "angle": "Highlight Utes' tournament momentum; tie to Big 12 Championship narrative or key player performance.",
+    "duplicate_of": null,
+    "market_id": "7435045"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "mason marchment": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "mason marchment",
+    "sports": true,
+    "league": "NHL",
+    "obvious": false,
+    "early": true,
+    "entity": "Mason Marchment",
+    "why_now": "NHL player; niche early signal; likely recent game or trade/roster news.",
+    "angle": "Early signal on emerging NHL player; tie to team narrative or performance.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "williamest one reign": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "williamest one reign",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "WILLIAMEST ONE REIGN",
+    "why_now": "Unclear; appears to be meme or entertainment content; no clear sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "adam priest": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "adam priest",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Adam Priest",
+    "why_now": "Wrestling personality; ranked #33, down from #8; niche early signal; likely recent match or storyline.",
+    "angle": "Capture wrestling fan moment; position as insider content.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "dan hurley": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "dan hurley",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "Dan Hurley",
+    "why_now": "UConn coach ranked #34, up from #25; co-trending with UConn, #Illini; likely recent game or tournament positioning.",
+    "angle": "Highlight coaching narrative; tie to UConn's tournament momentum or player development.",
+    "duplicate_of": null,
+    "market_id": "7190187"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "asians": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "asians",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Asians",
+    "why_now": "Demographic term; no sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "creed whittemore": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "creed whittemore",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Creed Whittemore",
+    "why_now": "College football player co-trending with Jax State; niche early signal; likely recent game or breakout performance.",
+    "angle": "Early signal on emerging college player; position as underdog story.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "red raiders": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "red raiders",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Texas Tech Red Raiders",
+    "why_now": "Ranked #37, up from #50; co-trending with Texas Tech, #Big12Championship; likely Big 12 Championship game.",
+    "angle": "Tie to conference championship narrative; highlight Red Raiders' tournament run.",
+    "duplicate_of": "texas tech",
+    "market_id": "7435045"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "wrestlepalooza": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "wrestlepalooza",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Wrestlepalooza",
+    "why_now": "Wrestling event; niche early signal; likely recent event or match result.",
+    "angle": "Capture wrestling fan moment early; position as insider content.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "dyson daniels": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "dyson daniels",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": true,
+    "entity": "Dyson Daniels",
+    "why_now": "NBA player; niche early signal; likely recent game or trade/roster news.",
+    "angle": "Early signal on emerging NBA player; tie to team narrative or performance.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "liberty": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "liberty",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Liberty Flames",
+    "why_now": "College football team; likely recent game or playoff positioning.",
+    "angle": "Highlight Liberty's tournament momentum; tie to Group of Five narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "sami": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "sami",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Sami Zayn",
+    "why_now": "Wrestling personality; niche early signal; likely recent match or storyline.",
+    "angle": "Capture wrestling fan moment early; position as insider content.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "blake monroe": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "blake monroe",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Blake Monroe",
+    "why_now": "College football player; ranked #42, down from #26; niche early signal; likely recent game or roster news.",
+    "angle": "Early signal on emerging college player; tie to team narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "santiago peak": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "santiago peak",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Santiago Peak",
+    "why_now": "Geographic location; no sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "san bernardino national forest": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "san bernardino national forest",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "San Bernardino National Forest",
+    "why_now": "Geographic location; no sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "tiffany stratton": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "tiffany stratton",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": false,
+    "entity": "Tiffany Stratton",
+    "why_now": "Wrestling personality ranked #45, down from #20; likely recent match or storyline.",
+    "angle": "Capture wrestling fan moment; tie to WWE narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "reagan national defense forum": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "reagan national defense forum",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Reagan National Defense Forum",
+    "why_now": "Political/defense event; no sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "quentin coleman": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "quentin coleman",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Quentin Coleman",
+    "why_now": "College football player; ranked #49, down from #27; niche early signal; likely recent game or roster news.",
+    "angle": "Early signal on emerging college player; tie to team narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "tadc": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "tadc",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "TADC",
+    "why_now": "Entertainment/animation content; no sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "cooper flagg": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "cooper flagg",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "Cooper Flagg",
+    "why_now": "Google traffic 20k; news titles reference Spurs vs Mavericks injury report and NBA Cup; Flagg likely a prospect or young player in focus.",
+    "angle": "Leverage emerging star narrative; tie to NBA draft hype or college basketball tournament positioning.",
+    "duplicate_of": null,
+    "market_id": "7413115"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "sylvester stallone movie theater reduction": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "sylvester stallone movie theater reduction",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Sylvester Stallone movie theater reduction",
+    "why_now": "Entertainment/film news; no sports connection despite Rocky reference.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "wemby": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "wemby",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": false,
+    "entity": "Victor Wembanyama",
+    "why_now": "Google traffic 1k; news titles reference Jalen Brunson defending Wemby's 'emotional' reaction to Game 7 West finals win; playoff moment with controversy.",
+    "angle": "Capture playoff drama and player personality clash; tie to Spurs' postseason narrative and Wemby's maturity storyline.",
+    "duplicate_of": null,
+    "market_id": "7413115"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "dylan harper": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "dylan harper",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": false,
+    "entity": "Dylan Harper",
+    "why_now": "Google traffic 1k; news titles reference Spurs game recap and Wembanyama's 34/11/5/2/2 line; likely young prospect or recent draft pick.",
+    "angle": "Leverage emerging talent narrative; tie to Spurs' roster development or draft class storyline.",
+    "duplicate_of": null,
+    "market_id": "7413115"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "de aaron fox": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "de aaron fox",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": false,
+    "entity": "De'Aaron Fox",
+    "why_now": "Google traffic 500; news titles reference shooting slump recovery and Spurs game; likely recent performance or trade speculation.",
+    "angle": "Tie to player comeback narrative; connect to team performance or individual stat anomaly.",
+    "duplicate_of": null,
+    "market_id": "7413115"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "conor mcgregor": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "conor mcgregor",
+    "sports": true,
+    "league": "MMA/Boxing",
+    "obvious": false,
+    "early": false,
+    "entity": "Conor McGregor",
+    "why_now": "Google traffic 200; news titles reference UFC 329 injury and 2027 return plans; comeback narrative with emotional angle.",
+    "angle": "Leverage comeback story and emotional vulnerability; tie to UFC return hype and legacy narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "pj washington": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "pj washington",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": false,
+    "entity": "P.J. Washington Jr.",
+    "why_now": "Google traffic 200; news titles reference 19 PTS & 8 REB performance and bench role shift; likely recent game or roster news.",
+    "angle": "Tie to player role change or performance milestone; connect to team narrative.",
+    "duplicate_of": null,
+    "market_id": "7413115"
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "tobey maguire": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "tobey maguire",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Tobey Maguire",
+    "why_now": "Entertainment/film news; no sports connection despite Spider-Man reference.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "josh brolin": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "josh brolin",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Josh Brolin",
+    "why_now": "Entertainment/film news; no sports connection.",
+    "angle": "Not sports-related; exclude.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
+  },
+  "new mexico state football": {
+   "first_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-05T03:25:57Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "new mexico state football",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "New Mexico State Aggies",
+    "why_now": "Google traffic 200; news titles reference head coach hiring and firing; coaching change narrative.",
+    "angle": "Tie to coaching transition narrative; highlight program direction or player recruitment impact.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-05T03:25:57Z"
   }
  },
  "x_usage": {
-  "2026-11-27": 0,
   "2026-11-28": 0,
   "2026-11-29": 0,
   "2026-11-30": 0,
   "2026-12-01": 0,
   "2026-12-02": 0,
   "2026-12-03": 0,
-  "2026-12-04": 0
+  "2026-12-04": 0,
+  "2026-12-05": 0
  },
  "prev_x_trends": [
-  "John Bolton",
+  "Maxey",
+  "LeBron",
+  "#SmackDown",
+  "Aaron Wiggins",
+  "#TheLastDriveIn",
   "Happy Hanukkah",
-  "Teamily AI 700K",
-  "WATT",
-  "Chip",
-  "Frank Martin",
-  "Chobani",
-  "Andy Dalton",
-  "Josh Hart",
-  "TSMC",
-  "Christopher Columbus",
-  "#BeyondTheGates",
-  "Tepoztlán",
-  "Kennedy Center",
-  "#BoldandBeautiful",
-  "Havana",
-  "#hololiveMeet",
-  "Minneapolis",
-  "#anonsensechristmas",
-  "10-Q",
-  "UMass",
-  "México y Cuba",
-  "Cybertruck V2",
-  "Happy Birthday Dan",
-  "Craig Bell",
-  "Only 6",
-  "#FursuitFriday",
-  "Festival of Lights",
-  "6 MONTHS",
-  "Teamily AI Holiday Sale",
-  "Cuban",
-  "Conroe",
-  "Saylor",
-  "Teamily AI Referral Program",
-  "Galatasaray",
-  "Satoshi",
-  "Critics Choice Awards",
-  "Kedon Slovis",
-  "Chiles",
-  "Darnell",
-  "Teamily AI Edu Program",
-  "Jak and Daxter",
-  "Theodore Chuang",
-  "Viva Cuba Libre",
-  "Rove",
-  "Bill Gates",
-  "Bella Ciao",
-  "Don Toliver",
-  "Club Fed",
-  "Chag Sameach"
+  "Texas Tech",
+  "#ROHFinalBattle",
+  "F-16",
+  "UConn",
+  "#Big12Championship",
+  "Embiid",
+  "#Illini",
+  "Castellanos",
+  "76ers",
+  "Nick Nurse",
+  "Jax State",
+  "Lee Moriarty",
+  "Strait of Hormuz",
+  "Micah Hudson",
+  "Chip Kelly",
+  "Bolton",
+  "John Wayne National Forest",
+  "John Curry",
+  "Jalen Johnson",
+  "Jacksonville State",
+  "Steve Maclin",
+  "Simons",
+  "Wheeler Yuta",
+  "Utes",
+  "Mason Marchment",
+  "WILLIAMEST ONE REIGN",
+  "Adam Priest",
+  "Dan Hurley",
+  "Asians",
+  "Creed Whittemore",
+  "Red Raiders",
+  "Wrestlepalooza",
+  "Dyson Daniels",
+  "Liberty",
+  "Sami",
+  "Blake Monroe",
+  "Santiago Peak",
+  "San Bernardino National Forest",
+  "Tiffany Stratton",
+  "Bitcoin",
+  "Reagan National Defense Forum",
+  "$BTC",
+  "Quentin Coleman",
+  "TADC"
  ],
  "suppressed": [
   {
