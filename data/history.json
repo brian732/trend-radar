@@ -1600,7 +1600,7 @@
   },
   "red cross": {
    "first_seen": "2026-12-02T11:38:15Z",
-   "last_seen": "2026-12-02T11:38:15Z",
+   "last_seen": "2026-12-09T02:20:01Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -1612,12 +1612,12 @@
     "obvious": false,
     "early": false,
     "entity": "Red Cross",
-    "why_now": "Charity organization trending; not sports-related.",
-    "angle": "Suppress; humanitarian news, not sports.",
+    "why_now": "Charity organization spiking on X/trends24 at rank 12, new entry; no sports connection.",
+    "angle": "Suppress: not sports-related.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-02T11:38:15Z"
+   "enriched_at": "2026-12-09T02:20:01Z"
   },
   "klay": {
    "first_seen": "2026-12-02T11:38:15Z",
@@ -2115,7 +2115,7 @@
   },
   "cloudflare": {
    "first_seen": "2026-12-03T15:41:51Z",
-   "last_seen": "2026-12-03T15:41:51Z",
+   "last_seen": "2026-12-09T02:20:01Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -2126,13 +2126,13 @@
     "league": null,
     "obvious": false,
     "early": false,
-    "entity": null,
-    "why_now": null,
-    "angle": null,
+    "entity": "Cloudflare",
+    "why_now": "Tech company spiking on X/trends24 at rank 1, stable; no sports connection.",
+    "angle": "Suppress: not sports-related.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-03T15:41:51Z"
+   "enriched_at": "2026-12-09T02:20:01Z"
   },
   "valle de bravo": {
    "first_seen": "2026-12-03T15:41:51Z",
@@ -2535,7 +2535,7 @@
   },
   "net": {
    "first_seen": "2026-12-03T15:41:51Z",
-   "last_seen": "2026-12-03T15:41:51Z",
+   "last_seen": "2026-12-09T02:20:01Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -2546,13 +2546,13 @@
     "league": null,
     "obvious": false,
     "early": false,
-    "entity": null,
-    "why_now": null,
-    "angle": null,
+    "entity": "$NET",
+    "why_now": "Stock ticker spiking on X/trends24 at rank 11, stable from rank 10; Cloudflare stock symbol, no sports connection.",
+    "angle": "Suppress: not sports-related.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-03T15:41:51Z"
+   "enriched_at": "2026-12-09T02:20:01Z"
   },
   "thankful thursday": {
    "first_seen": "2026-12-03T15:41:51Z",
@@ -5932,7 +5932,7 @@
   },
   "jalen johnson": {
    "first_seen": "2026-12-05T03:25:57Z",
-   "last_seen": "2026-12-05T03:25:57Z",
+   "last_seen": "2026-12-09T02:20:01Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -5944,12 +5944,12 @@
     "obvious": false,
     "early": true,
     "entity": "Jalen Johnson",
-    "why_now": "NBA player; niche early signal; likely recent game performance or trade/roster news.",
-    "angle": "Early signal on emerging NBA player; tie to team narrative or breakout performance.",
+    "why_now": "NBA player spiking on X/trends24 with rank jump from 6 to 2; specific moment or stat driving surge unconfirmed.",
+    "angle": "Monitor for injury, trade rumor, breakout performance, or viral clip; early signal before mainstream coverage.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-05T03:25:57Z"
+   "enriched_at": "2026-12-09T02:20:01Z"
   },
   "jacksonville state": {
    "first_seen": "2026-12-05T03:25:57Z",
@@ -7911,8 +7911,9 @@
   },
   "paul george": {
    "first_seen": "2026-12-06T03:02:05Z",
-   "last_seen": "2026-12-06T03:02:05Z",
+   "last_seen": "2026-12-09T02:20:01Z",
    "sources_seen": [
+    "google",
     "trends24",
     "x"
    ],
@@ -7923,12 +7924,12 @@
     "obvious": false,
     "early": false,
     "entity": "Paul George",
-    "why_now": "NBA player Paul George's performance, injury update, or trade news; new entry suggests recent development.",
-    "angle": "Focus on a specific game moment, stat line, or injury report rather than general team news.",
+    "why_now": "Celtics defeated Hornets 105-99 on Dec 2; news recap: 'Paul George scores 21 as Celtics escape Hornets'.",
+    "angle": "Leverage Celtics' close win and Paul George's clutch scoring for playoff-race narrative.",
     "duplicate_of": null,
-    "market_id": null
+    "market_id": "7625142"
    },
-   "enriched_at": "2026-12-06T03:02:05Z"
+   "enriched_at": "2026-12-09T02:20:01Z"
   },
   "roscoe": {
    "first_seen": "2026-12-06T03:02:05Z",
@@ -8560,23 +8561,25 @@
   },
   "jayson tatum": {
    "first_seen": "2026-12-06T03:02:05Z",
-   "last_seen": "2026-12-06T03:02:05Z",
+   "last_seen": "2026-12-09T02:20:01Z",
    "sources_seen": [
-    "google"
+    "google",
+    "trends24",
+    "x"
    ],
    "enrichment": {
     "key": "jayson tatum",
     "sports": true,
     "league": "NBA",
     "obvious": false,
-    "early": false,
+    "early": true,
     "entity": "Jayson Tatum",
-    "why_now": "Celtics star Jayson Tatum providing injury recovery update; news titles show progress report.",
-    "angle": "Use Tatum's recovery quote as the hook; tie to Celtics playoff hopes narrative.",
+    "why_now": "NBA star spiking on X/trends24 at rank 9, new entry; likely game performance, stat line, or off-court moment.",
+    "angle": "Capture the specific performance or narrative angle before saturation; Celtics games drive consistent engagement.",
     "duplicate_of": null,
-    "market_id": null
+    "market_id": "7625142"
    },
-   "enriched_at": "2026-12-06T03:02:05Z"
+   "enriched_at": "2026-12-09T02:20:01Z"
   },
   "usc bowl game participation stance": {
    "first_seen": "2026-12-06T03:02:05Z",
@@ -11476,7 +11479,7 @@
   },
   "dickert": {
    "first_seen": "2026-12-08T02:49:34Z",
-   "last_seen": "2026-12-08T02:49:34Z",
+   "last_seen": "2026-12-09T02:20:01Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -11486,14 +11489,14 @@
     "sports": true,
     "league": "College Football",
     "obvious": false,
-    "early": false,
+    "early": true,
     "entity": "Jake Dickert",
-    "why_now": "College football coach trending; likely coaching hire, firing, or game strategy discussion.",
-    "angle": "Monitor college football coaching storyline or game strategy narrative.",
+    "why_now": "College football coach spiking on X/trends24 at rank 30, stable from rank 26; likely coaching news or game-related moment.",
+    "angle": "Monitor for coaching hire, firing, or game analysis; early signal for college football community.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-08T02:49:34Z"
+   "enriched_at": "2026-12-09T02:20:01Z"
   },
   "paul ryan": {
    "first_seen": "2026-12-08T02:49:34Z",
@@ -12765,9 +12768,11 @@
   },
   "nicky hilton": {
    "first_seen": "2026-12-08T14:00:49Z",
-   "last_seen": "2026-12-08T14:00:49Z",
+   "last_seen": "2026-12-09T02:20:01Z",
    "sources_seen": [
-    "google"
+    "google",
+    "trends24",
+    "x"
    ],
    "enrichment": {
     "key": "nicky hilton",
@@ -12776,12 +12781,12 @@
     "obvious": false,
     "early": false,
     "entity": "Nicky Hilton",
-    "why_now": "Nicky Hilton faces backlash for 'lobster salad' classism comment on podcast.",
-    "angle": null,
+    "why_now": "Celebrity spiking on X/trends24 at rank 8, dropped from rank 5; no sports connection.",
+    "angle": "Suppress: not sports-related.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-08T14:00:49Z"
+   "enriched_at": "2026-12-09T02:20:01Z"
   },
   "broc feeney": {
    "first_seen": "2026-12-08T14:00:49Z",
@@ -12862,86 +12867,1135 @@
     "market_id": null
    },
    "enriched_at": "2026-12-08T14:00:49Z"
+  },
+  "gunn": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "gunn",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Gunn",
+    "why_now": "Name spiking on X/trends24 at rank 3, dropped from rank 2; likely filmmaker James Gunn or athlete, context unclear.",
+    "angle": "Likely entertainment (James Gunn), not sports; suppress unless sports connection confirmed.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "reeves": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "reeves",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Reeves",
+    "why_now": "Name spiking on X/trends24 at rank 4, dropped from rank 3; likely actor Keanu Reeves or athlete, context unclear.",
+    "angle": "Likely entertainment (Keanu Reeves/Batman), not sports; suppress unless sports connection confirmed.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "wwenxt": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "wwenxt",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "WWE NXT",
+    "why_now": "WWE NXT hashtag trending on X/trends24 at rank 5, new entry; specific episode or storyline moment driving engagement.",
+    "angle": "Identify the on-air moment (match, promo, debut) and amplify before peak; wrestling fandom is highly engaged early.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "stein": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "stein",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": true,
+    "entity": "Marc Stein",
+    "why_now": "NBA insider/reporter spiking on X/trends24 at rank 6, stable from rank 4; likely major trade rumor or free-agency news.",
+    "angle": "Monitor for Stein's breaking NBA news; early signal for league-wide storyline.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "calvert": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "calvert",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Calvert",
+    "why_now": "Name spiking on X/trends24 at rank 7, jumped from rank 16; likely athlete or coach, specific sport/moment unclear.",
+    "angle": "Identify the specific athlete and sport; monitor for performance or news.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "swayman": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "swayman",
+    "sports": true,
+    "league": "NHL",
+    "obvious": false,
+    "early": true,
+    "entity": "Jeremy Swayman",
+    "why_now": "Bruins goaltender spiking on X/trends24 at rank 10, new entry; co-trending with Brady Tkachuk and Panthers suggests recent game.",
+    "angle": "Tie to recent Bruins-Panthers matchup; goalie performance or controversy angle for hockey engagement.",
+    "duplicate_of": null,
+    "market_id": "6966505"
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "brady tkachuk": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "google",
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "brady tkachuk",
+    "sports": true,
+    "league": "NHL",
+    "obvious": false,
+    "early": false,
+    "entity": "Brady Tkachuk",
+    "why_now": "Panthers forward scored hat trick; news titles confirm 'Brady Tkachuk's third hat trick gives Panthers record for team hat tricks in a season'.",
+    "angle": "Celebrate the historic hat-trick milestone and Panthers' season record; leverage the achievement for fan engagement.",
+    "duplicate_of": null,
+    "market_id": "6966505"
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "gamestop": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "gamestop",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "GameStop",
+    "why_now": "Retail company spiking on X/trends24 at rank 14, stable from rank 11; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "godzilla": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "godzilla",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Godzilla",
+    "why_now": "Movie/franchise spiking on X/trends24 at rank 15, dropped from rank 9; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "joe mixon": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "joe mixon",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Joe Mixon",
+    "why_now": "NFL running back spiking on X/trends24 at rank 16, stable from rank 14; likely recent game performance or injury update.",
+    "angle": "Monitor for injury status, trade news, or breakout game; early signal for fantasy and betting communities.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "stefan vaaks": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "stefan vaaks",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Stefan Vaaks",
+    "why_now": "Name spiking on X/trends24 at rank 17, dropped from rank 7; likely athlete or coach, specific sport/moment unclear.",
+    "angle": "Identify the specific athlete and sport; monitor for performance or news.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "jackson drake": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "jackson drake",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Jackson Drake",
+    "why_now": "Name spiking on X/trends24 at rank 18, new entry; no sports connection evident from co-trending or context.",
+    "angle": "Suppress: no sports angle identified.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "twitchrecap": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "twitchrecap",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "#twitchrecap",
+    "why_now": "Twitch annual recap hashtag spiking on X/trends24 at rank 19, dropped from rank 12; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "frank miller": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "frank miller",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Frank Miller",
+    "why_now": "Filmmaker spiking on X/trends24 at rank 20, dropped from rank 8; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "cozens": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "cozens",
+    "sports": true,
+    "league": "NHL",
+    "obvious": false,
+    "early": true,
+    "entity": "Dylan Cozens",
+    "why_now": "NHL player spiking on X/trends24 at rank 21, jumped from rank 39; likely recent game performance or trade rumor.",
+    "angle": "Monitor for breakout game or trade news; early signal for hockey community.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "payton pritchard": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "payton pritchard",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": true,
+    "entity": "Payton Pritchard",
+    "why_now": "Celtics guard spiking on X/trends24 at rank 22, new entry; news recap mentions 'Payton Pritchard shake off slumps' in Celtics win vs Hornets.",
+    "angle": "Highlight the bench player's redemption arc in recent Celtics victory; underdog narrative resonates with fans.",
+    "duplicate_of": null,
+    "market_id": "7625142"
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "moreno": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "moreno",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Moreno",
+    "why_now": "Name spiking on X/trends24 at rank 23, stable from rank 19; likely athlete or coach, specific sport/moment unclear from co-trending.",
+    "angle": "Identify the specific athlete and sport; monitor for performance or controversy.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "lacasadealfoke3": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "lacasadealfoke3",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "#LaCasaDeAlfoke3",
+    "why_now": "Spanish-language hashtag spiking on X/trends24 at rank 24, new entry; no sports connection evident.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "the ivy": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "the ivy",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "The Ivy",
+    "why_now": "Restaurant/venue spiking on X/trends24 at rank 25, dropped from rank 20; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "steven cheung": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "steven cheung",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Steven Cheung",
+    "why_now": "Political figure spiking on X/trends24 at rank 26, dropped from rank 21; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "nanny": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "nanny",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Nanny",
+    "why_now": "Generic term spiking on X/trends24 at rank 27, dropped from rank 18; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "bayern": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "bayern",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Bayern Munich",
+    "why_now": "Soccer club spiking on X/trends24 at rank 28, dropped from rank 13; likely recent match result or transfer news.",
+    "angle": "Monitor for Champions League performance or transfer activity; early signal for soccer community.",
+    "duplicate_of": null,
+    "market_id": "2772181"
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "the batman": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "the batman",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "The Batman",
+    "why_now": "Movie spiking on X/trends24 at rank 29, dropped from rank 23; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "cade tyson": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "cade tyson",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": true,
+    "entity": "Cade Tyson",
+    "why_now": "College basketball player spiking on X/trends24 at rank 31, dropped from rank 15; likely recent game performance or transfer news.",
+    "angle": "Monitor for breakout game, injury, or transfer; early signal for college basketball community.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "scream 8": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "scream 8",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Scream 8",
+    "why_now": "Movie spiking on X/trends24 at rank 32, jumped from rank 43; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "lobster": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "lobster",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Lobster",
+    "why_now": "Generic term spiking on X/trends24 at rank 33, dropped from rank 30; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "kingdom tower": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "kingdom tower",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Kingdom Tower",
+    "why_now": "Building/landmark spiking on X/trends24 at rank 34, dropped from rank 24; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "disclosure day": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "disclosure day",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Disclosure Day",
+    "why_now": "Political/UFO event spiking on X/trends24 at rank 35, dropped from rank 29; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "guy busick": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "guy busick",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Guy Busick",
+    "why_now": "Screenwriter spiking on X/trends24 at rank 36, new entry; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "dillingham": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "dillingham",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": true,
+    "entity": "Donovan Dillingham",
+    "why_now": "College basketball player spiking on X/trends24 at rank 37, jumped from rank 44; likely recent game performance or recruitment news.",
+    "angle": "Monitor for breakout performance or transfer; early signal for college basketball community.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "alan jackson": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "alan jackson",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Alan Jackson",
+    "why_now": "Country music artist spiking on X/trends24 at rank 38, new entry; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "downloading": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "downloading",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Downloading",
+    "why_now": "Generic term spiking on X/trends24 at rank 39, new entry; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "mapquest": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "mapquest",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "MapQuest",
+    "why_now": "Web service spiking on X/trends24 at rank 40, dropped from rank 27; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "batman 2": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "batman 2",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Batman 2",
+    "why_now": "Movie spiking on X/trends24 at rank 41, dropped from rank 28; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "greer": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "greer",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Greer",
+    "why_now": "Name spiking on X/trends24 at rank 42, new entry; no sports connection evident.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "prolific": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "prolific",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Prolific",
+    "why_now": "Generic term spiking on X/trends24 at rank 43, new entry; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "tyrique": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "tyrique",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Tyrique",
+    "why_now": "Name spiking on X/trends24 at rank 44, new entry; no sports connection evident.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "electoral college": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "electoral college",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Electoral College",
+    "why_now": "Political system spiking on X/trends24 at rank 45, dropped from rank 34; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "ncis": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "ncis",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "#NCIS",
+    "why_now": "TV show hashtag spiking on X/trends24 at rank 46, new entry; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "luke wilson": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "luke wilson",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Luke Wilson",
+    "why_now": "Actor spiking on X/trends24 at rank 47, new entry; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "battinson": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "battinson",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Battinson",
+    "why_now": "Batman nickname spiking on X/trends24 at rank 48, new entry; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "clayface": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "clayface",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Clayface",
+    "why_now": "Batman villain spiking on X/trends24 at rank 49, new entry; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "fsd v15": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "fsd v15",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "FSD v15",
+    "why_now": "Tesla software spiking on X/trends24 at rank 50, dropped from rank 41; no sports connection.",
+    "angle": "Suppress: not sports-related.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "purdue vs wisconsin": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "purdue vs wisconsin",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": true,
+    "early": false,
+    "entity": "Purdue vs Wisconsin",
+    "why_now": "Scheduled Big Ten matchup; news titles are generic pre-game logistics ('Wisconsin to return home for Big Ten play', 'Purdue Visits Wisconsin').",
+    "angle": "Suppress: pure game-day search with no specific storyline, stat anomaly, or narrative hook.",
+    "duplicate_of": null,
+    "market_id": "7302574"
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "jim valvano": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "jim valvano",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "Jimmy V Classic",
+    "why_now": "News titles reference 'Jimmy V Classic' tournament; Houston vs Alabama game highlights; coach Kelvin Sampson article on why the event matters.",
+    "angle": "Tie to the Jimmy V Classic charity tournament; emphasize the legacy and emotional significance for college basketball fans.",
+    "duplicate_of": null,
+    "market_id": "7302525"
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "oakland vs arkansas": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "oakland vs arkansas",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": true,
+    "early": false,
+    "entity": "Arkansas vs Oakland",
+    "why_now": "Scheduled college basketball game; news titles are generic pre-game logistics ('MBB Preview', 'How to watch, betting line').",
+    "angle": "Suppress: pure game-day search with no specific storyline or angle.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "lindsay lohan": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "lindsay lohan",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Lindsay Lohan",
+    "why_now": "Celebrity spiking on Google; news titles reference 'F1 Abu Dhabi', 'F1 Ready', fashion at Formula 1 event.",
+    "angle": "Tie to F1 Abu Dhabi Grand Prix; celebrity fashion/presence at major motorsports event.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "uab basketball": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "uab basketball",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": true,
+    "early": false,
+    "entity": "UAB Blazers",
+    "why_now": "Scheduled college basketball game (Belmont vs UAB); news titles are generic pre-game logistics and predictions.",
+    "angle": "Suppress: pure game-day search with no specific storyline or angle.",
+    "duplicate_of": null,
+    "market_id": "7302514"
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "liga dimayor": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "liga dimayor",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Atlético Nacional",
+    "why_now": "Colombian soccer news; titles reference 'Limpieza en Nacional' (cleanup at Nacional) and roster changes for 2027 after elimination.",
+    "angle": "Cover the roster overhaul and fan sentiment shift; early signal of major team restructuring in South American soccer.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "zuby ejiofor": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "zuby ejiofor",
+    "sports": true,
+    "league": "NBA",
+    "obvious": false,
+    "early": true,
+    "entity": "Zuby Ejiofor",
+    "why_now": "Hawks rookie spiking on Google; news titles: 'Zuby Ejiofor's and-1 ties it for the Hawks', 'trending up recently', 'stands out in MSG homecoming'.",
+    "angle": "Highlight the rookie's breakout performance and MSG homecoming story; early signal before mainstream coverage.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
+  },
+  "viljami marjala": {
+   "first_seen": "2026-12-09T02:20:01Z",
+   "last_seen": "2026-12-09T02:20:01Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "viljami marjala",
+    "sports": true,
+    "league": "NHL",
+    "obvious": false,
+    "early": true,
+    "entity": "Viljami Marjala",
+    "why_now": "Oilers forward spiking on Google; news titles discuss roster move after Zach Hyman placed on IR; 'What do the Edmonton Oilers have in forward Viljami Marjala?'",
+    "angle": "Cover the Oilers' depth challenge and Marjala's opportunity; early signal of roster impact from injury.",
+    "duplicate_of": null,
+    "market_id": "6966545"
+   },
+   "enriched_at": "2026-12-09T02:20:01Z"
   }
  },
  "x_usage": {
-  "2026-12-01": 0,
   "2026-12-02": 0,
   "2026-12-03": 0,
   "2026-12-04": 0,
   "2026-12-05": 0,
   "2026-12-06": 0,
   "2026-12-07": 0,
-  "2026-12-08": 0
+  "2026-12-08": 0,
+  "2026-12-09": 0
  },
  "prev_x_trends": [
-  "Good Tuesday",
-  "Jun Maeda",
-  "Taco Tuesday",
-  "Angel Beats",
-  "Senate in 2028",
-  "#disneystandswithabuser",
-  "#LADSFesteringCultFandom",
-  "CLANNAD",
-  "Rep. Alexandria Ocasio-Cortez",
-  "#北京应严打上海叠纸毒性饭圈",
-  "hobi",
-  "Immaculate Conception",
-  "#TuesdayMotivation",
-  "Jerry",
-  "Ulrich Siegmund",
-  "#HappybirthdayNickiMinaj",
-  "Happy Taco",
-  "Saxony-Anhalt",
-  "John Lennon",
-  "Far-right",
-  "hoseok",
-  "Senator AOC",
-  "Happy Birthday Queen",
-  "Jimmy Johnson",
-  "Philo",
-  "Hanni",
-  "Paul Ryan",
-  "NewJeans",
-  "Queen of Rap",
-  "Tax the Rich",
-  "At World",
-  "Samantha Power",
-  "Boosie",
-  "Tapper",
-  "Bread",
-  "Bosch",
-  "Happy Birthday Barron",
-  "Minji",
-  "Manchester City",
-  "FOMC",
-  "Al Green",
-  "Norm",
-  "Kennedy Center",
-  "HappyWan",
-  "Andy Garcia",
-  "Hemp",
-  "Age of Ultron",
-  "Poole",
-  "crossfire hurricane",
-  "Attempted"
+  "Cloudflare",
+  "Jalen Johnson",
+  "Gunn",
+  "Reeves",
+  "#WWENXT",
+  "Stein",
+  "CALVERT",
+  "Nicky Hilton",
+  "Jayson Tatum",
+  "Swayman",
+  "$NET",
+  "Red Cross",
+  "Brady Tkachuk",
+  "GameStop",
+  "Godzilla",
+  "Joe Mixon",
+  "Stefan Vaaks",
+  "Jackson Drake",
+  "#twitchrecap",
+  "Frank Miller",
+  "Cozens",
+  "Payton Pritchard",
+  "Moreno",
+  "#LaCasaDeAlfoke3",
+  "The Ivy",
+  "Steven Cheung",
+  "Nanny",
+  "Bayern",
+  "The Batman",
+  "Dickert",
+  "Cade Tyson",
+  "Scream 8",
+  "Lobster",
+  "Kingdom Tower",
+  "Disclosure Day",
+  "Guy Busick",
+  "Dillingham",
+  "Alan Jackson",
+  "Downloading",
+  "MapQuest",
+  "Batman 2",
+  "Greer",
+  "Prolific",
+  "Tyrique",
+  "Electoral College",
+  "#NCIS",
+  "Luke Wilson",
+  "Battinson",
+  "Clayface",
+  "FSD v15"
  ],
  "suppressed": [
-  {
-   "key": "jaguars",
-   "reason": "Team name in co-trending list; game or roster news but no specific viral moment identified.",
-   "at": "2026-11-23T02:22:09Z"
-  },
-  {
-   "key": "raiders",
-   "reason": "Team name in co-trending list; likely game or roster news but no specific story identified.",
-   "at": "2026-11-23T02:22:09Z"
-  },
-  {
-   "key": "broncos",
-   "reason": "Team name in co-trending list; game or roster news but no specific viral moment identified.",
-   "at": "2026-11-23T02:22:09Z"
-  },
   {
    "key": "jets",
    "reason": "Team name in co-trending list; likely game or coaching news but no specific story identified.",
@@ -13926,6 +14980,21 @@
    "key": "monday night football",
    "reason": "Scheduled broadcast on Monday; no specific game moment or storyline identified.",
    "at": "2026-12-08T02:49:34Z"
+  },
+  {
+   "key": "purdue vs wisconsin",
+   "reason": "Scheduled Big Ten matchup; news titles are generic pre-game logistics ('Wisconsin to return home for Big Ten play', 'Purdue Visits Wisconsin').",
+   "at": "2026-12-09T02:20:01Z"
+  },
+  {
+   "key": "oakland vs arkansas",
+   "reason": "Scheduled college basketball game; news titles are generic pre-game logistics ('MBB Preview', 'How to watch, betting line').",
+   "at": "2026-12-09T02:20:01Z"
+  },
+  {
+   "key": "uab basketball",
+   "reason": "Scheduled college basketball game (Belmont vs UAB); news titles are generic pre-game logistics and predictions.",
+   "at": "2026-12-09T02:20:01Z"
   }
  ],
  "slack_posted": {
