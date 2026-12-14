@@ -2,7 +2,7 @@
  "trends": {
   "49ers": {
    "first_seen": "2026-11-09T01:29:55Z",
-   "last_seen": "2026-12-07T03:05:10Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -14,33 +14,12 @@
     "obvious": true,
     "early": false,
     "entity": "San Francisco 49ers",
-    "why_now": "Team name trending; no specific storyline identified.",
-    "angle": "Suppress unless a specific game result or roster move is confirmed.",
+    "why_now": "NFL team name trending; no specific game or storyline evident from co-trending.",
+    "angle": "Monitor for 49ers-specific news before treating as trend.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "sunday night football": {
-   "first_seen": "2026-11-16T01:37:54Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "sunday night football",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Sunday Night Football",
-    "why_now": "Scheduled broadcast; trending as weekly program.",
-    "angle": "Suppress as generic program reference unless a specific game moment or storyline emerges.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "jeremiah smith": {
    "first_seen": "2026-11-21T19:58:39Z",
@@ -63,30 +42,9 @@
    },
    "enriched_at": "2026-12-13T05:05:39Z"
   },
-  "arsenal": {
-   "first_seen": "2026-11-21T19:58:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "arsenal",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": false,
-    "entity": "Arsenal FC",
-    "why_now": "Soccer team trending with Arteta (manager); likely Premier League match or managerial news.",
-    "angle": "Identify the specific match moment or Arteta quote/decision.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
   "giants": {
    "first_seen": "2026-11-23T02:22:09Z",
-   "last_seen": "2026-12-07T03:05:10Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -98,55 +56,12 @@
     "obvious": true,
     "early": false,
     "entity": "New York Giants",
-    "why_now": "Team name trending; no specific storyline identified.",
-    "angle": "Suppress unless a specific game result or roster move is confirmed.",
+    "why_now": "NFL team name trending; no specific game or storyline evident.",
+    "angle": "Monitor for Giants-specific news (trades, injuries, playoff scenarios) before treating as trend.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "jj mccarthy": {
-   "first_seen": "2026-11-23T02:22:09Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "google",
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "jj mccarthy",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "JJ McCarthy",
-    "why_now": "Michigan QB trending with Michigan, Big Ten, bowl context; likely postseason news or bowl game announcement.",
-    "angle": "Capture McCarthy's bowl game performance or draft stock narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "justin jefferson": {
-   "first_seen": "2026-11-23T11:57:49Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "justin jefferson",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Justin Jefferson",
-    "why_now": "WR trending; likely big catch, TD, or yardage milestone in Week 12.",
-    "angle": "Capture specific reception or stat line; use if a standout performance or injury angle exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "wweraw": {
    "first_seen": "2026-11-24T00:37:41Z",
@@ -168,28 +83,6 @@
     "market_id": null
    },
    "enriched_at": "2026-12-08T02:49:34Z"
-  },
-  "zac taylor": {
-   "first_seen": "2026-11-24T00:37:41Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "google",
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "zac taylor",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Zac Taylor",
-    "why_now": "Bengals coach trending; likely tied to Week 13 game vs Browns or coaching decision/quote.",
-    "angle": "Identify the specific coaching moment or controversial call; coach names alone are too obvious.",
-    "duplicate_of": null,
-    "market_id": "7247814"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
   },
   "good wednesday": {
    "first_seen": "2026-11-25T12:16:51Z",
@@ -276,48 +169,6 @@
    },
    "enriched_at": "2026-12-08T02:49:34Z"
   },
-  "big ten": {
-   "first_seen": "2026-11-29T11:39:03Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "big ten",
-    "sports": true,
-    "league": "College Football",
-    "obvious": true,
-    "early": false,
-    "entity": "Big Ten Conference",
-    "why_now": "Conference name trending; likely bowl game announcements or playoff implications.",
-    "angle": "Suppress unless tied to specific conference moment; plain conference name is too obvious.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "texans": {
-   "first_seen": "2026-11-29T21:11:04Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "texans",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Houston Texans",
-    "why_now": "Texans trending; likely Week 12 game activity or playoff positioning.",
-    "angle": "Identify specific game moment, stat, or storyline; use if available.",
-    "duplicate_of": null,
-    "market_id": "7247834"
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
   "skol": {
    "first_seen": "2026-11-29T21:11:04Z",
    "last_seen": "2026-12-11T06:26:25Z",
@@ -339,51 +190,9 @@
    },
    "enriched_at": "2026-12-11T06:26:25Z"
   },
-  "dolphins": {
-   "first_seen": "2026-11-29T21:11:04Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "dolphins",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Miami Dolphins",
-    "why_now": "Team name trending; no specific storyline identified.",
-    "angle": "Suppress unless a specific game result or roster move is confirmed.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "carnell tate": {
-   "first_seen": "2026-11-29T21:11:04Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "carnell tate",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Carnell Tate",
-    "why_now": "Bears WR trending with Caleb Williams and Jaylon Johnson; likely a catch, TD, or defensive play in Week 13 game.",
-    "angle": "Ride the momentum of a breakout receiver performance or rookie highlight before mainstream saturation.",
-    "duplicate_of": null,
-    "market_id": "7247813"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
   "seahawks": {
    "first_seen": "2026-11-30T03:12:05Z",
-   "last_seen": "2026-12-08T02:49:34Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -395,33 +204,12 @@
     "obvious": true,
     "early": false,
     "entity": "Seattle Seahawks",
-    "why_now": "Team name trending alongside game hashtag; no specific moment or angle beyond scheduled game.",
-    "angle": null,
-    "duplicate_of": "dalvssea",
-    "market_id": "7280558"
-   },
-   "enriched_at": "2026-12-08T02:49:34Z"
-  },
-  "browns": {
-   "first_seen": "2026-11-30T03:12:05Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "browns",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Cleveland Browns",
-    "why_now": "Team hashtag trending; likely Week 13 game vs Bengals or roster/coaching update.",
-    "angle": "Suppress unless tied to specific moment; plain hashtag is too obvious.",
+    "why_now": "NFL team name trending; no specific game or storyline evident.",
+    "angle": "Monitor for Seahawks-specific news before treating as trend.",
     "duplicate_of": null,
-    "market_id": "7247814"
+    "market_id": null
    },
-   "enriched_at": "2026-12-06T21:07:39Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "seattle": {
    "first_seen": "2026-11-30T03:12:05Z",
@@ -443,69 +231,6 @@
     "market_id": "7280558"
    },
    "enriched_at": "2026-12-08T02:49:34Z"
-  },
-  "dawgpound": {
-   "first_seen": "2026-11-30T03:12:05Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "dawgpound",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Georgia Bulldogs",
-    "why_now": "#DawgPound is Georgia's fanbase; trending with bowl/playoff context; likely postseason news.",
-    "angle": "Capture Georgia football's bowl destination or playoff narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "blough": {
-   "first_seen": "2026-11-30T03:12:05Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "blough",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Davis Blough",
-    "why_now": "Backup QB name spiking; likely injury to starter or emergency appearance in Week 13.",
-    "angle": "Capture the underdog backup QB narrative if he enters a game; ride the meme potential.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "cardinals": {
-   "first_seen": "2026-11-30T03:12:05Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "cardinals",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Arizona Cardinals",
-    "why_now": "Team name trending; no specific angle visible.",
-    "angle": "Suppress as generic team reference unless a specific game or roster story emerges.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
   },
   "chad gable": {
    "first_seen": "2026-12-01T03:37:44Z",
@@ -676,27 +401,6 @@
    },
    "enriched_at": "2026-12-10T06:35:45Z"
   },
-  "andy dalton": {
-   "first_seen": "2026-12-04T21:24:05Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "andy dalton",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Andy Dalton",
-    "why_now": "Veteran backup QB trending; likely injury to starter or emergency appearance in Week 13.",
-    "angle": "Capture the veteran backup narrative or meme if he enters a game.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
   "kennedy center": {
    "first_seen": "2026-12-04T21:24:05Z",
    "last_seen": "2026-12-08T14:00:49Z",
@@ -717,48 +421,6 @@
     "market_id": null
    },
    "enriched_at": "2026-12-08T14:00:49Z"
-  },
-  "kedon slovis": {
-   "first_seen": "2026-12-04T21:24:05Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "kedon slovis",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Kedon Slovis",
-    "why_now": "Backup QB trending; likely emergency starter or injury-related storyline.",
-    "angle": "If he got playing time or threw a key pass, use it; otherwise suppress.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "bill gates": {
-   "first_seen": "2026-12-04T21:24:05Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "bill gates",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "Bill Gates",
-    "why_now": "Non-sports figure; no sports connection in co-trending list.",
-    "angle": "Not sports-related; exclude from sports trend radar.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
   },
   "uconn": {
    "first_seen": "2026-12-05T03:25:57Z",
@@ -824,27 +486,6 @@
    },
    "enriched_at": "2026-12-12T06:24:04Z"
   },
-  "georgia": {
-   "first_seen": "2026-12-06T03:02:05Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "georgia",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Georgia Bulldogs",
-    "why_now": "College football team trending with bowl/playoff context; likely postseason news or playoff implications.",
-    "angle": "Capture Georgia's bowl destination or playoff narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
   "aewcollision": {
    "first_seen": "2026-12-06T03:02:05Z",
    "last_seen": "2026-12-13T05:05:39Z",
@@ -908,48 +549,6 @@
     "market_id": null
    },
    "enriched_at": "2026-12-12T06:24:04Z"
-  },
-  "cignetti": {
-   "first_seen": "2026-12-06T03:02:05Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "cignetti",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Curt Cignetti",
-    "why_now": "Indiana HC trending with Indiana, Big Ten, Rose Bowl context; likely bowl game announcement or playoff news.",
-    "angle": "Capture Cignetti's coaching narrative and Indiana's postseason destination.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "notre dame": {
-   "first_seen": "2026-12-06T03:02:05Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "notre dame",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Notre Dame Fighting Irish",
-    "why_now": "College football team trending with bowl/playoff context; likely postseason news or playoff implications.",
-    "angle": "Capture Notre Dame's bowl destination or playoff narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
   },
   "sea lions": {
    "first_seen": "2026-12-06T03:02:05Z",
@@ -1017,7 +616,7 @@
   },
   "bengals": {
    "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -1029,415 +628,16 @@
     "obvious": true,
     "early": false,
     "entity": "Cincinnati Bengals",
-    "why_now": "Team name in top trending; likely tied to Week 13 game vs Browns or roster/coaching news.",
-    "angle": "Monitor for specific game moment, injury, or quote—plain team name alone is too generic.",
-    "duplicate_of": null,
-    "market_id": "7247814"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "caleb": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "caleb",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Caleb Williams",
-    "why_now": "Caleb Williams (Bears QB) spiking alongside Carnell Tate, Jaylon Johnson INT; likely a specific play or performance moment in Week 13 vs Jaguars.",
-    "angle": "Identify the viral play or stat (TD pass, turnover, or meme reaction) and amplify before saturation.",
-    "duplicate_of": null,
-    "market_id": "7247813"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "indiana": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "indiana",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Indiana Hoosiers",
-    "why_now": "Spiking with Cignetti (coach), Big Ten, and Rose Bowl; likely bowl game announcement or playoff/postseason positioning.",
-    "angle": "Capture the college football narrative around Indiana's season trajectory and bowl destination.",
+    "why_now": "NFL team name trending; no specific game or storyline evident.",
+    "angle": "Monitor for Bengals-specific news before treating as trend.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "jayden daniels": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "jayden daniels",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Jayden Daniels",
-    "why_now": "Commanders QB trending high; likely Week 13 performance, injury update, or playoff implications.",
-    "angle": "Highlight a specific stat, comeback moment, or injury concern tied to Commanders' playoff push.",
-    "duplicate_of": null,
-    "market_id": "7247829"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "zvada": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "zvada",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": true,
-    "entity": "Zvada",
-    "why_now": "Spiking on X/Trends24 with no prior rank; niche college player or coach name; driver unconfirmed.",
-    "angle": "Investigate quickly on college football forums and team social media to catch early meme or viral moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "dabears": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "dabears",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Chicago Bears",
-    "why_now": "Team hashtag trending; likely Week 13 game vs Jaguars or roster/coaching storyline.",
-    "angle": "Wait for specific moment (play, quote, injury) before engaging; plain hashtag is too obvious.",
-    "duplicate_of": null,
-    "market_id": "7247813"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "provo": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "provo",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Brigham Young University (Provo)",
-    "why_now": "BYU location trending with Big Ten, Rose Bowl, and college football context; likely bowl game or playoff news.",
-    "angle": "Tie to BYU's postseason destination and fan reaction; capture the college football narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "titans": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "titans",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Tennessee Titans",
-    "why_now": "Team name trending; likely Week 13 game vs Commanders or roster/coaching update.",
-    "angle": "Suppress unless tied to specific moment; plain team name is too generic.",
-    "duplicate_of": null,
-    "market_id": "7247829"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "jags": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "jags",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Jacksonville Jaguars",
-    "why_now": "Team name trending; likely Week 13 game vs Bears or roster/coaching update.",
-    "angle": "Suppress unless tied to specific moment; plain team name is too generic.",
-    "duplicate_of": null,
-    "market_id": "7247813"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "mariota": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "mariota",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Marcus Mariota",
-    "why_now": "Backup/veteran QB name spiking; likely injury to starter or emergency appearance in Week 13.",
-    "angle": "Capture the veteran backup narrative or meme if he enters a game.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "shedeur": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "shedeur",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Shedeur Sanders",
-    "why_now": "Colorado QB trending with Big Ten, bowl game context; likely postseason announcement or playoff implications.",
-    "angle": "Tie to Shedeur's draft stock or bowl game destination; capture the college football narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "mcfadden": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "mcfadden",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": true,
-    "entity": "McFadden",
-    "why_now": "Spiking with college football context (Big Ten, bowl games); specific player or coach unclear.",
-    "angle": "Investigate college football forums quickly to identify the viral moment before it peaks.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "raisehail": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "raisehail",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Maryland Terrapins",
-    "why_now": "#RaiseHail is Maryland's slogan; trending with Big Ten and bowl context; likely postseason news.",
-    "angle": "Capture Maryland football's bowl destination or playoff narrative.",
-    "duplicate_of": null,
-    "market_id": "7247102"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "justin herbert": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "justin herbert",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Justin Herbert",
-    "why_now": "Chargers QB trending; likely Week 13 performance, injury, or playoff implications.",
-    "angle": "Highlight a specific stat or moment tied to Chargers' playoff push.",
-    "duplicate_of": null,
-    "market_id": "7247828"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "von miller": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "von miller",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Von Miller",
-    "why_now": "Edge rusher trending; likely Week 13 sack, injury, or free agency speculation.",
-    "angle": "Capture a specific defensive moment or contract/trade rumor.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "sewell": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "sewell",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Penei Sewell",
-    "why_now": "Lions OT trending; likely injury, performance moment, or contract news in Week 13.",
-    "angle": "Highlight a specific play or injury concern tied to Lions' playoff run.",
-    "duplicate_of": null,
-    "market_id": "7247812"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "rose bowl": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "rose bowl",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Rose Bowl",
-    "why_now": "Bowl game trending with Big Ten, Indiana, Provo context; likely bowl matchup announcement.",
-    "angle": "Capture the college football narrative around Rose Bowl participants and fan reactions.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "dan quinn": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "dan quinn",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Dan Quinn",
-    "why_now": "Commanders HC trending; likely Week 13 game vs Titans or coaching decision/quote.",
-    "angle": "Identify the specific coaching moment or controversial call.",
-    "duplicate_of": null,
-    "market_id": "7247829"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "tennessee": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "tennessee",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Tennessee Volunteers",
-    "why_now": "College football team trending with bowl/playoff context; likely postseason news or Neyland Stadium reference.",
-    "angle": "Capture Tennessee football's bowl destination or playoff narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "trevor lawrence": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "trevor lawrence",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Trevor Lawrence",
-    "why_now": "Jaguars QB trending with Jaylon Johnson INT; likely Week 13 performance vs Bears or turnover moment.",
-    "angle": "Highlight a specific play or stat tied to Jaguars' game.",
-    "duplicate_of": null,
-    "market_id": "7247813"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "gopackgo": {
    "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -1449,333 +649,20 @@
     "obvious": true,
     "early": false,
     "entity": "Green Bay Packers",
-    "why_now": "Team hashtag trending; likely Week 13 game vs Saints or roster/coaching update.",
-    "angle": "Suppress unless tied to specific moment; plain hashtag is too obvious.",
-    "duplicate_of": null,
-    "market_id": "7247819"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "christian watson": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "christian watson",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Christian Watson",
-    "why_now": "Packers WR trending; cleared from concussion protocol per Google news; likely Week 13 game vs Saints.",
-    "angle": "Highlight Watson's return and impact on Packers' passing game.",
-    "duplicate_of": null,
-    "market_id": "7247819"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "carson schwesinger": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "carson schwesinger",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": true,
-    "entity": "Carson Schwesinger",
-    "why_now": "Spiking with college football context; specific player or moment unclear; driver unconfirmed.",
-    "angle": "Investigate college football forums quickly to identify the viral moment.",
-    "duplicate_of": null,
+    "why_now": "Packers fan rallying hashtag; standard game-day trending.",
+    "angle": "Use for fan engagement and team spirit content; not a unique story driver.",
+    "duplicate_of": "packers",
     "market_id": null
    },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "jaguars": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "jaguars",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Jacksonville Jaguars",
-    "why_now": "Team name trending; likely Week 13 game vs Bears or roster/coaching update.",
-    "angle": "Suppress unless tied to specific moment; plain team name is too generic.",
-    "duplicate_of": "jags",
-    "market_id": "7247813"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "zavion thomas": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "zavion thomas",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": true,
-    "entity": "Zavion Thomas",
-    "why_now": "Spiking with college football context; specific player or moment unclear; driver unconfirmed.",
-    "angle": "Investigate college football forums quickly to identify the viral moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "big 10": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "big 10",
-    "sports": true,
-    "league": "College Football",
-    "obvious": true,
-    "early": false,
-    "entity": "Big Ten Conference",
-    "why_now": "Conference name trending (alternate spelling); likely bowl game announcements or playoff implications.",
-    "angle": "Suppress unless tied to specific conference moment; plain conference name is too obvious.",
-    "duplicate_of": "big ten",
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "michigan": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "michigan",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Michigan Wolverines",
-    "why_now": "College football team trending with Big Ten, bowl context; likely postseason news or playoff implications.",
-    "angle": "Capture Michigan's bowl destination or playoff narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "neyland": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "neyland",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Neyland Stadium",
-    "why_now": "Tennessee's stadium trending with Tennessee, bowl context; likely postseason news or stadium-related moment.",
-    "angle": "Capture Tennessee football's postseason narrative tied to Neyland.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "austin booker": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "austin booker",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": true,
-    "entity": "Austin Booker",
-    "why_now": "Spiking with college football context; specific player or moment unclear; driver unconfirmed.",
-    "angle": "Investigate college football forums quickly to identify the viral moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "arteta": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "arteta",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": false,
-    "entity": "Mikel Arteta",
-    "why_now": "Arsenal manager trending; likely Premier League match or managerial decision/quote.",
-    "angle": "Identify the specific match moment or tactical decision.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "cam lewis": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "cam lewis",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": true,
-    "entity": "Cam Lewis",
-    "why_now": "Spiking with college football context; specific player or moment unclear; driver unconfirmed.",
-    "angle": "Investigate college football forums quickly to identify the viral moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "ja": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "ja",
-    "sports": true,
-    "league": "NBA",
-    "obvious": false,
-    "early": false,
-    "entity": "Ja Morant",
-    "why_now": "NBA player nickname trending; likely Week 13 game performance or injury/suspension update.",
-    "angle": "Identify the specific game moment or off-court news.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "keenan allen": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "keenan allen",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Keenan Allen",
-    "why_now": "WR trending; likely Week 13 game performance or injury update.",
-    "angle": "Highlight a specific catch or stat tied to his team's game.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "matt lafleur": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "matt lafleur",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Matt LaFleur",
-    "why_now": "Packers HC trending; likely Week 13 game vs Saints or coaching decision/quote.",
-    "angle": "Identify the specific coaching moment or controversial call.",
-    "duplicate_of": null,
-    "market_id": "7247819"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "dre greenlaw": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "dre greenlaw",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Dre Greenlaw",
-    "why_now": "49ers LB trending; likely Week 13 game performance or injury update.",
-    "angle": "Highlight a specific defensive moment or injury concern.",
-    "duplicate_of": null,
-    "market_id": "7247824"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "huzzie": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "huzzie",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": true,
-    "entity": "Huzzie",
-    "why_now": "Spiking on X/Trends24 with no prior rank; niche college player or coach name; driver unconfirmed.",
-    "angle": "Investigate college football forums quickly to identify the viral moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "matthew golden": {
    "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
-    "google"
+    "google",
+    "trends24",
+    "x"
    ],
    "enrichment": {
     "key": "matthew golden",
@@ -1784,32 +671,12 @@
     "obvious": false,
     "early": false,
     "entity": "Matthew Golden",
-    "why_now": "Packers WR spiking on Google; cleared from concussion protocol per news; likely Week 13 game vs Saints.",
-    "angle": "Highlight Golden's return and impact on Packers' passing game.",
-    "duplicate_of": null,
-    "market_id": "7247819"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "how old is tiger woods": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "how old is tiger woods",
-    "sports": true,
-    "league": "Golf",
-    "obvious": false,
-    "early": false,
-    "entity": "Tiger Woods",
-    "why_now": "Google search query spiking; Tiger competing in Hero World Challenge per news; likely performance or age-related commentary.",
-    "angle": "Capture Tiger's comeback narrative and age-defying performance at Hero World Challenge.",
+    "why_now": "Bills RB/receiver trending with offensive group; suggests role in game plan or performance.",
+    "angle": "Track Golden's snap count and production as a potential breakout or depth-chart story.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-06T21:07:39Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "macaulay culkin": {
    "first_seen": "2026-12-06T21:07:39Z",
@@ -1831,91 +698,13 @@
    },
    "enriched_at": "2026-12-08T02:49:34Z"
   },
-  "isaiah likely": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "isaiah likely",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Isaiah Likely",
-    "why_now": "Giants TE trending on Google; likely Week 13 game performance or offensive role expansion per news.",
-    "angle": "Highlight Likely's increased involvement in Giants' offense.",
-    "duplicate_of": null,
-    "market_id": "7247824"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "chris olave": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "chris olave",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Chris Olave",
-    "why_now": "Saints WR trending on Google; hit 1,000 yards vs Packers per news; likely Week 13 milestone moment.",
-    "angle": "Highlight Olave's 1,000-yard milestone and Saints' passing game.",
-    "duplicate_of": null,
-    "market_id": "7247819"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "cj west": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "cj west",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "CJ West",
-    "why_now": "49ers player trending on Google; NFL fined for late hit per news; likely Week 13 penalty or disciplinary moment.",
-    "angle": "Highlight the controversial penalty and 49ers' defensive intensity.",
-    "duplicate_of": null,
-    "market_id": "7247824"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "jaylon johnson": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "jaylon johnson",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Jaylon Johnson",
-    "why_now": "Bears CB trending on Google; 2nd INT of season vs Caleb Williams per news; likely Week 13 defensive play.",
-    "angle": "Highlight Johnson's interception and Bears' defense vs Caleb Williams.",
-    "duplicate_of": null,
-    "market_id": "7247813"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
   "xavier mckinney": {
    "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
-    "google"
+    "google",
+    "trends24",
+    "x"
    ],
    "enrichment": {
     "key": "xavier mckinney",
@@ -1924,56 +713,16 @@
     "obvious": false,
     "early": false,
     "entity": "Xavier McKinney",
-    "why_now": "Packers S trending on Google; roster move per news; likely injury or depth chart update.",
-    "angle": "Highlight Packers' secondary depth or injury concern.",
-    "duplicate_of": null,
-    "market_id": "7247819"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "olivia culpo": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "olivia culpo",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Olivia Culpo",
-    "why_now": "WAG trending on Google; Christian McCaffrey's wife at 49ers game per news; sports-adjacent celebrity moment.",
-    "angle": "Capture the celebrity/WAG angle and family moment at 49ers game.",
-    "duplicate_of": null,
-    "market_id": "7247824"
-   },
-   "enriched_at": "2026-12-06T21:07:39Z"
-  },
-  "jordan davis": {
-   "first_seen": "2026-12-06T21:07:39Z",
-   "last_seen": "2026-12-06T21:07:39Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "jordan davis",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Jordan Davis",
-    "why_now": "Spiking on Google with no news titles; likely 49ers DT or other NFL player; driver unconfirmed.",
-    "angle": "Investigate quickly to identify the specific game moment or news.",
+    "why_now": "Packers S trending with team; suggests defensive performance or coverage storyline.",
+    "angle": "Track McKinney's interceptions, tackles, or pass breakups as a defensive highlight.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-06T21:07:39Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "bills": {
    "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "google",
     "trends24",
@@ -1983,19 +732,19 @@
     "key": "bills",
     "sports": true,
     "league": "NFL",
-    "obvious": false,
+    "obvious": true,
     "early": false,
-    "entity": "Bills vs Chiefs Week 12 fines",
-    "why_now": "NFL fined 2 Chiefs players for unnecessary roughness in Bills' victory; disciplinary action driving discussion.",
-    "angle": "Highlight the controversial fines and what plays triggered them—frame as officiating debate or player conduct story.",
+    "entity": "Buffalo Bills",
+    "why_now": "Scheduled game vs Packers; team name trending as part of game event.",
+    "angle": "Reserve for post-game analysis or specific team storyline (playoff implications, roster moves).",
     "duplicate_of": null,
-    "market_id": "7247834"
+    "market_id": "7442392"
    },
-   "enriched_at": "2026-12-07T03:05:10Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "josh allen": {
    "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -2004,15 +753,15 @@
     "key": "josh allen",
     "sports": true,
     "league": "NFL",
-    "obvious": true,
+    "obvious": false,
     "early": false,
     "entity": "Josh Allen",
-    "why_now": "Trending alongside Bills-Chiefs game; likely post-game performance or stats, but no specific moment identified.",
-    "angle": "If a specific play, stat line, or quote emerges, use it; otherwise suppress as generic player name during game week.",
+    "why_now": "Bills QB trending alongside Packers game; co-trending with Joe Brady, Keon Coleman, and James Cook suggests offensive storyline or performance angle.",
+    "angle": "Capture Allen's performance narrative (stats, clutch moments, or offensive scheme changes) as the game unfolds.",
     "duplicate_of": null,
-    "market_id": null
+    "market_id": "7509473"
    },
-   "enriched_at": "2026-12-07T03:05:10Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "patriots": {
    "first_seen": "2026-12-07T03:05:10Z",
@@ -2035,27 +784,6 @@
    },
    "enriched_at": "2026-12-11T06:26:25Z"
   },
-  "tommy devito": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "tommy devito",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Tommy DeVito",
-    "why_now": "Backup QB trending; likely related to injury, starting opportunity, or performance in Week 12 action.",
-    "angle": "Identify if he started, threw a key TD, or is in a QB controversy—use the specific moment to hook engagement.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
   "pats": {
    "first_seen": "2026-12-07T03:05:10Z",
    "last_seen": "2026-12-11T06:26:25Z",
@@ -2077,51 +805,9 @@
    },
    "enriched_at": "2026-12-11T06:26:25Z"
   },
-  "joe milton": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "joe milton",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Joe Milton",
-    "why_now": "QB trending; likely backup or emergency starter in Week 12 action.",
-    "angle": "Capture if he got playing time, threw a memorable pass, or is in a QB battle narrative.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "eagles": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "eagles",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Philadelphia Eagles",
-    "why_now": "Team name trending; no specific storyline identified.",
-    "angle": "Suppress unless a specific game result, injury, or coaching moment is confirmed.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
   "joe brady": {
    "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -2133,499 +819,16 @@
     "obvious": false,
     "early": false,
     "entity": "Joe Brady",
-    "why_now": "Coach/coordinator trending; likely related to play-calling, offensive scheme, or team performance.",
-    "angle": "If a specific controversial call or offensive explosion occurred, use it; otherwise monitor for deeper story.",
+    "why_now": "Bills offensive coordinator trending with QB Josh Allen and receivers; suggests offensive scheme or play-calling discussion.",
+    "angle": "Highlight Brady's offensive strategy or any controversial calls/adjustments in the game.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "herewego": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "herewego",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "#HereWeGo",
-    "why_now": "Hashtag trending; likely team rally cry or motivational phrase from Week 12 action.",
-    "angle": "If tied to a specific team's catchphrase or viral moment, use it; otherwise suppress.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "jalen": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "jalen",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Jalen (likely Hurts or another Jalen)",
-    "why_now": "First name trending; likely QB or key player performance in Week 12.",
-    "angle": "Clarify which Jalen and capture specific play or stat; use if a standout moment exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "will anderson": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "will anderson",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Will Anderson",
-    "why_now": "Pass rusher trending; likely sack, TFL, or defensive standout in Week 12.",
-    "angle": "If he had a breakout game or key play, highlight it; otherwise monitor for deeper story.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "vrabel": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "vrabel",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Mike Vrabel",
-    "why_now": "Coach trending; likely related to team performance, play-calling, or coaching decision.",
-    "angle": "If a specific controversial call or team performance moment exists, use it.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "new england": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "new england",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "New England Patriots",
-    "why_now": "Regional reference; likely Patriots game activity without specific angle.",
-    "angle": "Suppress as generic unless a specific game or roster story emerges.",
-    "duplicate_of": "patriots",
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "dusty baker": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "dusty baker",
-    "sports": true,
-    "league": "MLB",
-    "obvious": false,
-    "early": false,
-    "entity": "Dusty Baker",
-    "why_now": "Manager trending; likely off-season news, contract, or team-building story.",
-    "angle": "Identify specific managerial move or quote; use if a clear storyline exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "mara": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "mara",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "John Mara (Giants owner)",
-    "why_now": "Owner/executive trending; likely related to Giants roster, coaching, or organizational decision.",
-    "angle": "If a specific front-office move or statement exists, use it.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "tj watt": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "tj watt",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "T.J. Watt",
-    "why_now": "Pass rusher trending; likely sack, TFL, or defensive standout in Week 12.",
-    "angle": "Capture specific play or stat; use if a standout performance exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "bufvsne": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "bufvsne",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Bills vs Patriots",
-    "why_now": "Game hashtag; trending as scheduled matchup.",
-    "angle": "Suppress as generic game reference unless a specific moment or storyline emerges.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "bruce bochy": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "bruce bochy",
-    "sports": true,
-    "league": "MLB",
-    "obvious": false,
-    "early": false,
-    "entity": "Bruce Bochy",
-    "why_now": "Manager trending; likely off-season news, contract, or team-building story.",
-    "angle": "Identify specific managerial move or quote; use if a clear storyline exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "sirianni": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "sirianni",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Nick Sirianni",
-    "why_now": "Coach trending; likely related to Eagles play-calling, team performance, or coaching decision.",
-    "angle": "If a specific controversial call or team moment exists, use it.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "houvspit": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "houvspit",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Texans vs Steelers",
-    "why_now": "Game hashtag; trending as scheduled matchup.",
-    "angle": "Suppress as generic game reference unless a specific moment or storyline emerges.",
-    "duplicate_of": null,
-    "market_id": "7247834"
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "baddiesgonewild": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "baddiesgonewild",
-    "sports": true,
-    "league": "Other Sports",
-    "obvious": false,
-    "early": false,
-    "entity": "#BaddiesGoneWild",
-    "why_now": "Hashtag trending; likely sports-adjacent meme or WAG/athlete personal content.",
-    "angle": "If tied to a specific athlete or viral moment, use it; otherwise suppress.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "lil pump": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "lil pump",
-    "sports": true,
-    "league": "Other Sports",
-    "obvious": false,
-    "early": false,
-    "entity": "Lil Pump",
-    "why_now": "Rapper trending; likely sports-adjacent (athlete appearance, game attendance, or meme).",
-    "angle": "If he appeared at a game or made a sports-related post, use it; otherwise suppress.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "drake maye": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "drake maye",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Drake Maye",
-    "why_now": "Rookie QB trending; likely performance, starting opportunity, or rookie storyline in Week 12.",
-    "angle": "Capture specific play or stat; use if a standout performance or controversy exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "fangio": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "fangio",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Vic Fangio",
-    "why_now": "Defensive coordinator/coach trending; likely related to defensive scheme or team performance.",
-    "angle": "If a specific defensive moment or coaching decision exists, use it.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "brisker": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "brisker",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Jaquan Brisker",
-    "why_now": "Safety trending; likely injury, big play, or defensive standout in Week 12.",
-    "angle": "Capture specific play or stat; use if a standout performance or injury angle exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "mack hollins": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "mack hollins",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Mack Hollins",
-    "why_now": "WR trending; likely catch, TD, or yardage in Week 12.",
-    "angle": "Capture specific reception or stat line; use if a standout performance exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "bears": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "bears",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Chicago Bears",
-    "why_now": "Team name trending; no specific storyline identified.",
-    "angle": "Suppress unless a specific game result or roster move is confirmed.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "xavier hutchinson": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "xavier hutchinson",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Xavier Hutchinson",
-    "why_now": "TE/WR trending; likely catch, TD, or yardage in Week 12.",
-    "angle": "Capture specific reception or stat line; use if a standout performance exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "burrow": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "burrow",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Joe Burrow",
-    "why_now": "QB trending; likely performance, TD pass, or injury in Week 12.",
-    "angle": "Capture specific play or stat; use if a standout performance or controversy exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "asante samuel": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "asante samuel",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Asante Samuel Jr.",
-    "why_now": "CB trending; likely interception, PBU, or defensive standout in Week 12.",
-    "angle": "Capture specific play or stat; use if a standout performance exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "trent brown": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "trent brown",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Trent Brown",
-    "why_now": "OT trending; likely injury, return, or performance in Week 12.",
-    "angle": "Capture specific moment or stat; use if a standout performance or injury angle exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "james cook": {
    "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -2637,37 +840,16 @@
     "obvious": false,
     "early": false,
     "entity": "James Cook",
-    "why_now": "RB trending; likely rushing TD, yardage, or performance in Week 12.",
-    "angle": "Capture specific play or stat; use if a standout performance exists.",
+    "why_now": "Bills RB trending with offensive personnel; suggests rushing or receiving performance storyline.",
+    "angle": "Track Cook's rushing yards, receiving, and TD production as a key offensive contributor.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "marcus jones": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "marcus jones",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Marcus Jones",
-    "why_now": "CB/return specialist trending; likely interception, PBU, or return TD in Week 12.",
-    "angle": "Capture specific play or stat; use if a standout performance exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "kincaid": {
    "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -2678,241 +860,17 @@
     "league": "NFL",
     "obvious": false,
     "early": false,
-    "entity": "Dalton Kincaid",
-    "why_now": "TE trending; likely catch, TD, or yardage in Week 12.",
-    "angle": "Capture specific reception or stat line; use if a standout performance exists.",
+    "entity": "Kincaid",
+    "why_now": "Likely Bills TE (Dalton Kincaid); trending with offensive group; suggests receiving role.",
+    "angle": "Track Kincaid's snap count and receiving production as a tight end contributor.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "reggie virgil": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "reggie virgil",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Reggie Virgil",
-    "why_now": "Player trending; likely catch, TD, or performance in Week 12.",
-    "angle": "Capture specific play or stat; use if a standout performance exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "defense": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "defense",
-    "sports": true,
-    "league": "NFL",
-    "obvious": true,
-    "early": false,
-    "entity": "Defense (generic)",
-    "why_now": "Generic term trending; likely related to defensive performance in Week 12.",
-    "angle": "Suppress as too generic unless a specific defensive standout or moment is identified.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "canales": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "canales",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Barry Canales",
-    "why_now": "Coach trending; likely related to team performance or coaching decision.",
-    "angle": "If a specific coaching moment or team performance exists, use it.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "pat bryant": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "pat bryant",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": false,
-    "entity": "Pat Bryant",
-    "why_now": "Player trending; likely catch, TD, or performance in Week 12.",
-    "angle": "Capture specific play or stat; use if a standout performance exists.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "max hurleman": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "max hurleman",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Max Hurleman",
-    "why_now": "Steelers WR joked about joint custody of Aaron Rodgers' final TD ball after Week 12 win.",
-    "angle": "Ride the Rodgers-Hurleman connection angle: emerging WR getting attention for witty social media moment tied to veteran QB.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "chris boswell": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "chris boswell",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Chris Boswell",
-    "why_now": "Steelers kicker broke all-time franchise scoring record in Week 12; perfect 5-for-5 on field goals.",
-    "angle": "Highlight the historic milestone: Boswell's clutch kicking and franchise record achievement in a key win.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "servicio de control de inmigración y aduanas": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "servicio de control de inmigración y aduanas",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "ICE (Immigration enforcement)",
-    "why_now": "Immigration enforcement incident in San Antonio; unrelated to sports.",
-    "angle": "Not sports-related; discard.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "germie bernard": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "germie bernard",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Germie Bernard",
-    "why_now": "Steelers WR posted 58-yard catch in Friday's Week 12 win; emerging talent getting attention.",
-    "angle": "Ride the breakout performance angle: young Steelers receiver making plays in key win.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "jonathan kuminga": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "jonathan kuminga",
-    "sports": true,
-    "league": "NBA",
-    "obvious": true,
-    "early": false,
-    "entity": "Jonathan Kuminga",
-    "why_now": "Warriors forward dunking; likely highlight reel moment without specific game context.",
-    "angle": "Suppress as generic highlight unless a specific game moment or stat line emerges.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "lee ho jae": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "lee ho jae",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "Lee Ho-jae (actor)",
-    "why_now": "South Korean theater actor died at 85; unrelated to sports.",
-    "angle": "Not sports-related; discard.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "vanderbilt basketball": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "vanderbilt basketball",
-    "sports": true,
-    "league": "College Basketball",
-    "obvious": true,
-    "early": false,
-    "entity": "Vanderbilt Commodores",
-    "why_now": "Scheduled game vs Cal; trending as pre-game activity.",
-    "angle": "Suppress as generic game reference unless a specific storyline or moment emerges.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "santiago sandoval": {
    "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
+   "last_seen": "2026-12-14T04:11:30Z",
    "sources_seen": [
     "google"
    ],
@@ -2923,32 +881,12 @@
     "obvious": false,
     "early": false,
     "entity": "Santiago Sandoval",
-    "why_now": "Soccer player trending; likely related to idol Matías Almeyda or career milestone.",
-    "angle": "If a specific career moment or connection to Almeyda exists, use it.",
+    "why_now": "Guadalajara player trending; co-trending with Liga MX final context; suggests injury or roster news.",
+    "angle": "Monitor Sandoval's injury status or availability for Guadalajara's Liga MX final.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-07T03:05:10Z"
-  },
-  "nuggets vs kings": {
-   "first_seen": "2026-12-07T03:05:10Z",
-   "last_seen": "2026-12-07T03:05:10Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "nuggets vs kings",
-    "sports": true,
-    "league": "NBA",
-    "obvious": true,
-    "early": false,
-    "entity": "Nuggets vs Kings",
-    "why_now": "Scheduled game; trending as pre-game activity.",
-    "angle": "Suppress as generic game reference unless a specific storyline or moment emerges.",
-    "duplicate_of": null,
-    "market_id": "7415546"
-   },
-   "enriched_at": "2026-12-07T03:05:10Z"
+   "enriched_at": "2026-12-14T04:11:30Z"
   },
   "cowboys": {
    "first_seen": "2026-12-08T02:49:34Z",
@@ -11885,151 +9823,1049 @@
     "market_id": null
    },
    "enriched_at": "2026-12-13T05:05:39Z"
+  },
+  "packers": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "packers",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Green Bay Packers",
+    "why_now": "Scheduled game vs Bills on Dec 14; no specific viral moment or storyline evident from co-trending terms alone.",
+    "angle": "Monitor for game-specific moments (injuries, controversial calls, standout performances) to hook marketing content.",
+    "duplicate_of": null,
+    "market_id": "7442392"
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "keon coleman": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "keon coleman",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Keon Coleman",
+    "why_now": "Bills WR trending with offensive personnel (Allen, Brady, James Cook); suggests receiver performance or target share storyline.",
+    "angle": "Track Coleman's receiving stats and highlight-reel moments as a breakout or underutilized weapon angle.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "green bay": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "green bay",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Green Bay Packers",
+    "why_now": "City/team name trending as part of scheduled game event.",
+    "angle": "Reserve for location-specific or stadium atmosphere content.",
+    "duplicate_of": "packers",
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "tucker kraft": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "tucker kraft",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Tucker Kraft",
+    "why_now": "Bills TE trending; co-trending with offensive players suggests receiving or blocking role in game plan.",
+    "angle": "Highlight Kraft's role in Bills offense or any standout plays.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "thegildedage": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "thegildedage",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "The Gilded Age",
+    "why_now": "HBO series hashtag; no sports connection.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "bufvsgb": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "bufvsgb",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Bills vs Packers",
+    "why_now": "Game matchup hashtag; scheduled event.",
+    "angle": "Use for game-day engagement; wait for specific moments to drive unique content.",
+    "duplicate_of": "packers",
+    "market_id": "7442392"
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "rams": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "rams",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Los Angeles Rams",
+    "why_now": "NFL team name trending; no specific game or storyline evident.",
+    "angle": "Monitor for Rams-specific news before treating as trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "clippers": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "clippers",
+    "sports": true,
+    "league": "NBA",
+    "obvious": true,
+    "early": false,
+    "entity": "Los Angeles Clippers",
+    "why_now": "NBA team name trending; no specific game or storyline evident.",
+    "angle": "Monitor for Clippers-specific news before treating as trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "jordan love": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "jordan love",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Jordan Love",
+    "why_now": "Packers QB trending with team; suggests performance or game-specific storyline.",
+    "angle": "Capture Love's performance narrative (stats, clutch moments, or MVP-caliber plays).",
+    "duplicate_of": null,
+    "market_id": "7509493"
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "raiders": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "raiders",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Las Vegas Raiders",
+    "why_now": "NFL team name trending; no specific game or storyline evident.",
+    "angle": "Monitor for Raiders-specific news before treating as trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "chargers": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "chargers",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Los Angeles Chargers",
+    "why_now": "NFL team name trending; no specific game or storyline evident.",
+    "angle": "Monitor for Chargers-specific news before treating as trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "priceisrightlive": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "priceisrightlive",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "The Price Is Right Live",
+    "why_now": "Game show hashtag; no sports connection.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "gillespie": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "gillespie",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Gillespie",
+    "why_now": "Likely Bills or Packers player; trending with game; specific role unclear without additional context.",
+    "angle": "Identify player and track performance; may be breakout or injury-related story.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "joseph": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "joseph",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Joseph",
+    "why_now": "Likely Bills or Packers player (surname); trending with game; specific role unclear.",
+    "angle": "Identify player and track performance; may be breakout or injury-related story.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "dj moore": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "dj moore",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "DJ Moore",
+    "why_now": "Bills WR trending with offensive group; suggests receiving performance or target share storyline.",
+    "angle": "Highlight Moore's receiving stats and route-running as a key offensive weapon.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "niners": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "niners",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "San Francisco 49ers",
+    "why_now": "NFL team nickname trending; no specific game or storyline evident.",
+    "angle": "Monitor for 49ers-specific news before treating as trend.",
+    "duplicate_of": "49ers",
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "beane": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "beane",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Brandon Beane",
+    "why_now": "Bills GM trending with team; suggests roster, trade, or personnel decision storyline.",
+    "angle": "Highlight Beane's roster moves or strategic decisions affecting game performance.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "trey smack": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "trey smack",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Trey Smack",
+    "why_now": "Emerging player name trending; likely Bills or Packers roster; niche/early signal.",
+    "angle": "Identify player and track as potential breakout or depth-chart story before mainstream coverage.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "hairston": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "hairston",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Hairston",
+    "why_now": "Likely Bills or Packers player (surname); trending with game; specific role unclear.",
+    "angle": "Identify player and track performance; may be breakout or injury-related story.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "shakir": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "shakir",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Shakir",
+    "why_now": "Likely Bills player (Khalil Shakir, TE); trending with offensive group; suggests receiving role.",
+    "angle": "Track Shakir's snap count and receiving production as a tight end contributor.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "cisse": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "cisse",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Cisse",
+    "why_now": "Likely Bills or Packers player (surname); trending with game; specific role unclear.",
+    "angle": "Identify player and track performance; may be breakout or injury-related story.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "josh jacobs": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "josh jacobs",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Josh Jacobs",
+    "why_now": "Raiders RB; trending but no specific game or storyline evident from co-trending.",
+    "angle": "Monitor for Jacobs-specific news or Raiders game before treating as trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "watson": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "watson",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Watson",
+    "why_now": "Likely Deshaun Watson or defensive player; trending but specific context unclear.",
+    "angle": "Identify player and context; monitor for performance or controversy storyline.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "fttb": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "fttb",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "FTTB",
+    "why_now": "Hashtag trending with Bills/Packers game; likely fan rallying cry or team motto.",
+    "angle": "Decode hashtag meaning and use for fan engagement content.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "chiefs": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "chiefs",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Kansas City Chiefs",
+    "why_now": "NFL team name trending; no specific game or storyline evident.",
+    "angle": "Monitor for Chiefs-specific news before treating as trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "lambeau": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "lambeau",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Lambeau Field",
+    "why_now": "Packers stadium trending with team; suggests game atmosphere or weather storyline.",
+    "angle": "Highlight stadium atmosphere, weather conditions, or fan energy as game context.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "avery johnson": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "avery johnson",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Avery Johnson",
+    "why_now": "Emerging player name trending; likely Bills or Packers roster; niche/early signal.",
+    "angle": "Identify player and track as potential breakout or depth-chart story before mainstream coverage.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "mike mcdaniel": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "mike mcdaniel",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Mike McDaniel",
+    "why_now": "49ers HC trending; no specific game or storyline evident from co-trending.",
+    "angle": "Monitor for McDaniel-specific news or 49ers game before treating as trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "parsons": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "parsons",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Micah Parsons",
+    "why_now": "Cowboys EDGE trending; no specific game or storyline evident from co-trending.",
+    "angle": "Monitor for Parsons-specific news or Cowboys game before treating as trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "zeitler": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "zeitler",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Zeitler",
+    "why_now": "Likely Bills or Packers OL (surname); trending with game; specific role unclear.",
+    "angle": "Identify player and track performance; may be injury or depth-chart story.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "malik": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "malik",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Malik",
+    "why_now": "Likely Bills or Packers player (first name); trending with game; specific role unclear.",
+    "angle": "Identify player and track performance; may be breakout or injury-related story.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "raymonte": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "raymonte",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Raymonte",
+    "why_now": "Emerging player name trending; likely Bills or Packers roster; niche/early signal.",
+    "angle": "Identify player and track as potential breakout or depth-chart story before mainstream coverage.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "bethlehem": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "bethlehem",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Bethlehem",
+    "why_now": "Likely Bills or Packers player (surname); trending with game; specific role unclear.",
+    "angle": "Identify player and track performance; may be breakout or injury-related story.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "mahomes": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "mahomes",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Patrick Mahomes",
+    "why_now": "Chiefs QB trending; no specific game or storyline evident from co-trending.",
+    "angle": "Monitor for Mahomes-specific news or Chiefs game before treating as trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "collinsworth": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "collinsworth",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Cris Collinsworth",
+    "why_now": "NBC broadcaster trending; likely announcing Bills-Packers game; suggests commentary or analysis angle.",
+    "angle": "Monitor for notable broadcast moments or Collinsworth commentary that drives social conversation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "ray davis": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "ray davis",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Ray Davis",
+    "why_now": "Bills RB trending with offensive group; suggests rushing or receiving performance storyline.",
+    "angle": "Track Davis's snap count and production as a running back contributor.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "cole bishop": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "cole bishop",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Cole Bishop",
+    "why_now": "Bills LB trending with defensive group; suggests defensive performance or coverage storyline.",
+    "angle": "Track Bishop's tackles and defensive plays as a linebacker contributor.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "herbert": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "herbert",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Herbert",
+    "why_now": "Likely Justin Herbert or defensive player; trending but specific context unclear.",
+    "angle": "Identify player and context; monitor for performance or news storyline.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "la mansion vip": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "la mansion vip",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "La Mansión VIP",
+    "why_now": "Spanish-language reality TV show; no sports connection.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "scarlett johansson": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "scarlett johansson",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Scarlett Johansson",
+    "why_now": "Actress trending for film 'Paper Tiger'; no sports connection.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "trump g20 summit": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "trump g20 summit",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Trump G20 Summit",
+    "why_now": "Political event; no sports connection.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "playstation free single player game": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "playstation free single player game",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "PlayStation Free Game",
+    "why_now": "Gaming news; no sports connection.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "josé castillo": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "josé castillo",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": false,
+    "entity": "José Castillo",
+    "why_now": "Guadalajara player trending; co-trending with Liga MX final context; suggests goal or match performance.",
+    "angle": "Highlight Castillo's goal or key play in Guadalajara's Liga MX final push.",
+    "duplicate_of": null,
+    "market_id": "7716068"
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "jennifer garner": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "jennifer garner",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Jennifer Garner",
+    "why_now": "Actress trending for holiday party attendance; no sports connection.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "kings vs pelicans": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "kings vs pelicans",
+    "sports": true,
+    "league": "NBA",
+    "obvious": true,
+    "early": false,
+    "entity": "Kings vs Pelicans",
+    "why_now": "Scheduled NBA game on Dec 14; no specific viral moment or storyline evident.",
+    "angle": "Monitor for game-specific moments (injuries, controversial calls, standout performances) to hook marketing content.",
+    "duplicate_of": null,
+    "market_id": "7442279"
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "school closings": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "school closings",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "School Closings",
+    "why_now": "Weather-related school closures; no sports connection.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
+  },
+  "appendix": {
+   "first_seen": "2026-12-14T04:11:30Z",
+   "last_seen": "2026-12-14T04:11:30Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "appendix",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Appendix",
+    "why_now": "Medical news; mentions Marques Brownlee emergency surgery but not sports-focused.",
+    "angle": "Not sports-related; exclude from sports trend radar.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-14T04:11:30Z"
   }
  },
  "x_usage": {
-  "2026-12-06": 0,
   "2026-12-07": 0,
   "2026-12-08": 0,
   "2026-12-09": 0,
   "2026-12-10": 0,
   "2026-12-11": 0,
   "2026-12-12": 0,
-  "2026-12-13": 0
+  "2026-12-13": 0,
+  "2026-12-14": 0
  },
  "prev_x_trends": [
-  "#UFC335",
-  "Pereira",
-  "Heisman",
-  "Pavlovich",
-  "Brandon Moreno",
-  "Giannis",
-  "Poatan",
-  "Jeremiah Smith",
-  "Brunson",
-  "Charles Johnson",
-  "Jared Gordon",
-  "#NXTTLC",
-  "Sixers",
-  "Mizzou",
-  "Masvidal",
-  "Mike Perry",
-  "King Green",
-  "Pinas",
-  "Ewing",
-  "UConn",
-  "Tyler Kolek",
-  "Tarleton",
-  "Colben Landrew",
-  "Maxey",
-  "Zyon Pullin",
-  "Embiid",
-  "Charlo",
-  "Drummond",
-  "#HyperwaveCircuit",
-  "Alex Jones",
-  "Gane",
-  "Jake Lang",
-  "#OPLive",
-  "Cavs",
-  "South Dakota",
-  "#AEWCollision",
-  "Bobby Green",
-  "Desmond Howard",
-  "76ers",
-  "Bobby Portis",
-  "Ryan Conwell",
-  "Tom Wilson",
-  "Kansas",
-  "Crowe",
-  "Podz",
-  "Chama",
-  "Wiseman",
-  "Kendal",
-  "Hokit",
-  "Brice Sensabaugh"
+  "Packers",
+  "Josh Allen",
+  "Bills",
+  "Joe Brady",
+  "Keon Coleman",
+  "#GoPackGo",
+  "Green Bay",
+  "Tucker Kraft",
+  "Matthew Golden",
+  "#TheGildedAge",
+  "Giants",
+  "#BUFvsGB",
+  "49ers",
+  "Rams",
+  "Clippers",
+  "Jordan Love",
+  "Raiders",
+  "Chargers",
+  "#PriceIsRightLive",
+  "Gillespie",
+  "Seahawks",
+  "Joseph",
+  "James Cook",
+  "DJ Moore",
+  "Xavier McKinney",
+  "Niners",
+  "Beane",
+  "Trey Smack",
+  "Hairston",
+  "Shakir",
+  "Cisse",
+  "Josh Jacobs",
+  "Watson",
+  "#FTTB",
+  "Chiefs",
+  "Lambeau",
+  "Avery Johnson",
+  "Mike McDaniel",
+  "Parsons",
+  "Zeitler",
+  "Malik",
+  "Raymonte",
+  "Bethlehem",
+  "Kincaid",
+  "Mahomes",
+  "Collinsworth",
+  "Bengals",
+  "Ray Davis",
+  "Cole Bishop",
+  "Herbert"
  ],
  "suppressed": [
-  {
-   "key": "cavaliers vs bulls",
-   "reason": "Scheduled NBA game with injury reports; no specific viral moment or storyline signal beyond game logistics.",
-   "at": "2026-11-24T00:37:41Z"
-  },
-  {
-   "key": "suns vs pelicans",
-   "reason": "Scheduled NBA game with injury reports; no specific viral moment or storyline signal beyond game logistics.",
-   "at": "2026-11-24T00:37:41Z"
-  },
-  {
-   "key": "nfc east",
-   "reason": "Division-level trending; likely playoff seeding or standings update without specific viral moment.",
-   "at": "2026-11-24T13:23:41Z"
-  },
-  {
-   "key": "afc north",
-   "reason": "Division-level trending; likely playoff seeding or standings update without specific viral moment.",
-   "at": "2026-11-24T13:23:41Z"
-  },
-  {
-   "key": "cfp rankings today",
-   "reason": "Google search spike (20k traffic) tied to scheduled CFP rankings reveal; typical pre-announcement search behavior.",
-   "at": "2026-11-25T01:16:30Z"
-  },
-  {
-   "key": "louisville basketball",
-   "reason": "Google search for pre-game info on scheduled matchup; no specific viral moment or storyline evident.",
-   "at": "2026-11-25T01:16:30Z"
-  },
-  {
-   "key": "detroit pistons vs orlando magic match player stats",
-   "reason": "Google search for box score/stats; typical post-game or live-game search query with no specific storyline.",
-   "at": "2026-11-25T01:16:30Z"
-  },
-  {
-   "key": "rams",
-   "reason": "Team name trending on Thanksgiving; likely pre-game or game-day chatter without specific storyline.",
-   "at": "2026-11-26T12:00:08Z"
-  },
-  {
-   "key": "packers",
-   "reason": "Team name trending on Thanksgiving; likely Thanksgiving Day game chatter without specific storyline.",
-   "at": "2026-11-26T12:00:08Z"
-  },
-  {
-   "key": "jordan",
-   "reason": "Generic name; could refer to Michael Jordan, Jordan brand, or current athlete; no specific moment identified.",
-   "at": "2026-11-26T12:00:08Z"
-  },
-  {
-   "key": "blazers",
-   "reason": "Team name trending; no specific storyline identified beyond team name.",
-   "at": "2026-11-26T12:00:08Z"
-  },
-  {
-   "key": "turkey day",
-   "reason": "Traditional Thanksgiving NFL game day; generic holiday sports reference.",
-   "at": "2026-11-26T12:00:08Z"
-  },
-  {
-   "key": "watson",
-   "reason": "NFL QB name trending; likely Thanksgiving game-related without specific storyline identified.",
-   "at": "2026-11-26T12:00:08Z"
-  },
-  {
-   "key": "denny",
-   "reason": "Single name trending; likely athlete but specific moment unclear without additional context.",
-   "at": "2026-11-26T12:00:08Z"
-  },
-  {
-   "key": "blake corum",
-   "reason": "NFL RB name trending on Thanksgiving; likely game-related without specific storyline.",
-   "at": "2026-11-26T12:00:08Z"
-  },
-  {
-   "key": "deni",
-   "reason": "NBA player name trending; no specific storyline identified.",
-   "at": "2026-11-26T12:00:08Z"
-  },
   {
    "key": "stafford",
    "reason": "NFL QB name trending on Thanksgiving; likely game-related without specific storyline.",
@@ -12949,6 +11785,86 @@
    "key": "murray state basketball",
    "reason": "Google search spike; Santa Clara vs Murray State game scheduled.",
    "at": "2026-12-13T05:05:39Z"
+  },
+  {
+   "key": "packers",
+   "reason": "Scheduled game vs Bills on Dec 14; no specific viral moment or storyline evident from co-trending terms alone.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "bills",
+   "reason": "Scheduled game vs Packers; team name trending as part of game event.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "gopackgo",
+   "reason": "Packers fan rallying hashtag; standard game-day trending.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "green bay",
+   "reason": "City/team name trending as part of scheduled game event.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "giants",
+   "reason": "NFL team name trending; no specific game or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "bufvsgb",
+   "reason": "Game matchup hashtag; scheduled event.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "49ers",
+   "reason": "NFL team name trending; no specific game or storyline evident from co-trending.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "rams",
+   "reason": "NFL team name trending; no specific game or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "clippers",
+   "reason": "NBA team name trending; no specific game or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "raiders",
+   "reason": "NFL team name trending; no specific game or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "chargers",
+   "reason": "NFL team name trending; no specific game or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "seahawks",
+   "reason": "NFL team name trending; no specific game or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "niners",
+   "reason": "NFL team nickname trending; no specific game or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "chiefs",
+   "reason": "NFL team name trending; no specific game or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "bengals",
+   "reason": "NFL team name trending; no specific game or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
+  },
+  {
+   "key": "kings vs pelicans",
+   "reason": "Scheduled NBA game on Dec 14; no specific viral moment or storyline evident.",
+   "at": "2026-12-14T04:11:30Z"
   }
  ],
  "slack_posted": {
