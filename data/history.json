@@ -7174,7 +7174,7 @@
   },
   "massie": {
    "first_seen": "2026-12-17T09:23:32Z",
-   "last_seen": "2026-12-18T01:16:39Z",
+   "last_seen": "2026-12-20T00:33:47Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -7186,12 +7186,12 @@
     "obvious": false,
     "early": false,
     "entity": "Massie",
-    "why_now": "Political figure; no sports connection.",
-    "angle": "Out of scope for sports trend radar.",
+    "why_now": "Political figure; no sports connection identified.",
+    "angle": "Not sports-related; discard.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-18T01:16:39Z"
+   "enriched_at": "2026-12-20T00:33:47Z"
   },
   "wolves": {
    "first_seen": "2026-12-17T09:23:32Z",
@@ -10610,7 +10610,7 @@
   },
   "amfest": {
    "first_seen": "2026-12-18T09:15:33Z",
-   "last_seen": "2026-12-18T09:15:33Z",
+   "last_seen": "2026-12-20T00:33:47Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -10622,12 +10622,12 @@
     "obvious": false,
     "early": false,
     "entity": "AmFest",
-    "why_now": "Political/cultural event trending; context unclear; possibly speaker announcement or controversy.",
-    "angle": "Monitor for political or cultural commentary angle.",
+    "why_now": "Political event; no sports connection.",
+    "angle": "Not sports-related; discard.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-18T09:15:33Z"
+   "enriched_at": "2026-12-20T00:33:47Z"
   },
   "deadpool": {
    "first_seen": "2026-12-18T09:15:33Z",
@@ -12606,7 +12606,7 @@
   },
   "tpusa": {
    "first_seen": "2026-12-19T01:03:00Z",
-   "last_seen": "2026-12-19T17:28:46Z",
+   "last_seen": "2026-12-20T00:33:47Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -12615,15 +12615,15 @@
     "key": "tpusa",
     "sports": false,
     "league": null,
-    "obvious": true,
+    "obvious": false,
     "early": false,
-    "entity": null,
-    "why_now": "Political organization trending; no sports connection.",
-    "angle": null,
+    "entity": "TPUSA",
+    "why_now": "Political organization; no sports connection.",
+    "angle": "Not sports-related; discard.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-19T17:28:46Z"
+   "enriched_at": "2026-12-20T00:33:47Z"
   },
   "hoosiers": {
    "first_seen": "2026-12-19T01:03:00Z",
@@ -13460,24 +13460,24 @@
   },
   "mcentee": {
    "first_seen": "2026-12-19T08:57:23Z",
-   "last_seen": "2026-12-19T17:28:46Z",
+   "last_seen": "2026-12-20T00:33:47Z",
    "sources_seen": [
     "trends24",
     "x"
    ],
    "enrichment": {
     "key": "mcentee",
-    "sports": false,
-    "league": null,
-    "obvious": true,
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
     "early": false,
-    "entity": null,
-    "why_now": "Political figure; no sports connection.",
-    "angle": null,
+    "entity": "McEntee",
+    "why_now": "College football figure; co-trending with college football terms; likely coach or player news.",
+    "angle": "Identify specific role and recent game/decision; likely coaching or recruiting moment.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-19T17:28:46Z"
+   "enriched_at": "2026-12-20T00:33:47Z"
   },
   "iufb": {
    "first_seen": "2026-12-19T08:57:23Z",
@@ -14648,7 +14648,7 @@
   },
   "rocky top": {
    "first_seen": "2026-12-19T17:28:46Z",
-   "last_seen": "2026-12-19T17:28:46Z",
+   "last_seen": "2026-12-20T00:33:47Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -14660,12 +14660,12 @@
     "obvious": false,
     "early": false,
     "entity": "Tennessee Volunteers",
-    "why_now": "Tennessee's fight song; trending with Go Vols, Neyland Stadium, Josh Heupel; CFP semifinal hype.",
-    "angle": "Leverage iconic Tennessee tradition and CFP playoff energy.",
-    "duplicate_of": "go vols",
-    "market_id": "7669011"
+    "why_now": "Tennessee fight song; co-trending with Joe Milton, Heupel, Neyland, SEC; likely Tennessee game or playoff storyline.",
+    "angle": "Tie to Tennessee's bowl/playoff game atmosphere and performance narrative.",
+    "duplicate_of": null,
+    "market_id": null
    },
-   "enriched_at": "2026-12-19T17:28:46Z"
+   "enriched_at": "2026-12-20T00:33:47Z"
   },
   "screenshotsaturday": {
    "first_seen": "2026-12-19T17:28:46Z",
@@ -14879,7 +14879,7 @@
   },
   "boise state": {
    "first_seen": "2026-12-19T17:28:46Z",
-   "last_seen": "2026-12-19T17:28:46Z",
+   "last_seen": "2026-12-20T00:33:47Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -14891,12 +14891,12 @@
     "obvious": false,
     "early": false,
     "entity": "Boise State Broncos",
-    "why_now": "College football team trending; likely Saturday game.",
-    "angle": "Engage college football audience on Boise State's weekend fixture.",
+    "why_now": "Boise State vs. Texas CFP matchup; co-trending with #BSUvsTEX, Texas, Sark, Arch Manning suggests high-stakes playoff storyline.",
+    "angle": "Capture pre-game narratives: underdog Boise vs. powerhouse Texas, coaching matchups, or breakout player performances.",
     "duplicate_of": null,
     "market_id": "7669021"
    },
-   "enriched_at": "2026-12-19T17:28:46Z"
+   "enriched_at": "2026-12-20T00:33:47Z"
   },
   "josh heupel": {
    "first_seen": "2026-12-19T17:28:46Z",
@@ -14921,7 +14921,7 @@
   },
   "big 10": {
    "first_seen": "2026-12-19T17:28:46Z",
-   "last_seen": "2026-12-19T17:28:46Z",
+   "last_seen": "2026-12-20T00:33:47Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -14930,15 +14930,15 @@
     "key": "big 10",
     "sports": true,
     "league": "College Football",
-    "obvious": false,
+    "obvious": true,
     "early": false,
     "entity": "Big Ten Conference",
-    "why_now": "Conference trending; likely related to Saturday college football slate.",
-    "angle": "Engage college football audience on Big Ten weekend action.",
+    "why_now": "Conference name; co-trending with college football terms; likely bowl/playoff announcements.",
+    "angle": "Suppress unless tied to specific conference storyline.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-19T17:28:46Z"
+   "enriched_at": "2026-12-20T00:33:47Z"
   },
   "los tigres del norte": {
    "first_seen": "2026-12-19T17:28:46Z",
@@ -15433,116 +15433,1174 @@
     "market_id": "7597093"
    },
    "enriched_at": "2026-12-19T17:28:46Z"
+  },
+  "iowa": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "iowa",
+    "sports": true,
+    "league": "College Football",
+    "obvious": true,
+    "early": false,
+    "entity": "Iowa Hawkeyes",
+    "why_now": "Scheduled bowl game or playoff appearance; no specific viral moment identified in co-trending.",
+    "angle": "Monitor for game-day performance clips, player standout moments, or coach quotes that break through generic event noise.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "joe milton": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "joe milton",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Joe Milton",
+    "why_now": "QB for Tennessee; co-trending with Heupel, Rocky Top, Neyland suggests SEC storyline or notable performance.",
+    "angle": "Identify specific play, stat, or quote driving Milton's surge; likely a standout game or controversy.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "texas": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "texas",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Texas Longhorns",
+    "why_now": "Co-trending with Boise State, Sark, Arch Manning, #HookEm, #BSUvsTEX; CFP playoff game vs. Boise State.",
+    "angle": "Focus on Arch Manning's performance, Sark's coaching decisions, or Texas's playoff positioning narrative.",
+    "duplicate_of": null,
+    "market_id": "7669021"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "staley": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "staley",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Staley (Coach)",
+    "why_now": "Likely South Carolina coach Shane Beamer or related coaching storyline; co-trending with SEC, Big Ten context unclear.",
+    "angle": "Verify coach identity and recent game/decision; could be recruiting news, bowl game announcement, or controversy.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "arch manning": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "arch manning",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Arch Manning",
+    "why_now": "Texas QB; co-trending with Texas, Boise State, #BSUvsTEX, Sark; likely standout CFP performance or pre-game hype.",
+    "angle": "Capture Arch's game stats, highlight plays, or media narrative around his playoff debut/performance.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "heupel": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "heupel",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Josh Heupel",
+    "why_now": "Tennessee coach; co-trending with Joe Milton, Rocky Top, Neyland, SEC; likely bowl game or playoff storyline.",
+    "angle": "Identify specific coaching decision, game result, or quote driving Heupel's trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "hawks": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "hawks",
+    "sports": true,
+    "league": "NBA",
+    "obvious": true,
+    "early": false,
+    "entity": "Atlanta Hawks",
+    "why_now": "Scheduled NBA game; no specific viral moment identified.",
+    "angle": "Wait for game-day performance, injury news, or standout player moment before engaging.",
+    "duplicate_of": null,
+    "market_id": "7597011"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "kirk ferentz": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "kirk ferentz",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Kirk Ferentz",
+    "why_now": "Iowa coach; co-trending with Iowa, Big Ten; likely bowl game announcement or coaching decision.",
+    "angle": "Identify specific game, bowl matchup, or coaching news driving Ferentz trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "neyland": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "neyland",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Neyland Stadium",
+    "why_now": "Tennessee's stadium; co-trending with Joe Milton, Heupel, Rocky Top, SEC; likely Tennessee game or playoff storyline.",
+    "angle": "Tie to Tennessee's bowl/playoff game atmosphere, crowd moments, or stadium-related narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "flyeaglesfly": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "flyeaglesfly",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Philadelphia Eagles",
+    "why_now": "Eagles playoff/game hashtag; co-trending with #SEAvsPHI, Saquon, Go Birds; NFL playoff game vs. Seahawks.",
+    "angle": "Capture Eagles fan energy, Saquon Barkley performance, or playoff momentum narrative.",
+    "duplicate_of": null,
+    "market_id": "7597093"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "melania": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "melania",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": false,
+    "entity": "Melania Trump",
+    "why_now": "Co-trending with political terms (Never Vance, TPUSA, AmFest); likely sports-adjacent (WAG/celebrity appearance at event).",
+    "angle": "Verify sports connection; if present, focus on celebrity moment at game or event.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "big ten": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "big ten",
+    "sports": true,
+    "league": "College Football",
+    "obvious": true,
+    "early": false,
+    "entity": "Big Ten Conference",
+    "why_now": "Conference name; co-trending with Iowa, Kirk Ferentz; likely bowl game or playoff announcement.",
+    "angle": "Suppress unless tied to specific conference storyline or upset.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "hookem": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "hookem",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Texas Longhorns",
+    "why_now": "Texas fight song/slogan; co-trending with Texas, Boise State, #BSUvsTEX, Sark; CFP playoff game.",
+    "angle": "Capture Texas fan sentiment and playoff game narrative.",
+    "duplicate_of": "texas",
+    "market_id": "7669021"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "never vance": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "never vance",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Never Vance",
+    "why_now": "Political slogan; no sports connection.",
+    "angle": "Not sports-related; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "hank brown": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "hank brown",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Hank Brown",
+    "why_now": "Political figure; no sports connection identified.",
+    "angle": "Not sports-related; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "finebaum": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "finebaum",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Paul Finebaum",
+    "why_now": "Sports broadcaster; co-trending with college football terms (Iowa, Texas, Boise State, SEC); likely commentary on playoff/bowl games.",
+    "angle": "Identify specific Finebaum quote or hot take driving trend; capture sports media moment.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "seavsphi": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "seavsphi",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Seahawks vs. Eagles",
+    "why_now": "NFL playoff game hashtag; co-trending with Saquon, #FlyEaglesFly, Go Birds; Week 15 or playoff matchup.",
+    "angle": "Capture game highlights, Saquon performance, playoff implications, or standout plays.",
+    "duplicate_of": null,
+    "market_id": "7597093"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "saquon": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "saquon",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Saquon Barkley",
+    "why_now": "Eagles RB; co-trending with #SEAvsPHI, #FlyEaglesFly, Go Birds; likely standout game performance or playoff narrative.",
+    "angle": "Capture Saquon's rushing yards, TD runs, or playoff momentum narrative.",
+    "duplicate_of": null,
+    "market_id": "7597093"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "malachi moreno": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "malachi moreno",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Malachi Moreno",
+    "why_now": "College player; low rank but climbing; likely emerging prospect or bowl game standout.",
+    "angle": "Identify player's team and recent performance; early signal on breakout player or recruiting buzz.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "the sec": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "the sec",
+    "sports": true,
+    "league": "College Football",
+    "obvious": true,
+    "early": false,
+    "entity": "SEC Conference",
+    "why_now": "Conference name; co-trending with college football terms; likely bowl/playoff announcements.",
+    "angle": "Suppress unless tied to specific SEC upset or championship storyline.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "mark pope": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "mark pope",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "Mark Pope",
+    "why_now": "College basketball coach; co-trending with Madsen, Ryan Wingo; likely Kentucky or related program news.",
+    "angle": "Identify specific game result, recruiting news, or coaching decision.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "madsen": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "madsen",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "Madsen (Coach/Player)",
+    "why_now": "College basketball figure; co-trending with Mark Pope, Ryan Wingo; likely game or coaching storyline.",
+    "angle": "Verify identity and recent game/news; likely college basketball bowl or tournament moment.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "ryan wingo": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "ryan wingo",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": true,
+    "entity": "Ryan Wingo",
+    "why_now": "College basketball player; co-trending with Mark Pope, Madsen; low rank but climbing suggests emerging prospect.",
+    "angle": "Identify team and recent standout performance; early signal on breakout player.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "sark": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "sark",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Steve Sarkisian",
+    "why_now": "Texas coach; co-trending with Texas, Boise State, Arch Manning, #BSUvsTEX; CFP playoff game.",
+    "angle": "Capture Sark's coaching decisions, game strategy, or post-game commentary.",
+    "duplicate_of": null,
+    "market_id": "7669021"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "bsuvstex": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "bsuvstex",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Boise State vs. Texas",
+    "why_now": "CFP playoff game hashtag; co-trending with Boise State, Texas, Sark, Arch Manning; high-stakes matchup.",
+    "angle": "Capture game highlights, upset narrative, standout performances, or playoff implications.",
+    "duplicate_of": null,
+    "market_id": "7669021"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "cacaceball": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "cacaceball",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "#CacaceBall",
+    "why_now": "Emerging hashtag; low rank, no previous rank; likely niche college football meme or player nickname.",
+    "angle": "Identify the joke or player; early signal on viral college football meme before mainstream.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "derrek cooper": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "derrek cooper",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Derrek Cooper",
+    "why_now": "College player; low rank, no previous rank; likely emerging prospect or bowl game standout.",
+    "angle": "Identify player's team and recent performance; early signal on breakout player.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "go birds": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "go birds",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Philadelphia Eagles",
+    "why_now": "Eagles fan chant; co-trending with #SEAvsPHI, #FlyEaglesFly, Saquon; NFL playoff game.",
+    "angle": "Capture Eagles fan energy and playoff game narrative.",
+    "duplicate_of": "flyeaglesfly",
+    "market_id": "7597093"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "steven pearl": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "steven pearl",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": true,
+    "entity": "Steven Pearl",
+    "why_now": "College basketball figure; low rank, no previous rank; likely emerging coach or player.",
+    "angle": "Verify identity and recent game/news; early signal on college basketball moment.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "cam coleman": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "cam coleman",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Cam Coleman",
+    "why_now": "College player; low rank but climbing; likely emerging prospect or bowl game standout.",
+    "angle": "Identify player's team and recent performance; early signal on breakout player.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "nick ball": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "nick ball",
+    "sports": true,
+    "league": "MMA/Boxing",
+    "obvious": false,
+    "early": true,
+    "entity": "Nick Ball",
+    "why_now": "Boxer; low rank, no previous rank; likely emerging fighter or upcoming bout.",
+    "angle": "Identify upcoming fight or recent result; early signal on boxing moment.",
+    "duplicate_of": null,
+    "market_id": "7779033"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "cancelo": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "cancelo",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": false,
+    "entity": "João Cancelo",
+    "why_now": "Soccer player; co-trending with Raphinha; likely Premier League or international match.",
+    "angle": "Identify recent standout performance or transfer news.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "the g6": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "the g6",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Group of 6 (G6) Conference",
+    "why_now": "College football conference; co-trending with Group of 6; likely bowl game or playoff storyline.",
+    "angle": "Identify specific G6 team or game driving trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "eli stowers": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "eli stowers",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Eli Stowers",
+    "why_now": "College player; low rank but climbing; likely emerging prospect or bowl game standout.",
+    "angle": "Identify player's team and recent performance; early signal on breakout player.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "groypers": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "groypers",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Groypers",
+    "why_now": "Political/cultural term; no sports connection.",
+    "angle": "Not sports-related; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "notre dame": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "notre dame",
+    "sports": true,
+    "league": "College Football",
+    "obvious": true,
+    "early": false,
+    "entity": "Notre Dame Fighting Irish",
+    "why_now": "College football team; co-trending with college football terms; likely bowl game or playoff announcement.",
+    "angle": "Suppress unless tied to specific game upset or standout performance.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "knoxville": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "knoxville",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Knoxville / Tennessee",
+    "why_now": "Tennessee city; co-trending with Joe Milton, Heupel, Rocky Top, Neyland; likely Tennessee game.",
+    "angle": "Tie to Tennessee's bowl/playoff game atmosphere and city-based narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "group of 6": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "group of 6",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Group of 6 (G6) Conference",
+    "why_now": "College football conference; co-trending with The G6; likely bowl game or playoff storyline.",
+    "angle": "Identify specific G6 team or game driving trend.",
+    "duplicate_of": "the g6",
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "raphinha": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "raphinha",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": false,
+    "entity": "Raphinha",
+    "why_now": "Soccer player; co-trending with Cancelo; likely Premier League or international match standout.",
+    "angle": "Identify recent standout performance or transfer news.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "kam williams": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "kam williams",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Kam Williams",
+    "why_now": "College player; low rank but climbing; likely emerging prospect or bowl game standout.",
+    "angle": "Identify player's team and recent performance; early signal on breakout player.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "gmac": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "gmac",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "GMac (Grayson Allen or similar)",
+    "why_now": "College basketball figure; co-trending with college basketball terms; likely game or player news.",
+    "angle": "Verify identity and recent game/performance; likely college basketball moment.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "nolan smith": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "nolan smith",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "Nolan Smith",
+    "why_now": "College basketball player; co-trending with college basketball terms; likely game or standout performance.",
+    "angle": "Identify recent standout game or tournament moment.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "go bills": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "go bills",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Buffalo Bills",
+    "why_now": "Bills fan chant; co-trending with NFL terms; likely playoff or game-day narrative.",
+    "angle": "Capture Bills fan energy and game performance narrative.",
+    "duplicate_of": null,
+    "market_id": "7597094"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "bulls vs mavericks": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "bulls vs mavericks",
+    "sports": true,
+    "league": "NBA",
+    "obvious": true,
+    "early": false,
+    "entity": "Bulls vs. Mavericks",
+    "why_now": "Scheduled NBA game; no specific viral moment identified.",
+    "angle": "Wait for game-day performance, standout player moment, or injury news before engaging.",
+    "duplicate_of": null,
+    "market_id": "7597015"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "christmas storm forecast": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "christmas storm forecast",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Christmas storm forecast",
+    "why_now": "Weather news; no sports connection.",
+    "angle": "Not sports-related; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "zach charbonnet": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "zach charbonnet",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Zach Charbonnet",
+    "why_now": "Seahawks RB; co-trending with #SEAvsPHI; likely injury status update or game-day availability.",
+    "angle": "Capture Charbonnet's injury recovery and Week 15 availability narrative for Seahawks-Eagles game.",
+    "duplicate_of": null,
+    "market_id": "7597093"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "sfa vs montana state": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "sfa vs montana state",
+    "sports": true,
+    "league": "College Football",
+    "obvious": true,
+    "early": false,
+    "entity": "Stephen F. Austin vs. Montana State",
+    "why_now": "Scheduled FCS playoff game; no specific viral moment identified.",
+    "angle": "Wait for game-day performance or standout play before engaging.",
+    "duplicate_of": null,
+    "market_id": "7804564"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "nc state vs ole miss": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "nc state vs ole miss",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": true,
+    "early": false,
+    "entity": "NC State vs. Ole Miss",
+    "why_now": "Scheduled college basketball game; no specific viral moment identified.",
+    "angle": "Wait for game-day performance or standout play before engaging.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "rashid shaheed": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "rashid shaheed",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Rashid Shaheed",
+    "why_now": "Seahawks WR; co-trending with #SEAvsPHI; likely standout performance or game-day narrative.",
+    "angle": "Capture Shaheed's receiving yards, TD catches, or playoff momentum narrative.",
+    "duplicate_of": null,
+    "market_id": "7597093"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "steve sarkisian wife": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "steve sarkisian wife",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Loreal Sarkisian",
+    "why_now": "Coach's spouse; co-trending with Sark, Texas, Boise State; likely game-day fashion or WAG moment.",
+    "angle": "Capture WAG/celebrity moment at CFP game; focus on fashion or sideline presence narrative.",
+    "duplicate_of": null,
+    "market_id": "7669021"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "martin short": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "martin short",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Martin Short",
+    "why_now": "Actor; no sports connection.",
+    "angle": "Not sports-related; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "the walking dead": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "the walking dead",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "The Walking Dead",
+    "why_now": "TV show; no sports connection.",
+    "angle": "Not sports-related; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
+  },
+  "devonta smith injury": {
+   "first_seen": "2026-12-20T00:33:47Z",
+   "last_seen": "2026-12-20T00:33:47Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "devonta smith injury",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "DeVonta Smith",
+    "why_now": "Eagles WR; co-trending with #SEAvsPHI, #FlyEaglesFly; injury status update for playoff game.",
+    "angle": "Capture Smith's injury recovery and Week 15 availability narrative for Seahawks-Eagles game.",
+    "duplicate_of": null,
+    "market_id": "7597093"
+   },
+   "enriched_at": "2026-12-20T00:33:47Z"
   }
  },
  "x_usage": {
-  "2026-12-12": 0,
   "2026-12-13": 0,
   "2026-12-14": 0,
   "2026-12-15": 0,
   "2026-12-16": 0,
   "2026-12-17": 0,
   "2026-12-18": 0,
-  "2026-12-19": 0
+  "2026-12-19": 0,
+  "2026-12-20": 0
  },
  "prev_x_trends": [
-  "Good Saturday",
-  "#Caturday",
-  "Go Vols",
-  "#Hawkeyes",
-  "TPUSA",
-  "GAME DAY",
-  "A",
-  "#SaturdayVibes",
-  "Go Hawks",
-  "Pride Night",
-  "Ndiaye",
-  "McEntee",
-  "#TheGrimLoverEP4",
-  "FC Tokyo",
-  "THE GRIM LOVER CHAPTER 4",
-  "Newcastle",
-  "Bam Adebayo",
-  "Fulham",
-  "Neyland Stadium",
-  "Nick Cannon",
-  "Brentford",
-  "Rocky Top",
-  "#ScreenshotSaturday",
-  "Harvey Barnes",
-  "Sibley",
-  "Luis Pride",
-  "Canadá",
-  "Galatasaray",
-  "Hull City",
-  "Tennessee -3.5",
-  "Compensated",
-  "Immanuel",
+  "Iowa",
   "Boise State",
-  "Josh Heupel",
+  "Joe Milton",
+  "Texas",
+  "Staley",
+  "Arch Manning",
+  "Heupel",
+  "Hawks",
+  "Kirk Ferentz",
+  "Neyland",
+  "#FlyEaglesFly",
+  "Melania",
+  "Big Ten",
+  "#HookEm",
+  "Never Vance",
+  "Hank Brown",
+  "Finebaum",
+  "#SEAvsPHI",
+  "Saquon",
+  "Malachi Moreno",
+  "The SEC",
+  "Mark Pope",
+  "Madsen",
+  "Ryan Wingo",
+  "Sark",
+  "#BSUvsTEX",
+  "Rocky Top",
+  "TPUSA",
+  "#CacaceBall",
+  "Massie",
+  "Derrek Cooper",
+  "Go Birds",
+  "Steven Pearl",
+  "Cam Coleman",
+  "McEntee",
+  "Nick Ball",
+  "Cancelo",
+  "The G6",
+  "Eli Stowers",
+  "Groypers",
+  "Notre Dame",
   "Big 10",
-  "Los Tigres del Norte",
-  "Becker",
-  "Racing",
-  "Somalis",
-  "Wissa",
-  "El SSN",
-  "Kishimoto",
-  "Mariah",
-  "México",
-  "Rayadas vs América",
-  "Chamath",
-  "Sevilla",
-  "Dobbs",
-  "Because Islam",
-  "Super Saturday"
+  "Knoxville",
+  "Group of 6",
+  "Raphinha",
+  "Kam Williams",
+  "GMac",
+  "Nolan Smith",
+  "AmFest",
+  "Go Bills"
  ],
  "suppressed": [
-  {
-   "key": "ghsa football scores",
-   "reason": "Google search spike; high school football playoff scores; generic scoreboard query.",
-   "at": "2026-11-28T03:45:31Z"
-  },
-  {
-   "key": "celtics score",
-   "reason": "Google search spike; final game score query; 'Celtics 131, Wizards 116' is a plain scoreboard result.",
-   "at": "2026-11-28T03:45:31Z"
-  },
-  {
-   "key": "mls playoff bracket",
-   "reason": "Google search spike; playoff format query; 'MLS sets details for new playoff format starting in 2027-28' is a future rule announcement.",
-   "at": "2026-11-28T03:45:31Z"
-  },
-  {
-   "key": "jenks vs bixby",
-   "reason": "Google search spike; high school football playoff game; pre-game and live-score queries.",
-   "at": "2026-11-28T03:45:31Z"
-  },
-  {
-   "key": "northeastern vs northwestern",
-   "reason": "Google search spike; college basketball game; pre-game and how-to-watch queries.",
-   "at": "2026-11-28T03:45:31Z"
-  },
-  {
-   "key": "oklahoma vs missouri",
-   "reason": "Scheduled game with high Google traffic (10,000); no specific viral moment or storyline beyond game logistics.",
-   "at": "2026-11-28T20:47:12Z"
-  },
-  {
-   "key": "mi state vs rutgers",
-   "reason": "Scheduled game with moderate Google traffic (5,000); no specific viral moment or storyline beyond game logistics.",
-   "at": "2026-11-28T20:47:12Z"
-  },
-  {
-   "key": "jmu football",
-   "reason": "Scheduled playoff game with low Google traffic (1,000); no specific viral moment or storyline beyond game logistics.",
-   "at": "2026-11-28T20:47:12Z"
-  },
-  {
-   "key": "illinois st vs austin peay",
-   "reason": "Scheduled playoff game with low Google traffic (200); no specific viral moment or storyline beyond game logistics.",
-   "at": "2026-11-28T20:47:12Z"
-  },
   {
    "key": "survivorseries",
    "reason": "Scheduled WWE premium live event occurring now; no specific viral moment or storyline driver evident.",
@@ -16497,6 +17555,51 @@
    "key": "wrexham a f c vs qpr standings",
    "reason": "Scheduled EFL match; standings query with no specific storyline.",
    "at": "2026-12-19T17:28:46Z"
+  },
+  {
+   "key": "iowa",
+   "reason": "Scheduled bowl game or playoff appearance; no specific viral moment identified in co-trending.",
+   "at": "2026-12-20T00:33:47Z"
+  },
+  {
+   "key": "hawks",
+   "reason": "Scheduled NBA game; no specific viral moment identified.",
+   "at": "2026-12-20T00:33:47Z"
+  },
+  {
+   "key": "big ten",
+   "reason": "Conference name; co-trending with Iowa, Kirk Ferentz; likely bowl game or playoff announcement.",
+   "at": "2026-12-20T00:33:47Z"
+  },
+  {
+   "key": "the sec",
+   "reason": "Conference name; co-trending with college football terms; likely bowl/playoff announcements.",
+   "at": "2026-12-20T00:33:47Z"
+  },
+  {
+   "key": "notre dame",
+   "reason": "College football team; co-trending with college football terms; likely bowl game or playoff announcement.",
+   "at": "2026-12-20T00:33:47Z"
+  },
+  {
+   "key": "big 10",
+   "reason": "Conference name; co-trending with college football terms; likely bowl/playoff announcements.",
+   "at": "2026-12-20T00:33:47Z"
+  },
+  {
+   "key": "bulls vs mavericks",
+   "reason": "Scheduled NBA game; no specific viral moment identified.",
+   "at": "2026-12-20T00:33:47Z"
+  },
+  {
+   "key": "sfa vs montana state",
+   "reason": "Scheduled FCS playoff game; no specific viral moment identified.",
+   "at": "2026-12-20T00:33:47Z"
+  },
+  {
+   "key": "nc state vs ole miss",
+   "reason": "Scheduled college basketball game; no specific viral moment identified.",
+   "at": "2026-12-20T00:33:47Z"
   }
  ],
  "slack_posted": {
