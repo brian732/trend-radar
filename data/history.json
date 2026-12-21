@@ -12258,23 +12258,25 @@
   },
   "spacex": {
    "first_seen": "2026-12-19T08:57:23Z",
-   "last_seen": "2026-12-19T08:57:23Z",
+   "last_seen": "2026-12-21T21:30:40Z",
    "sources_seen": [
-    "google"
+    "google",
+    "trends24",
+    "x"
    ],
    "enrichment": {
     "key": "spacex",
     "sports": false,
     "league": null,
-    "obvious": false,
+    "obvious": true,
     "early": false,
-    "entity": "SpaceX",
-    "why_now": "Space company; no sports connection evident.",
-    "angle": "Non-sports; exclude from sports trend radar.",
+    "entity": "SpaceX Starship Flight 16",
+    "why_now": "Live test flight with double-catch booster recovery attempt; major engineering milestone.",
+    "angle": "Not sports-related; skip for sports trend radar.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-19T08:57:23Z"
+   "enriched_at": "2026-12-21T21:30:40Z"
   },
   "invincible": {
    "first_seen": "2026-12-19T08:57:23Z",
@@ -17922,7 +17924,7 @@
   },
   "rhop": {
    "first_seen": "2026-12-21T10:12:58Z",
-   "last_seen": "2026-12-21T10:12:58Z",
+   "last_seen": "2026-12-21T21:30:40Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -17934,12 +17936,12 @@
     "obvious": false,
     "early": false,
     "entity": "#RHOP",
-    "why_now": "Real Housewives of Potomac trending; reality TV drama unrelated to sports.",
-    "angle": "Not sports-related; skip.",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-21T10:12:58Z"
+   "enriched_at": "2026-12-21T21:30:40Z"
   },
   "lance henriksen": {
    "first_seen": "2026-12-21T10:12:58Z",
@@ -18006,7 +18008,7 @@
   },
   "seatac": {
    "first_seen": "2026-12-21T10:12:58Z",
-   "last_seen": "2026-12-21T10:12:58Z",
+   "last_seen": "2026-12-21T21:30:40Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -18018,12 +18020,12 @@
     "obvious": false,
     "early": false,
     "entity": "SeaTac",
-    "why_now": "Seattle-Tacoma airport trending; likely travel-related news unrelated to sports.",
-    "angle": "Not sports-related; skip unless tied to team travel or athlete news.",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-21T10:12:58Z"
+   "enriched_at": "2026-12-21T21:30:40Z"
   },
   "dan campbell": {
    "first_seen": "2026-12-21T10:12:58Z",
@@ -18048,7 +18050,7 @@
   },
   "stacey": {
    "first_seen": "2026-12-21T10:12:58Z",
-   "last_seen": "2026-12-21T10:12:58Z",
+   "last_seen": "2026-12-21T21:30:40Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -18060,12 +18062,12 @@
     "obvious": false,
     "early": false,
     "entity": "Stacey",
-    "why_now": "Generic name trending; unclear driver and no sports signal.",
-    "angle": "Insufficient context; skip.",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-21T10:12:58Z"
+   "enriched_at": "2026-12-21T21:30:40Z"
   },
   "vmin": {
    "first_seen": "2026-12-21T10:12:58Z",
@@ -18258,7 +18260,7 @@
   },
   "rodgers": {
    "first_seen": "2026-12-21T10:12:58Z",
-   "last_seen": "2026-12-21T10:12:58Z",
+   "last_seen": "2026-12-21T21:30:40Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -18268,14 +18270,14 @@
     "sports": true,
     "league": "NFL",
     "obvious": false,
-    "early": false,
+    "early": true,
     "entity": "Aaron Rodgers",
-    "why_now": "Trending alongside NFL game day; unclear if related to Vikings/Lions or separate team news.",
-    "angle": "Verify if Rodgers news (injury, signing, trade) is driving trend; market exists for 2027 signing status.",
+    "why_now": "Trending on X/Trends24 with no prior rank; likely injury update, playoff news, or Jets storyline.",
+    "angle": "Monitor for Jets playoff positioning or Rodgers health update before mainstream saturation.",
     "duplicate_of": null,
-    "market_id": "7357417"
+    "market_id": null
    },
-   "enriched_at": "2026-12-21T10:12:58Z"
+   "enriched_at": "2026-12-21T21:30:40Z"
   },
   "flores": {
    "first_seen": "2026-12-21T10:12:58Z",
@@ -18939,6 +18941,1131 @@
     "market_id": null
    },
    "enriched_at": "2026-12-21T10:12:58Z"
+  },
+  "opus 5 6": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "opus 5 6",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Opus 5.6",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "will howard": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "will howard",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Will Howard",
+    "why_now": "QB trending on X/Trends24 with no prior rank; likely transfer portal or bowl game announcement.",
+    "angle": "Monitor for college football transfer news or bowl eligibility story before mainstream saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "trump accounts": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "trump accounts",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Trump Accounts",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "received": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "received",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Received",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "bryce underwood": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "bryce underwood",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Bryce Underwood",
+    "why_now": "Elite QB prospect trending on X/Trends24 with no prior rank; likely commitment or transfer portal move.",
+    "angle": "Early signal on major recruiting story; cover before national outlets amplify.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "welbeck": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "welbeck",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": false,
+    "entity": "Danny Welbeck",
+    "why_now": "Jumped from rank 28 to 7; co-trending with Chelsea/Xabi Alonso; injury/lineup debate emerging.",
+    "angle": "Welbeck benching or injury narrative; tie to Chelsea's striker crisis and Alonso's tactical choices.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "alysson": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "alysson",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Alysson",
+    "why_now": "Brazilian defender trending on X/Trends24 with no prior rank; likely transfer or performance story.",
+    "angle": "Monitor for Liverpool/Arsenal scout interest or transfer rumor before major news breaks.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "yellow album": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "yellow album",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Yellow Album",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "spcx": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "spcx",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "$SPCX",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "happy winter solstice": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "happy winter solstice",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Happy Winter Solstice",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "estevao": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "estevao",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Estevao",
+    "why_now": "Young talent trending on X/Trends24 with no prior rank; likely transfer or performance story.",
+    "angle": "Early signal on emerging talent or transfer news; cover before major outlets.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "drew allar": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "drew allar",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Drew Allar",
+    "why_now": "Penn State QB trending on X/Trends24 with no prior rank; likely bowl game or draft-related story.",
+    "angle": "Monitor for bowl game announcement or draft stock movement before mainstream coverage.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "western michigan": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "western michigan",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Western Michigan Broncos",
+    "why_now": "Jumped from rank 42 to 14; co-trending with Texas State; likely bowl game matchup.",
+    "angle": "Bowl game announcement or preview; tie to college football postseason narrative.",
+    "duplicate_of": null,
+    "market_id": "7693947"
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "mr musk": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "mr musk",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Mr. Musk",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "aewrevolution": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "aewrevolution",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": false,
+    "entity": "AEW Revolution",
+    "why_now": "Wrestling event hashtag trending; likely card announcement or match hype.",
+    "angle": "AEW event coverage; tie to wrestling fan engagement and card reveals.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "texas state": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "texas state",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Texas State Bobcats",
+    "why_now": "Jumped from rank 16 to 17; co-trending with Western Michigan; likely bowl game matchup.",
+    "angle": "Bowl game announcement or preview; tie to college football postseason narrative.",
+    "duplicate_of": null,
+    "market_id": "7693947"
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "gpt ada": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "gpt ada",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "GPT-Ada",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "taika waititi": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "taika waititi",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Taika Waititi",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "aston villa": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "aston villa",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": false,
+    "entity": "Aston Villa FC",
+    "why_now": "Trending on X/Trends24 with no prior rank; co-trending with Chelsea/CHEAVL; likely match preview.",
+    "angle": "Chelsea vs Aston Villa match coverage; tie to Premier League title race narrative.",
+    "duplicate_of": null,
+    "market_id": "7803012"
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "cheavl": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "cheavl",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": false,
+    "entity": "Chelsea vs Aston Villa",
+    "why_now": "Match hashtag trending; co-trending with both teams; likely pre-match or live coverage.",
+    "angle": "Chelsea-Aston Villa match narrative; tie to Premier League storylines.",
+    "duplicate_of": null,
+    "market_id": "7803012"
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "grade 3": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "grade 3",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Grade 3",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "dom kennedy": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "dom kennedy",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Dom Kennedy",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "dungeon crawler carl": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "dungeon crawler carl",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Dungeon Crawler Carl",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "my 3": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "my 3",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "My 3",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "danielson": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "danielson",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": false,
+    "entity": "Bryan Danielson",
+    "why_now": "Jumped from rank 18 to 27; co-trending with AEW; likely wrestling storyline or match announcement.",
+    "angle": "AEW wrestling narrative; tie to Danielson's status or upcoming match.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "gold alpinas": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "gold alpinas",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Gold Alpinas",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "hanoi jane": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "hanoi jane",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Hanoi Jane",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "tom wilson": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "tom wilson",
+    "sports": true,
+    "league": "NHL",
+    "obvious": false,
+    "early": true,
+    "entity": "Tom Wilson",
+    "why_now": "Trending on X/Trends24 with no prior rank; likely Capitals news or injury update.",
+    "angle": "Monitor for Capitals roster news or Wilson performance story before mainstream coverage.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "voyager": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "voyager",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Voyager",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "worrell": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "worrell",
+    "sports": true,
+    "league": "Other Sports",
+    "obvious": false,
+    "early": true,
+    "entity": "Worrell",
+    "why_now": "Jumped from rank 45 to 33; likely wrestling or combat sports figure; driver unclear from co-trends.",
+    "angle": "Spiking on X alongside wrestling/sports terms; driver unconfirmed—monitor for match or event news.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "happy solstice": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "happy solstice",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Happy Solstice",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "tom arth": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "tom arth",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": true,
+    "entity": "Tom Arth",
+    "why_now": "Trending on X/Trends24 with no prior rank; likely college football coach or player story.",
+    "angle": "Monitor for college football coaching or recruiting news before mainstream outlets.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "app state": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "app state",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "Appalachian State Mountaineers",
+    "why_now": "Jumped from rank 15 to 36; likely bowl game or postseason announcement.",
+    "angle": "College football postseason coverage; tie to App State's bowl destination.",
+    "duplicate_of": null,
+    "market_id": "7651183"
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "summerhouse": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "summerhouse",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "#SummerHouse",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "shares": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "shares",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Shares",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "anakin": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "anakin",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Anakin",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "my 2": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "my 2",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "My 2",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "panamá": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "panamá",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Panamá",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "kenneth walker": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "kenneth walker",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Kenneth Walker III",
+    "why_now": "Jumped from rank 49 to 43; likely Seahawks injury update or playoff positioning story.",
+    "angle": "Seahawks RB news; tie to playoff seeding or injury narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "josh gordon": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "josh gordon",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Josh Gordon",
+    "why_now": "Trending on X/Trends24 with no prior rank; likely signing, injury, or comeback story.",
+    "angle": "Monitor for Josh Gordon NFL news (signing, injury, or reinstatement) before mainstream saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "langdon": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "langdon",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "langdon",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "pilotstwtselfieday": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "pilotstwtselfieday",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "#pilotstwtselfieday",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "lucy liu": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "lucy liu",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Lucy Liu",
+    "why_now": "Spiking on x/trends24; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "mtsu": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "mtsu",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": false,
+    "early": false,
+    "entity": "Middle Tennessee State Blue Raiders",
+    "why_now": "Jumped from rank 22 to 48; likely basketball game or postseason story.",
+    "angle": "College basketball coverage; monitor for MTSU game or tournament news.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "ap poll": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "ap poll",
+    "sports": true,
+    "league": "College Football",
+    "obvious": false,
+    "early": false,
+    "entity": "AP Poll Rankings",
+    "why_now": "Jumped from rank 39 to 49; likely weekly college football rankings release or playoff implications.",
+    "angle": "College football rankings narrative; tie to playoff seeding or bowl positioning.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "stock": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "stock",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "stock",
+    "why_now": "Spiking on google; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "epl": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "epl",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": false,
+    "entity": "English Premier League",
+    "why_now": "Google traffic spike; co-trending with Man United/Arsenal; likely title race or relegation storyline.",
+    "angle": "Premier League narrative; tie to Man United's bottom-table crisis or Arsenal's title push.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "porto fc": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "porto fc",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "FC Porto",
+    "why_now": "Google traffic spike; co-trending with Arsenal/Liverpool scout interest; likely transfer rumor.",
+    "angle": "Early signal on Porto talent attracting Premier League interest; cover before major outlets.",
+    "duplicate_of": null,
+    "market_id": "7802901"
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "danny welbeck": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "danny welbeck",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": false,
+    "entity": "Danny Welbeck",
+    "why_now": "Google traffic spike; co-trending with Chelsea/Xabi Alonso; injury or benching narrative.",
+    "angle": "Chelsea striker crisis; tie to Welbeck's role under Alonso and forward line depth.",
+    "duplicate_of": "welbeck",
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "edoardo mapelli mozzi": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "edoardo mapelli mozzi",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "edoardo mapelli mozzi",
+    "why_now": "Spiking on google; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "ben affleck": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "ben affleck",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "ben affleck",
+    "why_now": "Spiking on google; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "tulsa basketball": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "tulsa basketball",
+    "sports": true,
+    "league": "College Basketball",
+    "obvious": true,
+    "early": false,
+    "entity": "Tulsa Golden Hurricane vs San Francisco Dons",
+    "why_now": "Google traffic spike; scheduled game on 2026-12-21; pre-game search queries.",
+    "angle": "Suppress: plain game-day search traffic with no specific storyline or viral moment.",
+    "duplicate_of": null,
+    "market_id": "7651100"
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "rio ave f c vs benfica standings": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "rio ave f c vs benfica standings",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": true,
+    "early": false,
+    "entity": "Rio Ave vs SL Benfica",
+    "why_now": "Google traffic spike; scheduled match on 2026-12-21; pre-game standings queries.",
+    "angle": "Suppress: plain game-day search traffic with no specific storyline or viral moment.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
+  },
+  "iraq": {
+   "first_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-21T21:30:40Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "iraq",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "iraq",
+    "why_now": "Spiking on google; driver unconfirmed (fallback classifier — no LLM key).",
+    "angle": "Verify the driver manually before attaching content (fallback mode).",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-21T21:30:40Z"
   }
  },
  "x_usage": {
@@ -18952,68 +20079,58 @@
   "2026-12-21": 0
  },
  "prev_x_trends": [
-  "#CapCutxMassive",
-  "#ToddGarnerNewFilm",
-  "Frankie Valli",
-  "Vikings",
-  "Lions",
-  "Kirk Cousins",
-  "#OnePride",
-  "#RHOP",
-  "Lance Henriksen",
-  "Gibbs",
-  "Four Seasons",
-  "SeaTac",
-  "#TheGildedAge",
-  "Dan Campbell",
-  "Stacey",
-  "vmin",
-  "Jersey Boys",
-  "Robyn",
-  "Kevin O",
-  "Can",
-  "Millennium",
-  "Kelvin Sheppard",
-  "Big Girls Don",
-  "Courtney",
+  "SpaceX",
+  "Opus 5.6",
+  "Will Howard",
+  "Trump Accounts",
+  "Received",
+  "Bryce Underwood",
+  "Welbeck",
+  "Alysson",
+  "Yellow Album",
+  "$SPCX",
+  "Happy Winter Solstice",
+  "Estevao",
+  "Drew Allar",
+  "Western Michigan",
+  "Mr. Musk",
+  "#AEWRevolution",
+  "Texas State",
+  "GPT-Ada",
+  "Taika Waititi",
   "Rodgers",
-  "Tomlin",
-  "Flores",
-  "Goff",
-  "Lich",
-  "Grease",
-  "Marian",
-  "Near Dark",
-  "Will Fries",
-  "Tylil",
-  "RIP Bishop",
-  "Agnes",
-  "DJ REED",
-  "Jayson Tatum",
-  "Teddy Roosevelt",
-  "What a Night",
-  "Baba Miller",
-  "RIP Legend",
-  "Enid",
-  "Hard Target",
-  "Juju Watkins",
-  "Kyler",
-  "Jela",
-  "Satoshi",
-  "Justin Jefferson",
-  "Petzing"
+  "Aston Villa",
+  "#CHEAVL",
+  "Grade 3",
+  "Dom Kennedy",
+  "Dungeon Crawler Carl",
+  "My 3",
+  "Danielson",
+  "Gold Alpinas",
+  "Hanoi Jane",
+  "#RHOP",
+  "Tom Wilson",
+  "Voyager",
+  "Worrell",
+  "Happy Solstice",
+  "Tom Arth",
+  "App State",
+  "#SummerHouse",
+  "Shares",
+  "Stacey",
+  "Anakin",
+  "My 2",
+  "Panamá",
+  "Kenneth Walker",
+  "Josh Gordon",
+  "langdon",
+  "#pilotstwtselfieday",
+  "Lucy Liu",
+  "MTSU",
+  "AP Poll",
+  "SeaTac"
  ],
  "suppressed": [
-  {
-   "key": "ethan burke",
-   "reason": "Player name in co-trending; likely a reserve or special teams player.",
-   "at": "2026-11-29T21:11:04Z"
-  },
-  {
-   "key": "shane steichen",
-   "reason": "Colts HC name in co-trending; likely from Colts-Giants game.",
-   "at": "2026-11-29T21:11:04Z"
-  },
   {
    "key": "donnarumma",
    "reason": "Soccer goalkeeper name in co-trending; likely from concurrent European match.",
@@ -20003,6 +21120,16 @@
    "key": "lions",
    "reason": "Scheduled game on 2026-12-21; #OnePride hashtag suggests Lions fandom but no specific newsworthy angle.",
    "at": "2026-12-21T10:12:58Z"
+  },
+  {
+   "key": "tulsa basketball",
+   "reason": "Google traffic spike; scheduled game on 2026-12-21; pre-game search queries.",
+   "at": "2026-12-21T21:30:40Z"
+  },
+  {
+   "key": "rio ave f c vs benfica standings",
+   "reason": "Google traffic spike; scheduled match on 2026-12-21; pre-game standings queries.",
+   "at": "2026-12-21T21:30:40Z"
   }
  ],
  "slack_posted": {
