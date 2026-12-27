@@ -358,48 +358,6 @@
    },
    "enriched_at": "2026-12-21T00:57:44Z"
   },
-  "sean tucker": {
-   "first_seen": "2026-12-16T06:22:38Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "sean tucker",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": true,
-    "entity": "Sean Tucker",
-    "why_now": "College football player; trending with rising rank; likely performance or draft news.",
-    "angle": "Capture player performance or draft stock movement; early signal on emerging prospect.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "fiorentina": {
-   "first_seen": "2026-12-16T21:34:13Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "fiorentina",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "ACF Fiorentina",
-    "why_now": "Italian football club trending; likely match on 2026-12-20.",
-    "angle": "Monitor for match result or performance; early signal.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
   "caleb martin": {
    "first_seen": "2026-12-17T02:05:38Z",
    "last_seen": "2026-12-24T09:56:25Z",
@@ -569,7 +527,7 @@
   },
   "frank ocean": {
    "first_seen": "2026-12-19T01:03:00Z",
-   "last_seen": "2026-12-25T09:58:50Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -578,15 +536,15 @@
     "key": "frank ocean",
     "sports": false,
     "league": null,
-    "obvious": true,
-    "early": false,
+    "obvious": false,
+    "early": true,
     "entity": "Frank Ocean",
-    "why_now": "Musician; not sports-related.",
-    "angle": "Not sports-related; suppress.",
+    "why_now": "Musician trending alongside NFL Sunday terms; possible music release or appearance announcement unconfirmed.",
+    "angle": "Monitor for music/entertainment crossover if tied to sports broadcast or athlete collaboration.",
     "duplicate_of": null,
-    "market_id": null
+    "market_id": "676992"
    },
-   "enriched_at": "2026-12-25T09:58:50Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "quinn finley": {
    "first_seen": "2026-12-19T08:57:23Z",
@@ -799,27 +757,6 @@
    },
    "enriched_at": "2026-12-27T09:55:14Z"
   },
-  "spencer pratt": {
-   "first_seen": "2026-12-20T09:05:39Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "spencer pratt",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": true,
-    "entity": "Spencer Pratt",
-    "why_now": "Reality TV personality trending; no sports connection evident.",
-    "angle": "Not sports-related; exclude.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
   "cooper flagg": {
    "first_seen": "2026-12-20T09:05:39Z",
    "last_seen": "2026-12-27T09:55:14Z",
@@ -902,114 +839,30 @@
    },
    "enriched_at": "2026-12-23T01:59:03Z"
   },
-  "tzolis": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "tzolis",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Tzolis",
-    "why_now": "Player trending on X/Trends24 rank 1; likely match performance or transfer news; driver unconfirmed from sample data.",
-    "angle": "Monitor for goal, assist, or transfer announcement; early signal on emerging player momentum.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
   "good sunday": {
    "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
    ],
    "enrichment": {
     "key": "good sunday",
-    "sports": false,
-    "league": null,
+    "sports": true,
+    "league": "NFL",
     "obvious": true,
     "early": false,
-    "entity": "Good Sunday",
-    "why_now": "Generic weekend greeting; no sports-specific driver.",
-    "angle": "Not actionable; generic social media greeting.",
+    "entity": "NFL Sunday",
+    "why_now": "Generic Sunday greeting co-trending with NFL Sunday; no specific moment or story.",
+    "angle": "Suppress: generic seasonal greeting with no actionable sports angle.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "protect college sports act": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "protect college sports act",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Protect College Sports Act (PCSA)",
-    "why_now": "Legislation trending alongside PCSA acronym; policy debate around college athlete compensation and NIL rights.",
-    "angle": "Cover regulatory shift impacting college sports business model; tie to athlete compensation trends.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "pcsa": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "pcsa",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": false,
-    "entity": "Protect College Sports Act (PCSA)",
-    "why_now": "Acronym for Protect College Sports Act; policy trending on X and Trends24.",
-    "angle": "Same as Protect College Sports Act; consolidate under that entity.",
-    "duplicate_of": "protect college sports act",
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "arsmun": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "arsmun",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Arsenal vs Manchester United",
-    "why_now": "Match hashtag #ARSMUN trending; fixture on 2026-12-20 per market catalog.",
-    "angle": "Live match coverage; capture pre-game hype and in-game moments before mainstream saturation.",
-    "duplicate_of": null,
-    "market_id": "7774752"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "askfft": {
    "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -1017,58 +870,16 @@
    "enrichment": {
     "key": "askfft",
     "sports": true,
-    "league": "Other Sports",
-    "obvious": false,
-    "early": true,
-    "entity": "#AskFFT",
-    "why_now": "Fantasy football community hashtag; likely Q&A session or advice thread during NFL week.",
-    "angle": "Engage fantasy football audience with start/sit advice or waiver-wire content.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "rashford": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "rashford",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Marcus Rashford",
-    "why_now": "Manchester United player trending; news mentions Pochettino's handling of Rashford; possible lineup or tactical decision.",
-    "angle": "Capture Rashford performance or selection news; tie to Man Utd tactical shift under Pochettino.",
-    "duplicate_of": null,
-    "market_id": "7774754"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "seductivesunday": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "seductivesunday",
-    "sports": false,
-    "league": null,
+    "league": "NFL",
     "obvious": true,
     "early": false,
-    "entity": "#SeductiveSunday",
-    "why_now": "Generic weekend hashtag; no sports connection.",
-    "angle": "Not actionable; off-topic.",
+    "entity": "#AskFFT",
+    "why_now": "Fantasy football hashtag; routine weekly engagement, no specific trend driver.",
+    "angle": "Suppress: recurring fantasy football community activity, not a trend moment.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-20T17:38:00Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "sunderland": {
    "first_seen": "2026-12-20T17:38:00Z",
@@ -1091,94 +902,9 @@
    },
    "enriched_at": "2026-12-26T17:56:26Z"
   },
-  "coyg": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "coyg",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Arsenal FC",
-    "why_now": "Arsenal fan chant #COYG (Come On You Gunners); match day trending.",
-    "angle": "Capture Arsenal fan sentiment and match engagement; tie to Arsenal vs Man Utd fixture.",
-    "duplicate_of": null,
-    "market_id": "7774752"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "manchester united": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "google",
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "manchester united",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": false,
-    "entity": "Manchester United",
-    "why_now": "News coverage of Pochettino's tactical decisions and player management; Rashford and Cunha mentioned in headlines.",
-    "angle": "Cover Pochettino era storyline; tie to team standings and player selection strategy.",
-    "duplicate_of": null,
-    "market_id": "7774754"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "palace": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "palace",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Crystal Palace",
-    "why_now": "English football club trending; likely match on 2026-12-20.",
-    "angle": "Monitor for match result or performance; early signal.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "playoff marco": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "playoff marco",
-    "sports": true,
-    "league": "Other Sports",
-    "obvious": false,
-    "early": true,
-    "entity": "Playoff Marco",
-    "why_now": "Trending with stable rank; likely sports personality or meme; driver unconfirmed.",
-    "angle": "Identify if Marco is athlete, broadcaster, or meme; monitor for viral moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
   "nfl sunday": {
    "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -1190,75 +916,33 @@
     "obvious": true,
     "early": false,
     "entity": "NFL Sunday",
-    "why_now": "Scheduled event; Sunday is NFL game day.",
-    "angle": "Suppress; generic event reference with no specific storyline.",
+    "why_now": "Scheduled event; no specific story or moment.",
+    "angle": "Suppress: generic event name, not a trend.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-20T17:38:00Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "sundayvibes": {
    "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
    ],
    "enrichment": {
     "key": "sundayvibes",
-    "sports": false,
-    "league": null,
+    "sports": true,
+    "league": "NFL",
     "obvious": true,
     "early": false,
-    "entity": "#SundayVibes",
-    "why_now": "Generic weekend hashtag; no sports connection.",
-    "angle": "Not actionable; off-topic.",
+    "entity": "NFL Sunday",
+    "why_now": "Generic Sunday mood hashtag; no specific sports moment.",
+    "angle": "Suppress: seasonal greeting with no actionable content.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "antti niemi": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "antti niemi",
-    "sports": true,
-    "league": "NHL",
-    "obvious": false,
-    "early": true,
-    "entity": "Antti Niemi",
-    "why_now": "Former NHL goaltender; trending suggests retrospective or career milestone.",
-    "angle": "Monitor for career retrospective, hall-of-fame news, or coaching role announcement.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "málaga": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "málaga",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Málaga CF",
-    "why_now": "Spanish football club trending; likely match on 2026-12-20.",
-    "angle": "Monitor for match result or performance; early signal.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "moyes": {
    "first_seen": "2026-12-20T17:38:00Z",
@@ -1281,51 +965,9 @@
    },
    "enriched_at": "2026-12-26T17:56:26Z"
   },
-  "arena méxico": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "arena méxico",
-    "sports": true,
-    "league": "MMA/Boxing",
-    "obvious": false,
-    "early": true,
-    "entity": "Arena México",
-    "why_now": "Lucha libre venue trending; likely wrestling event on 2026-12-20.",
-    "angle": "Cover lucha libre event; capture niche wrestling audience.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "submitted": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "submitted",
-    "sports": false,
-    "league": null,
-    "obvious": true,
-    "early": false,
-    "entity": "Submitted",
-    "why_now": "Generic term; no sports connection.",
-    "angle": "Not actionable; off-topic.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
   "full ppr": {
    "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -1334,57 +976,15 @@
     "key": "full ppr",
     "sports": true,
     "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Full PPR Fantasy Football",
-    "why_now": "Fantasy football scoring format; trending during NFL week.",
-    "angle": "Engage fantasy football audience with PPR-specific rankings and advice.",
+    "obvious": true,
+    "early": false,
+    "entity": "Fantasy Football",
+    "why_now": "Fantasy football scoring format; routine weekly engagement.",
+    "angle": "Suppress: recurring fantasy community activity, not a trend moment.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "rayo": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "rayo",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Rayo Vallecano",
-    "why_now": "Spanish football club trending; likely match on 2026-12-20.",
-    "angle": "Monitor for match result or performance; early signal.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "parker washington": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "parker washington",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Parker Washington",
-    "why_now": "NFL player trending with rising rank; likely performance or injury news.",
-    "angle": "Capture player performance or fantasy relevance; monitor for breakout or injury.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "pat bryant": {
    "first_seen": "2026-12-20T17:38:00Z",
@@ -1409,129 +1009,24 @@
   },
   "blessed sunday": {
    "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
    ],
    "enrichment": {
     "key": "blessed sunday",
-    "sports": false,
-    "league": null,
-    "obvious": true,
-    "early": false,
-    "entity": "Blessed Sunday",
-    "why_now": "Generic weekend greeting; no sports connection.",
-    "angle": "Not actionable; off-topic.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "saliba": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "saliba",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "William Saliba",
-    "why_now": "Arsenal defender trending; likely match performance on 2026-12-20.",
-    "angle": "Capture player performance; tie to Arsenal vs Man Utd fixture.",
-    "duplicate_of": null,
-    "market_id": "7774752"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "vegeta": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "vegeta",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": true,
-    "entity": "Vegeta",
-    "why_now": "Dragon Ball character; no sports connection.",
-    "angle": "Not sports-related; exclude.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "somalia": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "somalia",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": true,
-    "entity": "Somalia",
-    "why_now": "Country name; no sports connection evident.",
-    "angle": "Not sports-related; exclude.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "cook": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "cook",
     "sports": true,
     "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Cook",
-    "why_now": "Likely NFL player (e.g., Dalvin Cook); trending during NFL week.",
-    "angle": "Identify specific player; monitor for performance or fantasy relevance.",
+    "obvious": true,
+    "early": false,
+    "entity": "NFL Sunday",
+    "why_now": "Generic Sunday greeting; no specific sports moment.",
+    "angle": "Suppress: seasonal greeting with no actionable content.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "konsa": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "konsa",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Ezri Konsa",
-    "why_now": "Aston Villa defender trending; likely match performance on 2026-12-20.",
-    "angle": "Monitor for player performance; early signal.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "ipswich": {
    "first_seen": "2026-12-20T17:38:00Z",
@@ -1554,156 +1049,9 @@
    },
    "enriched_at": "2026-12-26T17:56:26Z"
   },
-  "chris boswell": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "chris boswell",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Chris Boswell",
-    "why_now": "NFL kicker trending; likely performance or injury news during NFL week.",
-    "angle": "Monitor for kicking performance or fantasy relevance.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "giants 2 5": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "giants 2 5",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Giants -2.5 Spread",
-    "why_now": "Betting line trending; Giants game on 2026-12-20.",
-    "angle": "Capture betting interest; monitor for line movement or sharp action.",
-    "duplicate_of": null,
-    "market_id": "7683162"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "michael badgley": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "michael badgley",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Michael Badgley",
-    "why_now": "NFL kicker trending; likely performance or injury news during NFL week.",
-    "angle": "Monitor for kicking performance or fantasy relevance.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "bologna": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "bologna",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Bologna FC",
-    "why_now": "Italian football club trending; likely match on 2026-12-20.",
-    "angle": "Monitor for match result or performance; early signal.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "fourth sunday of advent": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "fourth sunday of advent",
-    "sports": false,
-    "league": null,
-    "obvious": true,
-    "early": false,
-    "entity": "Fourth Sunday of Advent",
-    "why_now": "Religious calendar event; no sports connection.",
-    "angle": "Not sports-related; exclude.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "coker": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "coker",
-    "sports": true,
-    "league": "College Football",
-    "obvious": false,
-    "early": true,
-    "entity": "Coker",
-    "why_now": "College football player or team trending; likely performance or draft news.",
-    "angle": "Identify specific player/team; monitor for performance or draft stock.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "mainoo": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "mainoo",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Kobbie Mainoo",
-    "why_now": "Manchester United midfielder trending; likely match performance on 2026-12-20.",
-    "angle": "Capture player performance; tie to Man Utd fixture.",
-    "duplicate_of": null,
-    "market_id": "7774754"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
   "cunha": {
    "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -1715,239 +1063,12 @@
     "obvious": false,
     "early": true,
     "entity": "Matheus Cunha",
-    "why_now": "Wolverhampton player; news mentions Pochettino's tactical decision on Cunha.",
-    "angle": "Capture player performance or selection news; tie to Man Utd tactical shift.",
+    "why_now": "Soccer player spiking sharply (rank 29→43); likely goal, assist, or transfer moment.",
+    "angle": "Monitor for match highlight or transfer news; early signal before saturation.",
     "duplicate_of": null,
-    "market_id": null
+    "market_id": "8037942"
    },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "man united": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "man united",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Manchester United",
-    "why_now": "Football club trending; likely match on 2026-12-20.",
-    "angle": "Monitor for match result or performance; tie to Arsenal vs Man Utd fixture.",
-    "duplicate_of": "manchester united",
-    "market_id": "7774754"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "hurst": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "hurst",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Hurst",
-    "why_now": "Likely football player trending; driver unconfirmed.",
-    "angle": "Identify specific player; monitor for performance or news.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "emirates": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "emirates",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Emirates Stadium",
-    "why_now": "Arsenal's home stadium; trending on match day 2026-12-20.",
-    "angle": "Capture Arsenal match engagement; tie to Arsenal vs Man Utd fixture.",
-    "duplicate_of": null,
-    "market_id": "7774752"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "victory sunday": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "victory sunday",
-    "sports": true,
-    "league": "Other Sports",
-    "obvious": false,
-    "early": true,
-    "entity": "Victory Sunday",
-    "why_now": "Sports-adjacent weekend phrase; likely tied to game results or fan sentiment.",
-    "angle": "Monitor for sports victory or celebration moment.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "raheim sanders": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "raheim sanders",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Raheim Sanders",
-    "why_now": "NFL running back trending with rising rank; likely performance or injury news.",
-    "angle": "Capture player performance or fantasy relevance; monitor for breakout.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "osorio": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "osorio",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Osorio",
-    "why_now": "Likely football player or manager trending; driver unconfirmed.",
-    "angle": "Identify specific entity; monitor for performance or managerial news.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "thomas frank": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "trends24",
-    "x"
-   ],
-   "enrichment": {
-    "key": "thomas frank",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Thomas Frank",
-    "why_now": "Brentford FC manager trending; likely match performance or tactical news on 2026-12-20.",
-    "angle": "Monitor for team performance or managerial commentary.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "flyers vs bruins": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "flyers vs bruins",
-    "sports": true,
-    "league": "NHL",
-    "obvious": true,
-    "early": false,
-    "entity": "Philadelphia Flyers vs Boston Bruins",
-    "why_now": "Scheduled NHL game on 2026-12-20; high Google traffic but no specific storyline.",
-    "angle": "Suppress; generic game preview with no specific viral moment or controversy.",
-    "duplicate_of": null,
-    "market_id": "7851054"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "marvel multiverse after avengers doomsday": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "marvel multiverse after avengers doomsday",
-    "sports": false,
-    "league": null,
-    "obvious": false,
-    "early": false,
-    "entity": "Marvel Multiverse / Avengers: Doomsday",
-    "why_now": "MCU movie news; not sports-related.",
-    "angle": "Not sports-related; exclude.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "ajax": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "ajax",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "AFC Ajax",
-    "why_now": "Dutch football club trending; news mentions match performance and red card.",
-    "angle": "Monitor for match result or disciplinary news; early signal.",
-    "duplicate_of": null,
-    "market_id": "7864748"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "posiciones de olympiacos contra panetolikos": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "posiciones de olympiacos contra panetolikos",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "Olympiacos vs Panetolikos",
-    "why_now": "Greek Super League match; news mentions Armando González scoring doblete.",
-    "angle": "Capture player performance (González) and match result; early signal on emerging talent.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "drew brees": {
    "first_seen": "2026-12-20T17:38:00Z",
@@ -1970,86 +1091,6 @@
     "market_id": null
    },
    "enriched_at": "2026-12-26T02:04:29Z"
-  },
-  "lsu women s basketball": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "lsu women s basketball",
-    "sports": true,
-    "league": "College Basketball",
-    "obvious": false,
-    "early": true,
-    "entity": "LSU Women's Basketball",
-    "why_now": "News coverage of UConn vs LSU matchup in espnW Invitational; high-profile women's college basketball game.",
-    "angle": "Cover women's college basketball rivalry; capture emerging women's sports audience.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "kyren williams": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "kyren williams",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "Kyren Williams",
-    "why_now": "NFL running back trending; fantasy football rankings for Week 15.",
-    "angle": "Capture fantasy football audience with RB rankings and start/sit advice.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "tj hockenson": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "tj hockenson",
-    "sports": true,
-    "league": "NFL",
-    "obvious": false,
-    "early": true,
-    "entity": "T.J. Hockenson",
-    "why_now": "NFL tight end trending; news reports he is expected to play Sunday; Vikings-Lions injury updates.",
-    "angle": "Capture fantasy football audience with injury/availability news; monitor for game-time decision.",
-    "duplicate_of": null,
-    "market_id": null
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
-  },
-  "ajax fc": {
-   "first_seen": "2026-12-20T17:38:00Z",
-   "last_seen": "2026-12-20T17:38:00Z",
-   "sources_seen": [
-    "google"
-   ],
-   "enrichment": {
-    "key": "ajax fc",
-    "sports": true,
-    "league": "Soccer",
-    "obvious": false,
-    "early": true,
-    "entity": "AFC Ajax",
-    "why_now": "Dutch football club trending; news mentions Cruijff considering stepping down after one year.",
-    "angle": "Cover managerial instability and leadership news; tie to club performance.",
-    "duplicate_of": "ajax",
-    "market_id": "7864748"
-   },
-   "enriched_at": "2026-12-20T17:38:00Z"
   },
   "broncos": {
    "first_seen": "2026-12-21T00:57:44Z",
@@ -4558,24 +3599,25 @@
   },
   "drew allar": {
    "first_seen": "2026-12-21T21:30:40Z",
-   "last_seen": "2026-12-21T21:30:40Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
+    "google",
     "trends24",
     "x"
    ],
    "enrichment": {
     "key": "drew allar",
     "sports": true,
-    "league": "College Football",
+    "league": "NFL",
     "obvious": false,
-    "early": true,
+    "early": false,
     "entity": "Drew Allar",
-    "why_now": "Penn State QB trending on X/Trends24 with no prior rank; likely bowl game or draft-related story.",
-    "angle": "Monitor for bowl game announcement or draft stock movement before mainstream coverage.",
+    "why_now": "Steelers QB2 promotion narrative; James Harrison commentary on his readiness; backup QB storyline.",
+    "angle": "Monitor for starting opportunity or breakout performance; capture if Allar gets game action.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-21T21:30:40Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "western michigan": {
    "first_seen": "2026-12-21T21:30:40Z",
@@ -13924,24 +12966,24 @@
   },
   "restrepo": {
    "first_seen": "2026-12-24T19:26:21Z",
-   "last_seen": "2026-12-24T19:26:21Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
    ],
    "enrichment": {
     "key": "restrepo",
-    "sports": false,
-    "league": null,
-    "obvious": true,
-    "early": false,
-    "entity": "Restrepo",
-    "why_now": "Political/military reference; no sports connection.",
-    "angle": null,
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Xavier Restrepo",
+    "why_now": "NFL player spiking; co-trending with fantasy football terms; likely fantasy-relevant performance.",
+    "angle": "Capture fantasy football angle if Restrepo had breakout game; early signal for DFS/season narrative.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-24T19:26:21Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "eagle scout": {
    "first_seen": "2026-12-24T19:26:21Z",
@@ -19833,7 +18875,7 @@
   },
   "terrifier": {
    "first_seen": "2026-12-27T01:16:08Z",
-   "last_seen": "2026-12-27T09:55:14Z",
+   "last_seen": "2026-12-27T18:22:16Z",
    "sources_seen": [
     "trends24",
     "x"
@@ -19845,12 +18887,12 @@
     "obvious": false,
     "early": false,
     "entity": "Terrifier",
-    "why_now": "Horror movie franchise; no sports connection; trending on general entertainment.",
-    "angle": "Non-sports trend; exclude.",
+    "why_now": "Horror film; no sports connection.",
+    "angle": "Non-sports; discard.",
     "duplicate_of": null,
     "market_id": null
    },
-   "enriched_at": "2026-12-27T09:55:14Z"
+   "enriched_at": "2026-12-27T18:22:16Z"
   },
   "wwenyc": {
    "first_seen": "2026-12-27T01:16:08Z",
@@ -21433,6 +20475,986 @@
     "market_id": null
    },
    "enriched_at": "2026-12-27T09:55:14Z"
+  },
+  "joao pedro": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "joao pedro",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "João Pedro",
+    "why_now": "Soccer player spiking on X; specific match moment or transfer news driver unclear from co-trending.",
+    "angle": "Identify if injury, goal, or transfer rumor; capitalize on player momentum if viral clip emerges.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "fofana": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "fofana",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Fofana",
+    "why_now": "Soccer player trending; specific performance or news driver unconfirmed from available signals.",
+    "angle": "Track for match highlights, injury updates, or transfer news to ride emerging narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "iskadiyebiri": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "iskadiyebiri",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "#iskadiyebiri",
+    "why_now": "Turkish-language hashtag; no sports connection evident from co-trending or context.",
+    "angle": "Non-sports; discard unless sports angle emerges.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "coventry": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "coventry",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Coventry City FC",
+    "why_now": "Soccer club spiking; co-trending with #COVCHE (Coventry vs Chelsea hashtag); match or rivalry moment.",
+    "angle": "Ride Coventry-Chelsea match narrative; monitor for upset or viral moment.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "mason mount": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "mason mount",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Mason Mount",
+    "why_now": "Soccer player new to trending; specific performance, injury, or transfer news driver unclear.",
+    "angle": "Track for match highlights or injury updates; early signal before mainstream saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "sunday of 2026": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "sunday of 2026",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "NFL Sunday",
+    "why_now": "Generic reference to Sunday in 2026; no specific event or story.",
+    "angle": "Suppress: generic temporal reference with no actionable sports content.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "wallace": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "wallace",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Wallace",
+    "why_now": "Soccer player spiking; specific match or transfer moment driver unconfirmed.",
+    "angle": "Monitor for goal, injury, or transfer news; early signal opportunity.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "cubans": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "cubans",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Cubans",
+    "why_now": "Trending alongside geopolitical terms (Senado, SEDENA); no sports connection.",
+    "angle": "Non-sports; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "weighing": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "weighing",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Weighing",
+    "why_now": "Generic term; no sports or clear context from co-trending.",
+    "angle": "Insufficient signal; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "senado": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "senado",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Senado",
+    "why_now": "Spanish political term; no sports connection.",
+    "angle": "Non-sports; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "jets 2 5": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "jets 2 5",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Jets -2.5",
+    "why_now": "Betting line; pure odds with no specific story or moment.",
+    "angle": "Suppress: betting odds alone are not trends, only the narrative around them.",
+    "duplicate_of": null,
+    "market_id": "7840808"
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "noroña": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "noroña",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Noroña",
+    "why_now": "Political figure; no sports connection.",
+    "angle": "Non-sports; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "chris long": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "chris long",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Chris Long",
+    "why_now": "Former NFL player/broadcaster spiking; likely commentary or media appearance on NFL Sunday.",
+    "angle": "Monitor for viral quote, hot take, or broadcast moment; early signal before saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "dorgu": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "dorgu",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Dorgu",
+    "why_now": "Soccer player new to trending; specific match or transfer moment driver unclear.",
+    "angle": "Track for performance highlight or transfer news; early signal opportunity.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "brian robinson": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "brian robinson",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Brian Robinson",
+    "why_now": "NFL RB spiking sharply (rank 44→20); likely fantasy-relevant performance or injury update.",
+    "angle": "Capture fantasy football narrative if breakout game; early signal for DFS/season storyline.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "mbeumo": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "mbeumo",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Mbeumo",
+    "why_now": "Soccer player new to trending; specific match or performance driver unclear.",
+    "angle": "Monitor for goal, assist, or transfer news; early signal before mainstream coverage.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "garrett wilson": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "garrett wilson",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Garrett Wilson",
+    "why_now": "Jets WR spiking sharply (rank 38→25); likely fantasy-relevant performance or injury update.",
+    "angle": "Capture fantasy football angle if breakout game; early signal for DFS/season narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "vivek": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "vivek",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Vivek",
+    "why_now": "Political figure; no sports connection.",
+    "angle": "Non-sports; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "teslaa": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "teslaa",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Tesla",
+    "why_now": "Stock ticker; no sports connection.",
+    "angle": "Non-sports; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "entering": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "entering",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Entering",
+    "why_now": "Generic verb; no sports or clear context.",
+    "angle": "Insufficient signal; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "ollie gordon": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "google",
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "ollie gordon",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Ollie Gordon II",
+    "why_now": "Dolphins RB ankle injury return confirmed; Week 16 vs Chargers player prop news.",
+    "angle": "Injury return narrative for fantasy and betting; mainstream coverage emerging, capture before saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "ladd": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "ladd",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Ladd",
+    "why_now": "No sports or clear context from co-trending.",
+    "angle": "Insufficient signal; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "chris christie": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "chris christie",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "Chris Christie",
+    "why_now": "Political figure; no sports connection.",
+    "angle": "Non-sports; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "sedena": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "sedena",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": true,
+    "entity": "SEDENA",
+    "why_now": "Mexican military acronym; no sports connection.",
+    "angle": "Non-sports; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "malik washington": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "malik washington",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Malik Washington",
+    "why_now": "NFL player spiking; specific performance or injury driver unclear.",
+    "angle": "Monitor for breakout game or injury update; early signal before mainstream.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "go browns": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "go browns",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Cleveland Browns",
+    "why_now": "Team chant; no specific story or moment.",
+    "angle": "Suppress: generic team support, not a trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "jaylen warren": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "jaylen warren",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Jaylen Warren",
+    "why_now": "Steelers RB new to trending; likely fantasy-relevant performance or injury update.",
+    "angle": "Capture fantasy football angle if breakout game; early signal for DFS/season narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "keenan allen": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "keenan allen",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Keenan Allen",
+    "why_now": "NFL WR new to trending; likely fantasy-relevant performance or injury update.",
+    "angle": "Monitor for breakout game or injury news; early signal before saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "arsb": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "arsb",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "A.R.S.B. (Amon-Ra St. Brown)",
+    "why_now": "Lions WR spiking; likely fantasy-relevant performance or injury update.",
+    "angle": "Capture fantasy football angle if breakout game; early signal for DFS/season narrative.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "covche": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "covche",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Coventry vs Chelsea",
+    "why_now": "Soccer match hashtag; Coventry-Chelsea fixture trending; likely match moment or rivalry narrative.",
+    "angle": "Ride Coventry-Chelsea match narrative; monitor for upset, goal, or viral moment.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "deleteladsaccount": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "deleteladsaccount",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "LADS (Soccer App/Account)",
+    "why_now": "Hashtag calling for account deletion; likely app controversy, poor service, or user backlash.",
+    "angle": "Monitor for app outage, feature failure, or user revolt; early signal of community frustration.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "ayomanor": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "ayomanor",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Ayomanor",
+    "why_now": "Soccer player spiking; specific match or performance driver unclear.",
+    "angle": "Track for goal, assist, or transfer news; early signal before mainstream.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "brob": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "brob",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Brian Robinson",
+    "why_now": "NFL RB nickname spiking; same player as 'brian robinson'; fantasy-relevant performance.",
+    "angle": "Duplicate signal; consolidate with brian robinson trend.",
+    "duplicate_of": "brian robinson",
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "juwan johnson": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "juwan johnson",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Juwan Johnson",
+    "why_now": "NFL TE new to trending; likely fantasy-relevant performance or injury update.",
+    "angle": "Monitor for breakout game or injury news; early signal before mainstream.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "helm": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "helm",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Helm",
+    "why_now": "NFL player or coach name; specific context unclear from co-trending.",
+    "angle": "Insufficient signal; monitor for clarification.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "tommy tremble": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "tommy tremble",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": true,
+    "entity": "Tommy Tremble",
+    "why_now": "Panthers TE new to trending; likely fantasy-relevant performance or injury update.",
+    "angle": "Monitor for breakout game or injury news; early signal before saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "querétaro": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "querétaro",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Querétaro FC",
+    "why_now": "Mexican soccer club spiking sharply (rank 24→47); likely match result or controversy.",
+    "angle": "Monitor for match moment or club news; early signal before saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "morgan rogers": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "morgan rogers",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": false,
+    "early": true,
+    "entity": "Morgan Rogers",
+    "why_now": "Soccer player spiking sharply (rank 25→49); likely goal, assist, or transfer moment.",
+    "angle": "Monitor for match highlight or transfer news; early signal before saturation.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "emma watson": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "trends24",
+    "x"
+   ],
+   "enrichment": {
+    "key": "emma watson",
+    "sports": false,
+    "league": null,
+    "obvious": false,
+    "early": false,
+    "entity": "Emma Watson",
+    "why_now": "Actress; no sports connection.",
+    "angle": "Non-sports; discard.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "patriots game today": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "patriots game today",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Patriots vs Jets",
+    "why_now": "Scheduled game with Drake Maye injury update; how-to-watch query with no specific viral moment.",
+    "angle": "Suppress: game logistics and injury status are obvious; only capture if Maye plays and has breakout moment.",
+    "duplicate_of": null,
+    "market_id": "7788277"
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "david bailey": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "david bailey",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "David Bailey",
+    "why_now": "Jets rookie DE chasing NFL rookie sack record; Jevon Kearse actively rooting for him; specific record-chase narrative.",
+    "angle": "Capture record-chase angle; monitor for sack milestones and Kearse commentary.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "steelers game today": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "steelers game today",
+    "sports": true,
+    "league": "NFL",
+    "obvious": true,
+    "early": false,
+    "entity": "Steelers vs Ravens",
+    "why_now": "Scheduled game with Mike McCarthy clock management controversy; how-to-watch query.",
+    "angle": "Suppress: game logistics; only capture if McCarthy controversy becomes viral meme or major storyline.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "premier league table": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "premier league table",
+    "sports": true,
+    "league": "Soccer",
+    "obvious": true,
+    "early": false,
+    "entity": "Premier League",
+    "why_now": "Standings query; no specific story or moment.",
+    "angle": "Suppress: generic standings lookup, not a trend.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "zay flowers": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "zay flowers",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Zay Flowers",
+    "why_now": "Ravens WR fantasy prop queries; Week 16 vs Browns; routine fantasy start/sit content.",
+    "angle": "Suppress: generic fantasy advice; only capture if Flowers has breakout game or injury.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "calais campbell": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "calais campbell",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Calais Campbell",
+    "why_now": "Ravens DE age 40 career-end narrative; Ravens eliminated from playoffs; retirement speculation.",
+    "angle": "Capture veteran career-end angle; monitor for retirement announcement or final-game moment.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "jaycee horn": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "jaycee horn",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Jaycee Horn",
+    "why_now": "Panthers CB remains on IR; Ikem Ekwonu activation news; injury status update.",
+    "angle": "Suppress: routine injury report; only capture if Horn returns and has breakout game.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
+  },
+  "aaron glenn": {
+   "first_seen": "2026-12-27T18:22:16Z",
+   "last_seen": "2026-12-27T18:22:16Z",
+   "sources_seen": [
+    "google"
+   ],
+   "enrichment": {
+    "key": "aaron glenn",
+    "sports": true,
+    "league": "NFL",
+    "obvious": false,
+    "early": false,
+    "entity": "Aaron Glenn",
+    "why_now": "Jets HC job security narrative; Jay Glazer report on likely retention; coaching future storyline.",
+    "angle": "Capture coaching job security angle; monitor for playoff performance or owner comments.",
+    "duplicate_of": null,
+    "market_id": null
+   },
+   "enriched_at": "2026-12-27T18:22:16Z"
   }
  },
  "x_usage": {
@@ -21446,118 +21468,58 @@
   "2026-12-27": 0
  },
  "prev_x_trends": [
-  "Vikings",
-  "Kirk Cousins",
-  "#SeedanceOnScreen",
-  "Commanders",
-  "Whataburger",
-  "Cooper Flagg",
-  "#Skol",
-  "#RaiseHail",
-  "Kevin O",
-  "Kyler",
-  "Sonny Styles",
-  "Fire KOC",
+  "frank ocean",
+  "Joao Pedro",
+  "Fofana",
+  "Good Sunday",
+  "#AskFFT",
+  "#iskadiyebiri",
+  "Coventry",
+  "Mason Mount",
+  "Sunday of 2026",
+  "Wallace",
+  "Cubans",
+  "Restrepo",
+  "Weighing",
+  "Senado",
   "Terrifier",
-  "Dan Quinn",
-  "Eggers",
-  "Mavs",
-  "Flores",
-  "#Toonami",
-  "Croix du Nord",
-  "Sharks",
-  "Antonio Williams",
-  "Justin Jefferson",
-  "Blough",
-  "Hockenson",
-  "South Detroit",
-  "Kirko",
-  "Wilfs",
-  "Donner Pass",
-  "Vikes",
-  "Redskins",
-  "#HTTC",
-  "Jayden",
-  "Josh Briggs",
-  "KOCs",
-  "Jettas",
-  "George Clooney",
-  "Free Cuba",
-  "Merritt",
-  "didi camel",
-  "Berserk",
-  "Addison",
-  "Titans and Falcons",
-  "Wentz",
-  "Nico Harrison",
-  "Daronte Jones",
-  "PJ Fleck",
-  "Diggs",
-  "In-N-Out",
-  "Tahoe",
-  "Knights"
+  "Jets -2.5",
+  "Noroña",
+  "Chris Long",
+  "Dorgu",
+  "Brian Robinson",
+  "#SundayVibes",
+  "Mbeumo",
+  "NFL Sunday",
+  "Full PPR",
+  "Garrett Wilson",
+  "Sunday Funday",
+  "Vivek",
+  "Teslaa",
+  "Entering",
+  "Ollie Gordon",
+  "Ladd",
+  "Chris Christie",
+  "SEDENA",
+  "Malik Washington",
+  "Go Browns",
+  "Jaylen Warren",
+  "Keenan Allen",
+  "ARSB",
+  "#COVCHE",
+  "#DeleteLADSAccount",
+  "Ayomanor",
+  "BRob",
+  "Cunha",
+  "Juwan Johnson",
+  "Helm",
+  "Tommy Tremble",
+  "Querétaro",
+  "Blessed Sunday",
+  "Morgan Rogers",
+  "Emma Watson"
  ],
  "suppressed": [
-  {
-   "key": "clippers",
-   "reason": "NBA team name trending; no specific game or storyline evident.",
-   "at": "2026-12-14T04:11:30Z"
-  },
-  {
-   "key": "raiders",
-   "reason": "NFL team name trending; no specific game or storyline evident.",
-   "at": "2026-12-14T04:11:30Z"
-  },
-  {
-   "key": "chargers",
-   "reason": "NFL team name trending; no specific game or storyline evident.",
-   "at": "2026-12-14T04:11:30Z"
-  },
-  {
-   "key": "seahawks",
-   "reason": "NFL team name trending; no specific game or storyline evident.",
-   "at": "2026-12-14T04:11:30Z"
-  },
-  {
-   "key": "niners",
-   "reason": "NFL team nickname trending; no specific game or storyline evident.",
-   "at": "2026-12-14T04:11:30Z"
-  },
-  {
-   "key": "chiefs",
-   "reason": "NFL team name trending; no specific game or storyline evident.",
-   "at": "2026-12-14T04:11:30Z"
-  },
-  {
-   "key": "bengals",
-   "reason": "NFL team name trending; no specific game or storyline evident.",
-   "at": "2026-12-14T04:11:30Z"
-  },
-  {
-   "key": "kings vs pelicans",
-   "reason": "Scheduled NBA game on Dec 14; no specific viral moment or storyline evident.",
-   "at": "2026-12-14T04:11:30Z"
-  },
-  {
-   "key": "browns standings",
-   "reason": "Standings query; routine playoff-race search with no specific viral moment.",
-   "at": "2026-12-15T10:38:15Z"
-  },
-  {
-   "key": "tx southern vs minnesota",
-   "reason": "200 Google traffic; pre-game preview with no specific storyline.",
-   "at": "2026-12-17T02:05:38Z"
-  },
-  {
-   "key": "lakers",
-   "reason": "Team name trending; likely a scheduled game or routine result without a specific viral moment.",
-   "at": "2026-12-17T09:23:32Z"
-  },
-  {
-   "key": "nuggets",
-   "reason": "Team name trending; likely a scheduled game or routine result without a specific viral moment.",
-   "at": "2026-12-17T09:23:32Z"
-  },
   {
    "key": "clippers",
    "reason": "Team name trending; likely a scheduled game or routine result without a specific viral moment.",
@@ -22497,6 +22459,66 @@
    "key": "knights",
    "reason": "NHL team name trending; likely game-day activity without specific viral moment.",
    "at": "2026-12-27T09:55:14Z"
+  },
+  {
+   "key": "good sunday",
+   "reason": "Generic Sunday greeting co-trending with NFL Sunday; no specific moment or story.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "askfft",
+   "reason": "Fantasy football hashtag; routine weekly engagement, no specific trend driver.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "sunday of 2026",
+   "reason": "Generic reference to Sunday in 2026; no specific event or story.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "jets 2 5",
+   "reason": "Betting line; pure odds with no specific story or moment.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "sundayvibes",
+   "reason": "Generic Sunday mood hashtag; no specific sports moment.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "nfl sunday",
+   "reason": "Scheduled event; no specific story or moment.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "full ppr",
+   "reason": "Fantasy football scoring format; routine weekly engagement.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "go browns",
+   "reason": "Team chant; no specific story or moment.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "blessed sunday",
+   "reason": "Generic Sunday greeting; no specific sports moment.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "patriots game today",
+   "reason": "Scheduled game with Drake Maye injury update; how-to-watch query with no specific viral moment.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "steelers game today",
+   "reason": "Scheduled game with Mike McCarthy clock management controversy; how-to-watch query.",
+   "at": "2026-12-27T18:22:16Z"
+  },
+  {
+   "key": "premier league table",
+   "reason": "Standings query; no specific story or moment.",
+   "at": "2026-12-27T18:22:16Z"
   }
  ],
  "slack_posted": {
