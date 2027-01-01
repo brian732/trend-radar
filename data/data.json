@@ -1,28 +1,431 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-01T02:30:28Z",
+ "generated_at": "2027-01-01T10:47:43Z",
  "sections": [
   {
-   "league": "College Football",
-   "activity": 801,
+   "league": "NFL",
+   "activity": 295,
    "trends": [
     {
-     "key": "zollers",
-     "name": "Zollers",
-     "entity": "Zollers",
-     "league": "College Football",
-     "score": 73,
+     "key": "burrow",
+     "name": "Burrow",
+     "entity": "Joe Burrow",
+     "league": "NFL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Bengals QB trending alongside Ravens, Higgins, #WhoDey on game day; playoff-critical performance.",
+     "angle": "Feature Burrow's leadership and clutch moments in the AFC North rivalry game.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2027-01-01T10:47:43Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "brissett",
+     "name": "Brissett",
+     "entity": "Jacoby Brissett",
+     "league": "NFL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "NFL QB trending on Jan 1; likely game-day activity or playoff-related.",
+     "angle": "Investigate Brissett's role in playoff or bowl game.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2027-01-01T10:47:43Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "afc north",
+     "name": "AFC North",
+     "entity": "AFC North Division",
+     "league": "NFL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "AFC North trending alongside Ravens, Bengals, #WhoDey, Burrow on playoff game day.",
+     "angle": "Frame the Ravens-Bengals matchup as a division-defining playoff moment.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2027-01-01T10:47:43Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "dexter lawrence",
+     "name": "Dexter Lawrence",
+     "entity": "Dexter Lawrence",
+     "league": "NFL",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "NFL DT trending on Jan 1; likely game-day performance or playoff-related.",
+     "angle": "Highlight Lawrence's defensive impact in playoff or bowl context.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2027-01-01T10:47:43Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "ravens",
+     "name": "Ravens",
+     "entity": "Baltimore Ravens",
+     "league": "NFL",
+     "score": 23,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 0,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Ravens-Bengals AFC North playoff implications on New Year's Day; co-trending with #WhoDey, Burrow, Higgins, Zac Taylor suggests game-day momentum.",
+     "angle": "Leverage the AFC North rivalry narrative and playoff stakes for real-time engagement during the game.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-21T00:57:44Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "bengals",
+     "name": "Bengals",
+     "entity": "Cincinnati Bengals",
+     "league": "NFL",
+     "score": 23,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 0,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Bengals-Ravens matchup on Jan 1; co-trending with Burrow, Higgins, #WhoDey, Zac Taylor indicates playoff-critical game.",
+     "angle": "Capitalize on Bengals playoff push and Joe Burrow's performance narrative in high-stakes AFC North clash.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-06T21:07:39Z",
+     "example_tweets": [],
+     "market": {
+      "question": "Will the Cincinnati Bengals win the 2027 NFL league championship?",
+      "url": "https://polymarket.com/event/pro-football-2027-champion-20260729185915366",
+      "outcomes": [
+       [
+        "Yes",
+        0.0435
+       ],
+       [
+        "No",
+        0.9565
+       ]
+      ],
+      "volume24hr": 18225.254593
+     },
+     "market_gap": false
+    },
+    {
+     "key": "higgins",
+     "name": "Higgins",
+     "entity": "Ja'Marr Chase / Tee Higgins",
+     "league": "NFL",
+     "score": 23,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 0,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Bengals receiver trending with Burrow, #WhoDey, Zac Taylor on game day; key offensive weapon.",
+     "angle": "Highlight Higgins' role in Bengals' playoff push and chemistry with Burrow.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-27T01:16:08Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "ja marr",
+     "name": "Ja’Marr",
+     "entity": "Ja'Marr Chase",
+     "league": "NFL",
+     "score": 23,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 0,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Bengals star WR co-trending with Burrow, Higgins, #WhoDey on playoff game day.",
+     "angle": "Showcase Chase's elite receiving and impact on Bengals' playoff chances.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-27T01:16:08Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    }
+   ]
+  },
+  {
+   "league": "Other Sports",
+   "activity": 208,
+   "trends": [
+    {
+     "key": "uncle clifford",
+     "name": "Uncle Clifford",
+     "entity": "Uncle Clifford (P Valley Character)",
+     "league": "Other Sports",
+     "score": 63,
      "score_breakdown": {
       "velocity": 27.0,
       "cross_platform": 8,
       "freshness": 20,
       "engagement": 8.0,
-      "early_bonus": 10
+      "early_bonus": 0
      },
-     "early": true,
+     "early": false,
      "new_on_x": true,
-     "why_now": "Likely player surname co-trending with college football bowl games; niche early signal.",
-     "angle": "Track as emerging college player; monitor for bowl performance or viral moments.",
+     "why_now": "P Valley character trending on Jan 1; likely season finale or character moment.",
+     "angle": "Leverage Uncle Clifford's cultural impact and P Valley fandom.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2027-01-01T10:47:43Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "pynk",
+     "name": "Pynk",
+     "entity": "Pynk (P Valley Strip Club)",
+     "league": "Other Sports",
+     "score": 47,
+     "score_breakdown": {
+      "velocity": 19.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "P Valley setting trending on Jan 1; likely season finale or episode moment.",
+     "angle": "Engage P Valley audience with Pynk-related cultural moments.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2027-01-01T10:47:43Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "druski",
+     "name": "Druski",
+     "entity": "Druski (Comedian/Content Creator)",
+     "league": "Other Sports",
+     "score": 43,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Comedian trending on Jan 1; likely New Year's content or appearance.",
+     "angle": "Druski's sports-adjacent comedy and cultural moments; monitor for sports-related content.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2027-01-01T10:47:43Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "perth wildcats",
+     "name": "perth wildcats",
+     "entity": "Perth Wildcats",
+     "league": "Other Sports",
+     "score": 32,
+     "score_breakdown": {
+      "velocity": 4.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": false,
+     "why_now": "Australian NBL team trending on Jan 1; likely game-day activity.",
+     "angle": "Engage Australian basketball audience with Wildcats game coverage.",
+     "sources": [
+      "google"
+     ],
+     "first_seen": "2027-01-01T10:47:43Z",
+     "example_tweets": [],
+     "market": {
+      "question": "Tasmania JackJumpers vs. Perth Wildcats",
+      "url": "https://polymarket.com/event/bknbl-tas-per-2027-01-01",
+      "outcomes": [
+       [
+        "Tasmania JackJumpers",
+        0.0005
+       ],
+       [
+        "Perth Wildcats",
+        0.9995
+       ]
+      ],
+      "volume24hr": 75374.660779
+     },
+     "market_gap": false
+    },
+    {
+     "key": "pvalley",
+     "name": "#PValley",
+     "entity": "P Valley (TV Show)",
+     "league": "Other Sports",
+     "score": 23,
+     "score_breakdown": {
+      "velocity": 15.0,
+      "cross_platform": 8,
+      "freshness": 0,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Starz drama series trending on New Year's Day; likely season finale or new episode.",
+     "angle": "Tap into P Valley's cultural moment and fan engagement on streaming.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2026-12-25T09:58:50Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    }
+   ]
+  },
+  {
+   "league": "College Football",
+   "activity": 103,
+   "trends": [
+    {
+     "key": "micah gifford",
+     "name": "Micah Gifford",
+     "entity": "Micah Gifford",
+     "league": "College Football",
+     "score": 47,
+     "score_breakdown": {
+      "velocity": 19.0,
+      "cross_platform": 8,
+      "freshness": 20,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": true,
+     "why_now": "Baylor player trending on Jan 1; likely bowl game performance.",
+     "angle": "Feature Gifford's role in Baylor's bowl game.",
+     "sources": [
+      "x",
+      "trends24"
+     ],
+     "first_seen": "2027-01-01T10:47:43Z",
+     "example_tweets": [],
+     "market": null,
+     "market_gap": true
+    },
+    {
+     "key": "nate wiggins",
+     "name": "Nate Wiggins",
+     "entity": "Nate Wiggins",
+     "league": "College Football",
+     "score": 20,
+     "score_breakdown": {
+      "velocity": 2.0,
+      "cross_platform": 8,
+      "freshness": 10,
+      "engagement": 0.0,
+      "early_bonus": 0
+     },
+     "early": false,
+     "new_on_x": false,
+     "why_now": "Baylor CB trending on Jan 1; likely bowl game performance or draft-related discussion.",
+     "angle": "Highlight Wiggins' standout play in bowl game or draft stock movement.",
      "sources": [
       "x",
       "trends24"
@@ -35,532 +438,49 @@
     {
      "key": "baylor",
      "name": "Baylor",
-     "entity": "Baylor Bears",
+     "entity": "Baylor University",
      "league": "College Football",
-     "score": 63,
+     "score": 18,
      "score_breakdown": {
-      "velocity": 27.0,
+      "velocity": 0.0,
       "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 8.0,
+      "freshness": 10,
+      "engagement": 0.0,
       "early_bonus": 0
      },
      "early": false,
-     "new_on_x": true,
-     "why_now": "Co-trending with Mizzou, bowl games, and Lincoln Riley; likely bowl-game matchup or coaching news.",
-     "angle": "Monitor Baylor bowl performance and fan sentiment for viral moments or upset storylines.",
+     "new_on_x": false,
+     "why_now": "Baylor trending on X/Trends24 on Jan 1; likely bowl game or playoff-related activity.",
+     "angle": "Investigate Baylor's bowl/playoff performance for college football engagement.",
      "sources": [
       "x",
       "trends24"
      ],
      "first_seen": "2027-01-01T02:30:28Z",
      "example_tweets": [],
-     "market": {
-      "question": "Baylor vs. Missouri",
-      "url": "https://polymarket.com/event/cfb-bayl-missr-2026-12-31",
-      "outcomes": [
-       [
-        "Baylor",
-        0.065
-       ],
-       [
-        "Missouri",
-        0.935
-       ]
-      ],
-      "volume24hr": 173716.253284
-     },
-     "market_gap": false
+     "market": null,
+     "market_gap": true
     },
     {
      "key": "mizzou",
      "name": "Mizzou",
-     "entity": "Missouri Tigers",
+     "entity": "University of Missouri",
      "league": "College Football",
-     "score": 63,
+     "score": 18,
      "score_breakdown": {
-      "velocity": 27.0,
+      "velocity": 0.0,
       "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 8.0,
-      "early_bonus": 0
-     },
-     "early": false,
-     "new_on_x": true,
-     "why_now": "Co-trending with Baylor, bowl games, and Big Ten context; likely bowl-game matchup.",
-     "angle": "Monitor Mizzou bowl performance and fan sentiment for viral moments or upset storylines.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": {
-      "question": "Baylor vs. Missouri",
-      "url": "https://polymarket.com/event/cfb-bayl-missr-2026-12-31",
-      "outcomes": [
-       [
-        "Baylor",
-        0.065
-       ],
-       [
-        "Missouri",
-        0.935
-       ]
-      ],
-      "volume24hr": 173716.253284
-     },
-     "market_gap": false
-    },
-    {
-     "key": "kaelon black",
-     "name": "Kaelon Black",
-     "entity": "Kaelon Black",
-     "league": "College Football",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "Player name trending with college football bowl context; specific player performance or recruitment signal.",
-     "angle": "Early signal on emerging college player; monitor for bowl game performance or transfer portal activity.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "barrett carter",
-     "name": "Barrett Carter",
-     "entity": "Barrett Carter",
-     "league": "College Football",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "Player name trending with college football context; likely bowl-game participant or standout performer.",
-     "angle": "Early signal on college player; monitor for bowl game highlights or recruitment news.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "trinidad chambliss",
-     "name": "Trinidad Chambliss",
-     "entity": "Trinidad Chambliss",
-     "league": "College Football",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "Player name co-trending with college football bowl context; niche early signal.",
-     "angle": "Early signal on college player; monitor for bowl performance or transfer portal activity.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "maiava",
-     "name": "Maiava",
-     "entity": "Maiava",
-     "league": "College Football",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "Player surname co-trending with college football bowl games; early niche signal.",
-     "angle": "Track as emerging college player; monitor for bowl performance or recruitment news.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "declan doyle",
-     "name": "Declan Doyle",
-     "entity": "Declan Doyle",
-     "league": "College Football",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "Player name trending with college football context; likely bowl-game participant.",
-     "angle": "Early signal on college player; monitor for bowl game highlights or performance.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    }
-   ]
-  },
-  {
-   "league": "NFL",
-   "activity": 561,
-   "trends": [
-    {
-     "key": "nate wiggins",
-     "name": "Nate Wiggins",
-     "entity": "Nate Wiggins",
-     "league": "NFL",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "Player name trending with Ravens-Bengals playoff game context; likely defensive standout or viral play.",
-     "angle": "Early signal on NFL player performance; monitor for playoff highlights or viral defensive moments.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "bud dupree",
-     "name": "Bud Dupree",
-     "entity": "Bud Dupree",
-     "league": "NFL",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "NFL player name trending with Ravens-Bengals playoff context; likely defensive contributor.",
-     "angle": "Early signal on NFL player performance; monitor for playoff highlights or viral moments.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "pearce",
-     "name": "Pearce",
-     "entity": "Pearce (NFL player)",
-     "league": "NFL",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "Player surname co-trending with NFL playoff context; likely Ravens or Bengals contributor.",
-     "angle": "Monitor for playoff performance or viral defensive moments.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "chase brown",
-     "name": "Chase Brown",
-     "entity": "Chase Brown",
-     "league": "NFL",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "NFL player name trending with Ravens-Bengals playoff context; likely running back or offensive contributor.",
-     "angle": "Early signal on NFL player performance; monitor for playoff highlights.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "whodey",
-     "name": "#WhoDey",
-     "entity": "Cincinnati Bengals",
-     "league": "NFL",
-     "score": 43,
-     "score_breakdown": {
-      "velocity": 27.0,
-      "cross_platform": 8,
-      "freshness": 0,
-      "engagement": 8.0,
-      "early_bonus": 0
-     },
-     "early": false,
-     "new_on_x": true,
-     "why_now": "Bengals rallying cry co-trending with #BALvsCIN playoff game; fan sentiment around Ravens-Bengals matchup.",
-     "angle": "Leverage Bengals fan energy and playoff hype; track viral moments from Ravens-Bengals game.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2026-12-27T01:16:08Z",
-     "example_tweets": [],
-     "market": {
-      "question": "Ravens vs. Bengals",
-      "url": "https://polymarket.com/event/nfl-bal-cin-2027-01-01",
-      "outcomes": [
-       [
-        "Ravens",
-        0.345
-       ],
-       [
-        "Bengals",
-        0.655
-       ]
-      ],
-      "volume24hr": 1197919.840838
-     },
-     "market_gap": false
-    },
-    {
-     "key": "balvscin",
-     "name": "#BALvsCIN",
-     "entity": "Ravens vs. Bengals",
-     "league": "NFL",
-     "score": 43,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
+      "freshness": 10,
       "engagement": 0.0,
       "early_bonus": 0
      },
      "early": false,
-     "new_on_x": true,
-     "why_now": "Playoff game matchup; co-trending with #WhoDey and player names; specific game event.",
-     "angle": "Capture playoff game hype, player performances, and fan reactions; track viral moments from Ravens-Bengals.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": {
-      "question": "Ravens vs. Bengals",
-      "url": "https://polymarket.com/event/nfl-bal-cin-2027-01-01",
-      "outcomes": [
-       [
-        "Ravens",
-        0.345
-       ],
-       [
-        "Bengals",
-        0.655
-       ]
-      ],
-      "volume24hr": 1197919.840838
-     },
-     "market_gap": false
-    },
-    {
-     "key": "burrow to chase",
-     "name": "Burrow to Chase",
-     "entity": "Joe Burrow & Tee Higgins",
-     "league": "NFL",
-     "score": 43,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 0
-     },
-     "early": false,
-     "new_on_x": true,
-     "why_now": "Bengals QB-WR connection co-trending with Ravens-Bengals playoff game; specific play or stat highlight.",
-     "angle": "Capture Bengals offensive highlights and Burrow-Higgins chemistry moments during playoff game.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "king henry",
-     "name": "King Henry",
-     "entity": "Derrick Henry",
-     "league": "NFL",
-     "score": 43,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 0
-     },
-     "early": false,
-     "new_on_x": true,
-     "why_now": "NFL running back co-trending with Ravens-Bengals playoff game; likely rushing performance highlight.",
-     "angle": "Capture Derrick Henry playoff rushing highlights and fan reactions.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    }
-   ]
-  },
-  {
-   "league": "NBA",
-   "activity": 149,
-   "trends": [
-    {
-     "key": "ja",
-     "name": "Ja",
-     "entity": "Ja Morant",
-     "league": "NBA",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "Likely NBA player abbreviation; co-trending with NBA context; early signal on player activity.",
-     "angle": "Monitor Ja Morant for playoff performance, injury updates, or viral moments.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "kris dunn",
-     "name": "Kris Dunn",
-     "entity": "Kris Dunn",
-     "league": "NBA",
-     "score": 53,
-     "score_breakdown": {
-      "velocity": 15.0,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
-     "new_on_x": true,
-     "why_now": "NBA player name; co-trending with NBA context; likely recent performance or trade news.",
-     "angle": "Monitor Kris Dunn for playoff performance or viral defensive moments.",
-     "sources": [
-      "x",
-      "trends24"
-     ],
-     "first_seen": "2027-01-01T02:30:28Z",
-     "example_tweets": [],
-     "market": null,
-     "market_gap": true
-    },
-    {
-     "key": "isaiah hartenstein",
-     "name": "isaiah hartenstein",
-     "entity": "Isaiah Hartenstein",
-     "league": "NBA",
-     "score": 43,
-     "score_breakdown": {
-      "velocity": 4.6,
-      "cross_platform": 8,
-      "freshness": 20,
-      "engagement": 0.0,
-      "early_bonus": 10
-     },
-     "early": true,
      "new_on_x": false,
-     "why_now": "Thunder center co-trending with NBA context; likely community engagement or charitable activity coverage.",
-     "angle": "Monitor Isaiah Hartenstein for playoff performance and positive community storylines.",
+     "why_now": "Mizzou trending on Jan 1; likely bowl game or playoff-related activity.",
+     "angle": "Leverage Mizzou's bowl/playoff game for college football audience.",
      "sources": [
-      "google"
+      "x",
+      "trends24"
      ],
      "first_seen": "2027-01-01T02:30:28Z",
      "example_tweets": [],
@@ -570,17 +490,17 @@
    ]
   },
   {
-   "league": "Other Sports",
-   "activity": 46,
+   "league": "Soccer",
+   "activity": 64,
    "trends": [
     {
-     "key": "canada",
-     "name": "canada",
-     "entity": "Canada (World Juniors)",
-     "league": "Other Sports",
-     "score": 33,
+     "key": "saudi pro league",
+     "name": "saudi pro league",
+     "entity": "Saudi Pro League",
+     "league": "Soccer",
+     "score": 32,
      "score_breakdown": {
-      "velocity": 4.6,
+      "velocity": 4.0,
       "cross_platform": 8,
       "freshness": 20,
       "engagement": 0.0,
@@ -588,114 +508,40 @@
      },
      "early": false,
      "new_on_x": false,
-     "why_now": "Co-trending with World Juniors hockey tournament; Canada's undefeated run and New Year's Eve game.",
-     "angle": "Capture Canada's World Juniors momentum and fan engagement around undefeated streak.",
+     "why_now": "Saudi Pro League trending on Jan 1; Cristiano Ronaldo's Al Nassr vs. Al Hilal Riyadh derby.",
+     "angle": "Leverage Ronaldo's star power and high-stakes Saudi derby for global soccer engagement.",
      "sources": [
       "google"
      ],
-     "first_seen": "2027-01-01T02:30:28Z",
+     "first_seen": "2027-01-01T10:47:43Z",
      "example_tweets": [],
-     "market": {
-      "question": "World Juniors: Czechia U20 vs. Canada U20",
-      "url": "https://polymarket.com/event/wjc-cze-can-2026-12-31",
-      "outcomes": [
-       [
-        "Czechia U20",
-        0.0005
-       ],
-       [
-        "Canada U20",
-        0.9995
-       ]
-      ],
-      "volume24hr": 10882.962042
-     },
-     "market_gap": false
+     "market": null,
+     "market_gap": true
     },
     {
-     "key": "world juniors",
-     "name": "world juniors",
-     "entity": "World Juniors Hockey Championship",
-     "league": "Other Sports",
-     "score": 13,
+     "key": "efl championship",
+     "name": "efl championship",
+     "entity": "EFL Championship",
+     "league": "Soccer",
+     "score": 32,
      "score_breakdown": {
-      "velocity": 5.4,
-      "cross_platform": 8,
-      "freshness": 0,
-      "engagement": 0.0,
-      "early_bonus": 0
-     },
-     "early": false,
-     "new_on_x": false,
-     "why_now": "Annual junior ice hockey tournament; Canada vs. Czechia New Year's Eve game; specific matchup event.",
-     "angle": "Capture World Juniors game hype and Canada's undefeated run; track viral moments and player performances.",
-     "sources": [
-      "google"
-     ],
-     "first_seen": "2026-12-28T23:13:23Z",
-     "example_tweets": [],
-     "market": {
-      "question": "World Juniors: Czechia U20 vs. Canada U20",
-      "url": "https://polymarket.com/event/wjc-cze-can-2026-12-31",
-      "outcomes": [
-       [
-        "Czechia U20",
-        0.0005
-       ],
-       [
-        "Canada U20",
-        0.9995
-       ]
-      ],
-      "volume24hr": 10882.962042
-     },
-     "market_gap": false
-    }
-   ]
-  },
-  {
-   "league": "NHL",
-   "activity": 43,
-   "trends": [
-    {
-     "key": "winterclassic",
-     "name": "#WinterClassic",
-     "entity": "NHL Winter Classic",
-     "league": "NHL",
-     "score": 43,
-     "score_breakdown": {
-      "velocity": 15.0,
+      "velocity": 4.0,
       "cross_platform": 8,
       "freshness": 20,
       "engagement": 0.0,
       "early_bonus": 0
      },
      "early": false,
-     "new_on_x": true,
-     "why_now": "Annual outdoor NHL game; co-trending with hockey teams and playoff-adjacent content.",
-     "angle": "Capture Winter Classic viewership, player performance highlights, and fan engagement around the iconic outdoor game.",
+     "new_on_x": false,
+     "why_now": "English Championship trending on Jan 1; Millwall vs. Wolverhampton preview.",
+     "angle": "Highlight Millwall-Wolves matchup for UK soccer audience.",
      "sources": [
-      "x",
-      "trends24"
+      "google"
      ],
-     "first_seen": "2027-01-01T02:30:28Z",
+     "first_seen": "2027-01-01T10:47:43Z",
      "example_tweets": [],
-     "market": {
-      "question": "New York Rangers vs. Dallas Stars",
-      "url": "https://polymarket.com/event/nhl-nyr-dal-2026-12-31",
-      "outcomes": [
-       [
-        "New York Rangers",
-        0.575
-       ],
-       [
-        "Dallas Stars",
-        0.425
-       ]
-      ],
-      "volume24hr": 331350.549933
-     },
-     "market_gap": false
+     "market": null,
+     "market_gap": true
     }
    ]
   }
@@ -705,7 +551,7 @@
   "trends24": "ok (2 snapshots)",
   "google_trends": "ok (10 items)",
   "gamma_api": "ok (500 markets)",
-  "llm": "ok (59 enriched)",
+  "llm": "ok (52 enriched)",
   "slack": "error: HTTP Error 404: Not Found"
  },
  "x_budget": {
@@ -732,9 +578,9 @@
   "section_order_mode": "activity"
  },
  "stats": {
-  "newly_enriched": 60,
+  "newly_enriched": 52,
   "cache_hits": 0,
-  "suppressed": 0,
-  "discarded_non_sports": 24
+  "suppressed": 2,
+  "discarded_non_sports": 28
  }
 }
